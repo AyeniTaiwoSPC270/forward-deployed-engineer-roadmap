@@ -1,0 +1,9 @@
+name,email,phone,company
+  Ada   Lovelace ,ADA@Example.COM , (555) 010-9999,Analytical Engines Ltd
+Grace Hopper,grace@example.com,555.010.1234,US Navy
+Alan Turing,alan@@example.com,+44 20 7946 0958,
+ Edsger  Dijkstra,edsger@example.com,12345,
+  ,noname@example.com,5550107777,
+Ada Again,ada@example.com,5550108888,Dup
+Zoë Ångström,zoe@example.se,+46 8 123 456,KTH
+Barbara Liskov,barbara@example.com,555-010-5555,MIT

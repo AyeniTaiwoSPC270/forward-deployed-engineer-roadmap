@@ -1,0 +1,27 @@
+{
+  "code": "FDE-200",
+  "kind": "answers",
+  "slug": "answers",
+  "title": "Web Fundamentals: HTML, CSS, JavaScript",
+  "short": "Web Fundamentals — answers",
+  "lede": "Model answers with per-step mark allocations and the bands for FDE-200. Marker's copy: do not open before sitting the paper.",
+  "motif": "A00",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · marking notes",
+  "weeks": "End of week 26",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Answers",
+  "about": "All ten short answers, the cascade read with five specificities, the form repair, the delegation bug with its fix, the three diagnoses (content-box overflow, min-width auto, duplicate listener), the contrast function with its thresholds, and the delivery judgements with what to measure after each change.",
+  "parts": [
+    {
+      "kicker": "Marking",
+      "title": "Answer book",
+      "chapters": [
+        { "file": "answers.md", "kicker": "Marker's copy", "toc": "Model answers" },
+        { "file": "marking.md", "kicker": "Marker's copy", "toc": "How to mark, and what the score tells you" }
+      ]
+    }
+  ]
+}

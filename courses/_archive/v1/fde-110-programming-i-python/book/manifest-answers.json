@@ -1,0 +1,26 @@
+{
+  "code": "FDE-110",
+  "slug": "answers",
+  "title": "Answer Book",
+  "short": "Answers & marking notes",
+  "lede": "Quiz keys, exam marking guides and the model solutions for the code portion of each assignment. Mark against the tests first, then against the rubric.",
+  "motif": "P",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "Companion to FDE-110 · 4 credits",
+  "weeks": "Weeks 9–16",
+  "term": "Semester 1 · 18 Jan – 14 Mar 2027",
+  "author": "the programme author",
+  "shelf": "24 books",
+  "mark": "FDE · Answer book",
+  "about": "The marking companion to the FDE-110 course book. It contains quiz keys, exam answers, and the notes that explain why one solution earns full marks and the neighbouring one does not.",
+  "parts": [
+    {
+      "kicker": "Marking",
+      "title": "Keys and guides",
+      "blurb": "Run the tests before you read the key. A test failure is a fact; a key is an opinion about the facts.",
+      "chapters": [
+        { "file": "../quiz-key.md", "kicker": "FDE-110 · Q1, Q2 and E1", "toc": "Quiz and exam answers, with marking notes" }
+      ]
+    }
+  ]
+}

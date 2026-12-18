@@ -1,0 +1,11 @@
+$ORIGIN example.com.
+@        3600 IN A     192.0.2.10
+@        3600 IN CNAME example.com.
+api      300  IN CNAME www.example.com.
+www      300  IN CNAME api.example.com.
+db       300  IN A     192.0.2.300
+@        300  IN MX    10 nowhere.example.com.
+@        300  IN NS    ns9.example.com.
+dup      300  IN A     192.0.2.40
+dup      300  IN A     192.0.2.40
+txt      300  IN AAAA  not-an-address

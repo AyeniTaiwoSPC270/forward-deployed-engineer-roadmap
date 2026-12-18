@@ -1,0 +1,1 @@
+{"source": "def f(x):\n    if x < 10:\n        return 1\n    return 0\n"}

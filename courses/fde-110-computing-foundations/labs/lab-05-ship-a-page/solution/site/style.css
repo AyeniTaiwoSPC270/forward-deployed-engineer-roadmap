@@ -1,0 +1,5 @@
+:root { color-scheme: light dark; }
+body { max-width: 38rem; margin: 3rem auto; padding: 0 1rem; font: 1.05rem/1.6 system-ui, sans-serif; }
+header { border-bottom: 1px solid currentColor; padding-bottom: 1rem; }
+nav a { margin-right: 1rem; }
+footer { border-top: 1px solid currentColor; margin-top: 2rem; padding-top: 1rem; font-size: 0.9rem; }

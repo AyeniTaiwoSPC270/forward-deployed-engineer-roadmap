@@ -1,0 +1,27 @@
+{
+  "code": "FDE-205",
+  "kind": "answers",
+  "slug": "answers",
+  "title": "TypeScript in Depth",
+  "short": "TypeScript in Depth — model answers",
+  "lede": "The marker's copy: every verdict, every rule, every model program, and the marking notes that say exactly where the half marks are.",
+  "motif": "A05",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · marker's copy",
+  "weeks": "End of week 27",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Answers",
+  "about": "Model answers for all four marked sections, with the reason each answer earns its marks, the common wrong answer and why it fails, and a marking guide that maps a score band to the chapters and labs that fix it.",
+  "parts": [
+    {
+      "kicker": "Marker's copy",
+      "title": "FDE-205 Model Answers",
+      "chapters": [
+        { "file": "answers.md", "kicker": "Model answers", "toc": "Answers and marks" },
+        { "file": "marking.md", "kicker": "Marking guide", "toc": "Bands and section rules" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "FDE-300",
+  "kind": "exam",
+  "slug": "exams",
+  "title": "Technical Communication — examination",
+  "short": "Technical Communication — examination paper",
+  "lede": "Three hours, 100 marks: three readers and claim-first structure, a four-line incident update, a runbook repair, a README gap analysis, an API error table, five documents that failed their readers, and a full handover artefact set.",
+  "motif": "E00",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · 3 hours · pass 70",
+  "weeks": "Week 45",
+  "term": "Term 3 · Product and delivery",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "Section A covers audience, claim-first structure, step defects, tutorial versus reference, consequences that are actionable, and why an incident update promises a time. Section B repairs a passive paragraph into a four-line update, finds five runbook defects, writes the three missing README sections, builds an error table with retry guidance, and turns six numbers into a claim-first paragraph that exposes a connection-limit conflict. Section C diagnoses unmeasurable verification, a missing idempotency contract, an ADR without context, a broken update cadence, and a handover wiki with no index. Section D is a complete runbook for a missing nightly export, a 150-word customer email, and the five-artefact handover table with acceptance tests.",
+  "parts": [
+    { "kicker": "The paper", "title": "FDE-300 Examination",
+      "chapters": [ { "file": "exam-01.md", "kicker": "100 marks · 3 hours", "toc": "Technical Communication" } ] }
+  ]
+}

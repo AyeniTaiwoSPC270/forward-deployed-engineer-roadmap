@@ -1,0 +1,29 @@
+{
+  "code": "FDE-101",
+  "slug": "book",
+  "title": "Foundations of Computing & the Web",
+  "short": "Foundations",
+  "lede": "What a computer is doing underneath your code, and where a page comes from. Two weeks that make every later error message mean something.",
+  "motif": "I",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "1 credit · 24 hours",
+  "weeks": "Weeks 7–8",
+  "term": "Semester 1 · 4–17 Jan 2027",
+  "author": "the programme author",
+  "shelf": "24 books",
+  "mark": "FDE · Foundations",
+  "about": "A short, dense book for the two weeks in which you learn what the machine is doing. It assumes no prior computing and refuses to teach syntax before it teaches the model: memory, processes, files, permissions, and the four-step path from a URL to a screen.",
+  "parts": [
+    {
+      "kicker": "Foundations",
+      "title": "The machine, from the inside",
+      "blurb": "CPU, memory, disk, process. Then files and permissions. Then the network, in the order it actually happens. Read with a terminal open.",
+      "chapters": [
+        { "file": "01-the-machine.md", "kicker": "Chapter 1 · Week 1", "toc": "What the machine is actually doing" },
+        { "file": "02-files-and-permissions.md", "kicker": "Chapter 2 · Week 2", "toc": "Files, permissions, and the shell's model" },
+        { "file": "03-path-of-a-page.md", "kicker": "Chapter 3 · Week 3", "toc": "The path of a page" },
+        { "file": "04-reading-a-request.md", "kicker": "Chapter 4 · Week 3–4", "toc": "Reading a request you did not write" }
+      ]
+    }
+  ]
+}

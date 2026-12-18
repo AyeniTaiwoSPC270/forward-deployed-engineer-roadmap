@@ -1,0 +1,20 @@
+{
+  "code": "FDE-400",
+  "kind": "exams",
+  "slug": "exams",
+  "title": "FDE-400 — Examination paper",
+  "short": "Linux, Networking & Cloud — exam",
+  "lede": "Four sections: the mechanisms behind a Linux host and a cloud account, subnet and cost arithmetic, five incidents to diagnose with commands, and a small environment to design for a customer with no infrastructure team.",
+  "motif": "E40",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · 3 hours · closed book",
+  "weeks": "Week 68",
+  "term": "Term 4 · Infrastructure",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "Section A asks for the three layers and the command that proves each, the kernel's permission order and the ----rw---- trap, refused versus timed out, stateful security groups with no deny rule, RPO and RTO with the two chain failures, and why an alert needs a consequence. Section B divides a /16 into /20s, projects a filling disk, computes backoff and a retry budget, walks the owner-then-group check on two files, and prices idle volumes, idle instances and NAT data. Section C diagnoses a disk that is full with nothing to show for it, a 502 with 200s in the app log, a one-way peering, an expired certificate at 09:00, and 240 connections against a limit of 200. Section D designs a two-zone environment for 40 internal users and one partner API under $400 a month, with identity, backups, alerts and three written risks.",
+  "parts": [
+    { "kicker": "Sections A–D", "title": "Examination", "blurb": "Concepts, application, diagnosis, design.", "chapters": [ { "file": "exam-01.md", "kicker": "Paper", "toc": "FDE-400 examination" } ] }
+  ]
+}

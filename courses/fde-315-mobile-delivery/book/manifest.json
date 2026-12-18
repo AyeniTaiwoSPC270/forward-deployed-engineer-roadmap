@@ -1,0 +1,191 @@
+{
+  "code": "FDE-315",
+  "kind": "book",
+  "slug": "book",
+  "title": "Mobile Delivery: React Native, Expo, offline-first",
+  "short": "Mobile Delivery",
+  "lede": "An app that works on a train, survives a killed process, syncs without duplicates, and can be handed to a client's store account — built with Expo and measured on a mid-range phone.",
+  "motif": "15",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "3 credits · 90 hours · 15 h/week",
+  "weeks": "Weeks 50–55",
+  "term": "Term 3 · Product and delivery · 23 Aug – 26 Sep 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 3",
+  "about": "Mobile is a different product: intermittent connectivity, constrained hardware, an OS that kills your process, a store that gates every release. This book covers the Expo and React Native shape, navigation and deep links that survive a cold start, local state with SQLite and secure storage, offline-first with a durable outbox, idempotent writes, a written conflict policy, media caching, a sync protocol with cursors and tombstones, push permissions and payloads that route safely, background limits, honest offline screens, device performance (frame budget, lists, images, startup, memory, battery), builds and signing, the release train with staged rollout and version gates, over-the-air updates and their limits, a state-matrix test plan on real devices, store review and privacy, field observability, and a handover where the client owns the accounts, the keys, and the ability to build without you.",
+  "parts": [
+    {
+      "kicker": "Part One",
+      "title": "The platform",
+      "blurb": "What changes when the device is not yours.",
+      "chapters": [
+        {
+          "file": "01-mobile-is-a-different-product.md",
+          "kicker": "Chapter 1",
+          "toc": "Mobile is a different product"
+        },
+        {
+          "file": "02-expo-and-react-native.md",
+          "kicker": "Chapter 2",
+          "toc": "Expo and React Native"
+        },
+        {
+          "file": "03-screens-navigation-and-deep-links.md",
+          "kicker": "Chapter 3",
+          "toc": "Screens, navigation, and deep links"
+        },
+        {
+          "file": "04-local-state-and-persistence.md",
+          "kicker": "Chapter 4",
+          "toc": "Local state and persistence"
+        },
+        {
+          "file": "05-secure-storage-sessions-and-secrets.md",
+          "kicker": "Chapter 5",
+          "toc": "Secure storage, sessions, and secrets"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Two",
+      "title": "Working offline",
+      "blurb": "The network is an optimisation; the outbox is the source of truth.",
+      "chapters": [
+        {
+          "file": "06-the-network-is-an-optimisation.md",
+          "kicker": "Chapter 6",
+          "toc": "The network is an optimisation"
+        },
+        {
+          "file": "07-the-outbox.md",
+          "kicker": "Chapter 7",
+          "toc": "The outbox"
+        },
+        {
+          "file": "08-idempotency.md",
+          "kicker": "Chapter 8",
+          "toc": "Idempotency"
+        },
+        {
+          "file": "09-conflict-and-resolution.md",
+          "kicker": "Chapter 9",
+          "toc": "Conflict and resolution"
+        },
+        {
+          "file": "10-caching-media-and-files.md",
+          "kicker": "Chapter 10",
+          "toc": "Caching media and files"
+        },
+        {
+          "file": "11-sync-design.md",
+          "kicker": "Chapter 11",
+          "toc": "Sync design"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Three",
+      "title": "Reaching the user",
+      "blurb": "Push, permissions, background limits, and honest states.",
+      "chapters": [
+        {
+          "file": "12-push-notifications.md",
+          "kicker": "Chapter 12",
+          "toc": "Push notifications"
+        },
+        {
+          "file": "13-permissions-and-refusal.md",
+          "kicker": "Chapter 13",
+          "toc": "Permissions and refusal"
+        },
+        {
+          "file": "14-background-work.md",
+          "kicker": "Chapter 14",
+          "toc": "Background work and its limits"
+        },
+        {
+          "file": "15-offline-ux.md",
+          "kicker": "Chapter 15",
+          "toc": "Offline UX: states, honesty, and trust"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Four",
+      "title": "Fast and small",
+      "blurb": "Frame budgets, lists, assets, and what users actually feel.",
+      "chapters": [
+        {
+          "file": "16-the-frame-budget.md",
+          "kicker": "Chapter 16",
+          "toc": "The frame budget"
+        },
+        {
+          "file": "17-lists-and-long-content.md",
+          "kicker": "Chapter 17",
+          "toc": "Lists and long content"
+        },
+        {
+          "file": "18-images-fonts-and-assets.md",
+          "kicker": "Chapter 18",
+          "toc": "Images, fonts, and assets"
+        },
+        {
+          "file": "19-startup-memory-and-battery.md",
+          "kicker": "Chapter 19",
+          "toc": "Startup, memory, and battery"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Five",
+      "title": "Shipping",
+      "blurb": "Builds, release trains, updates, and the tests that gate them.",
+      "chapters": [
+        {
+          "file": "20-builds-signing-and-versioning.md",
+          "kicker": "Chapter 20",
+          "toc": "Builds, signing, and versioning"
+        },
+        {
+          "file": "21-the-release-train.md",
+          "kicker": "Chapter 21",
+          "toc": "The release train"
+        },
+        {
+          "file": "22-over-the-air-updates.md",
+          "kicker": "Chapter 22",
+          "toc": "Over-the-air updates and their limits"
+        },
+        {
+          "file": "23-testing-the-state-matrix.md",
+          "kicker": "Chapter 23",
+          "toc": "Testing the state matrix on real devices"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Six",
+      "title": "The client",
+      "blurb": "Review, observation, and the honest handover.",
+      "chapters": [
+        {
+          "file": "24-store-review-and-privacy.md",
+          "kicker": "Chapter 24",
+          "toc": "Store review, privacy, and permission text"
+        },
+        {
+          "file": "25-observability-in-the-field.md",
+          "kicker": "Chapter 25",
+          "toc": "Observability in the field"
+        },
+        {
+          "file": "26-handover.md",
+          "kicker": "Chapter 26",
+          "toc": "Handover: accounts, artefacts, and drills"
+        }
+      ]
+    }
+  ]
+}

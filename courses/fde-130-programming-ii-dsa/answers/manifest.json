@@ -1,0 +1,27 @@
+{
+  "code": "FDE-130",
+  "kind": "answers",
+  "slug": "answers",
+  "title": "Programming II: Data Structures & Algorithms",
+  "short": "Programming II: DSA — answers",
+  "lede": "Model answers, per-line mark allocations and the bands for the FDE-130 examination. Marker's copy: do not open before sitting the paper.",
+  "motif": "A20",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · marking notes",
+  "weeks": "End of week 20",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Answers",
+  "about": "Every question has a model answer with marks attached to individual steps, including the two defects in the binary search and the successor rule for the BST. The marking notes give the bands, the partial-credit rules and what the section profile tells you to reread.",
+  "parts": [
+    {
+      "kicker": "Marking",
+      "title": "Answer book",
+      "chapters": [
+        { "file": "answers.md", "kicker": "Marker's copy", "toc": "Model answers" },
+        { "file": "marking.md", "kicker": "Marker's copy", "toc": "How to mark, and what to do with the score" }
+      ]
+    }
+  ]
+}

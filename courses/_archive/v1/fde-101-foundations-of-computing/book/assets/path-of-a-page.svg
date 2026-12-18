@@ -1,0 +1,73 @@
+<svg viewBox="0 0 960 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The path of a page from keystroke to render">
+  <defs>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1c4a37"/>
+    </marker>
+    <marker id="arwAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#c47a14"/>
+    </marker>
+  </defs>
+
+  <!-- your side of the wire -->
+  <rect x="10" y="70" width="300" height="120" fill="none" stroke="#d9d2c2" stroke-dasharray="4 4"/>
+  <text x="22" y="60" font-family="Segoe UI, sans-serif" font-size="12" letter-spacing="1.6" fill="#8a8478">YOUR MACHINE</text>
+
+  <!-- their side of the wire -->
+  <rect x="330" y="70" width="620" height="120" fill="none" stroke="#d9d2c2" stroke-dasharray="4 4"/>
+  <text x="366" y="60" font-family="Segoe UI, sans-serif" font-size="12" letter-spacing="1.6" fill="#8a8478">NOT YOUR MACHINE</text>
+
+  <g font-family="Georgia, serif" font-size="15" fill="#14362a">
+    <!-- 1 browser -->
+    <rect x="26" y="96" width="118" height="58" fill="#fbf8f1" stroke="#1c4a37" stroke-width="1.3"/>
+    <text x="85" y="121" text-anchor="middle">Browser</text>
+    <text x="85" y="139" text-anchor="middle" font-size="11.5" fill="#4a4741">URL → request</text>
+
+    <!-- 2 dns -->
+    <rect x="188" y="96" width="118" height="58" fill="#fbf8f1" stroke="#1c4a37" stroke-width="1.3"/>
+    <text x="247" y="121" text-anchor="middle">DNS</text>
+    <text x="247" y="139" text-anchor="middle" font-size="11.5" fill="#4a4741">name → IP address</text>
+
+    <!-- 3 tcp/tls -->
+    <rect x="350" y="96" width="118" height="58" fill="#fbf8f1" stroke="#1c4a37" stroke-width="1.3"/>
+    <text x="409" y="121" text-anchor="middle">TCP + TLS</text>
+    <text x="409" y="139" text-anchor="middle" font-size="11.5" fill="#4a4741">a pipe, encrypted</text>
+
+    <!-- 4 http -->
+    <rect x="512" y="96" width="118" height="58" fill="#fbf8f1" stroke="#1c4a37" stroke-width="1.3"/>
+    <text x="571" y="121" text-anchor="middle">HTTP GET</text>
+    <text x="571" y="139" text-anchor="middle" font-size="11.5" fill="#4a4741">method, path, headers</text>
+
+    <!-- 5 server -->
+    <rect x="674" y="96" width="118" height="58" fill="#fbf8f1" stroke="#1c4a37" stroke-width="1.3"/>
+    <text x="733" y="121" text-anchor="middle">Server</text>
+    <text x="733" y="139" text-anchor="middle" font-size="11.5" fill="#4a4741">your code runs</text>
+
+    <!-- 6 db -->
+    <rect x="836" y="96" width="104" height="58" fill="#fbf8f1" stroke="#1c4a37" stroke-width="1.3"/>
+    <text x="888" y="121" text-anchor="middle">SQL</text>
+    <text x="888" y="139" text-anchor="middle" font-size="11.5" fill="#4a4741">rows out</text>
+  </g>
+
+  <g stroke="#1c4a37" stroke-width="1.3" marker-end="url(#arw)">
+    <line x1="146" y1="125" x2="182" y2="125"/>
+    <line x1="308" y1="125" x2="344" y2="125"/>
+    <line x1="470" y1="125" x2="506" y2="125"/>
+    <line x1="632" y1="125" x2="668" y2="125"/>
+    <line x1="794" y1="125" x2="830" y2="125"/>
+  </g>
+
+  <!-- the wire, dashed -->
+  <line x1="326" y1="40" x2="326" y2="220" stroke="#c47a14" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <text x="332" y="34" font-family="Segoe UI, sans-serif" font-size="11" letter-spacing="1.2" fill="#c47a14">THE WIRE</text>
+
+  <!-- response path -->
+  <path d="M 888 156 L 888 236 L 85 236 L 85 160" fill="none" stroke="#c47a14" stroke-width="1.4" marker-end="url(#arwAmber)"/>
+  <text x="486" y="228" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" letter-spacing=".8" fill="#8a5a10">200 OK · HTML · CSS · JS · JSON</text>
+
+  <!-- render -->
+  <rect x="26" y="274" width="908" height="56" fill="#14362a"/>
+  <text x="480" y="299" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#fbf8f1">The browser parses, builds the DOM, applies CSS, runs JS, paints</text>
+  <text x="480" y="318" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11.5" fill="#c9b98f">what the customer sees — and what they blame you for</text>
+
+  <line x1="85" y1="256" x2="85" y2="270" stroke="#1c4a37" stroke-width="1.3" marker-end="url(#arw)"/>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "code": "FDE-410",
+  "slug": "answers",
+  "title": "Answer Book",
+  "short": "Answers & marking notes",
+  "lede": "Marking companion to FDE-410 Data Engineering Essentials. Keep it closed until you have written your answers down.",
+  "motif": "D",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "Companion to FDE-410 · 3 (72 hours)",
+  "weeks": "79–84",
+  "term": "22 May – 2 Jul 2028",
+  "author": "the programme author",
+  "shelf": "24 books",
+  "mark": "FDE · Answer book",
+  "about": "The marking companion to the FDE-410 course pack: quiz and exam answers with the notes that explain what a half-correct answer is missing.",
+  "parts": [
+    {
+      "kicker": "Marking",
+      "title": "Keys and guides",
+      "blurb": "Mark in a different colour, on the day you submit.",
+      "chapters": [
+        {
+          "file": "../quiz-key.md",
+          "kicker": "FDE-410 · Quiz and exam",
+          "toc": "Answers, with marking notes"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "code": "FDE-110",
+  "kind": "answers",
+  "slug": "answers",
+  "title": "Computing Foundations",
+  "short": "Computing Foundations — answers",
+  "lede": "Model answers, partial-credit rules and the bands for the FDE-110 examination. Marker's copy: do not open before sitting the paper.",
+  "motif": "A10",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · marking notes",
+  "weeks": "End of week 8",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Answers",
+  "about": "Every question has a model answer, a rule for partial credit, and a note on what the section is really measuring. The marking notes also list the common wrong answers and what each one reveals, because the paper is diagnostic as well as graded.",
+  "parts": [
+    {
+      "kicker": "Marking",
+      "title": "Answer book",
+      "chapters": [
+        {
+          "file": "answers.md",
+          "kicker": "Marker's copy",
+          "toc": "Model answers and marking notes"
+        },
+        {
+          "file": "marking.md",
+          "kicker": "Marker's copy",
+          "toc": "How to mark, and what to do with the score"
+        }
+      ]
+    }
+  ]
+}

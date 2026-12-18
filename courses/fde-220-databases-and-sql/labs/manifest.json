@@ -1,0 +1,33 @@
+{
+  "code": "FDE-220",
+  "kind": "labs",
+  "slug": "labs",
+  "title": "Databases & SQL",
+  "short": "Databases & SQL — laboratory manual",
+  "lede": "Seven labs that build a schema, write twenty-nine queries, prove an index is used, and commit a transfer that cannot half-happen.",
+  "motif": "L20",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "3 credits · 90 hours · 33 lab hours",
+  "weeks": "Weeks 33–38",
+  "term": "Term 2 · Software craft · 26 Apr – 20 Jun 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Laboratory manual",
+  "about": "Every lab produces a file you could put in a repository: a schema with constraints and indexes, three query sets that answer real reporting questions, an index set proved against EXPLAIN, and a transfer program with one transaction and an idempotency key. Tests are hidden and exact: they assert row order, plan nodes, rollback state and exit codes, so a plausible answer that is merely close does not pass. Lab 3 contains a ticket with three comments and two attachments specifically so that a careless count returns six.",
+  "parts": [
+    {
+      "kicker": "Manual",
+      "title": "Databases & SQL — Labs",
+      "chapters": [
+        { "file": "00-how-labs-work.md", "kicker": "Before you start", "toc": "How the labs work" },
+        { "file": "lab-01-schema/lab.md", "kicker": "Lab 1 · 4 h", "toc": "A schema that refuses bad data" },
+        { "file": "lab-02-select/lab.md", "kicker": "Lab 2 · 4 h", "toc": "Seven questions, answered in SQL" },
+        { "file": "lab-03-joins/lab.md", "kicker": "Lab 3 · 5 h", "toc": "Joins without the multiplication" },
+        { "file": "lab-04-aggregate/lab.md", "kicker": "Lab 4 · 5 h", "toc": "Numbers a client will believe" },
+        { "file": "lab-05-window/lab.md", "kicker": "Lab 5 · 5 h", "toc": "The latest row, the running total" },
+        { "file": "lab-06-index/lab.md", "kicker": "Lab 6 · 4 h", "toc": "Three indexes, and one you must not build" },
+        { "file": "lab-07-transactions/lab.md", "kicker": "Lab 7 · 6 h", "toc": "A transfer that cannot half-happen" }
+      ]
+    }
+  ]
+}

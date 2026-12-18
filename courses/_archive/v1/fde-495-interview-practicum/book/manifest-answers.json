@@ -1,0 +1,30 @@
+{
+  "code": "FDE-495",
+  "slug": "answers",
+  "title": "Answer Book",
+  "short": "Answers & marking notes",
+  "lede": "Marking companion to FDE-495 Interview Practicum. Keep it closed until you have written your answers down.",
+  "motif": "I",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "Companion to FDE-495 · 4 (96 hours)",
+  "weeks": "115–122",
+  "term": "29 Jan – 25 Mar 2029",
+  "author": "the programme author",
+  "shelf": "24 books",
+  "mark": "FDE · Answer book",
+  "about": "The marking companion to the FDE-495 course pack: quiz and exam answers with the notes that explain what a half-correct answer is missing.",
+  "parts": [
+    {
+      "kicker": "Marking",
+      "title": "Keys and guides",
+      "blurb": "Mark in a different colour, on the day you submit.",
+      "chapters": [
+        {
+          "file": "../quiz-key.md",
+          "kicker": "FDE-495 · Quiz and exam",
+          "toc": "Answers, with marking notes"
+        }
+      ]
+    }
+  ]
+}

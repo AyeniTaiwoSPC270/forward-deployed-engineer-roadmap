@@ -1,0 +1,15 @@
+{
+  "code": "FDE-130",
+  "kind": "deck",
+  "slug": "deck",
+  "title": "Programming II: Data Structures & Algorithms",
+  "short": "Programming II: DSA",
+  "lede": "Twenty slides for seven weeks: the nine-minute script, counting instead of timing, the hash table with tombstones, stability and quicksort's bet, binary search as an invariant, graphs and Dijkstra, dynamic programming, and choosing with numbers.",
+  "motif": "20",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "20 slides",
+  "weeks": "Weeks 14–20",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "mark": "FDE · Term 1"
+}

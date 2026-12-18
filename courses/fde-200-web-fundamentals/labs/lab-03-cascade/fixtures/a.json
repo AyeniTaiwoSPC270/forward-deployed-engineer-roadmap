@@ -1,0 +1,1 @@
+{"rules": [{"selector": "p", "declarations": {"color": "black"}}, {"selector": ".note", "declarations": {"color": "blue"}}, {"selector": "#intro", "declarations": {"color": "red"}}, {"selector": "p.note", "declarations": {"color": "purple"}}], "element": {"tag": "p", "id": "intro", "classes": ["note"]}}

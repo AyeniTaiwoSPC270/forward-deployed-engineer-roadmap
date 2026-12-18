@@ -1,0 +1,21 @@
+{
+  "code": "FDE-320",
+  "kind": "answers",
+  "slug": "answers",
+  "title": "FDE-320 — Answer book and marking guide",
+  "short": "System Design I — answers",
+  "lede": "Worked arithmetic with units, the cursor trace across an insert, five diagnosis answers with cause, impact and fix, and the design answer that keeps approval and audit in one transaction.",
+  "motif": "A20",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "Answer book · marking guide",
+  "weeks": "Week 57",
+  "term": "Term 3 · Product and delivery",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Answers",
+  "about": "Model answers for all four sections. Section B shows 27.78 rps, 3.33 in flight, and two instances; 46.0 GB of storage; a 21.6-minute budget and a 10× burn that pages no one but opens a ticket; tiers with stale windows per data type; and cursor pagination that avoids the duplicate and the skipped row. Section C covers N+1 queries, retry storms, offset drift, connection exhaustion, and read-your-writes. Section D answers with presigned uploads, keyset indexes, an idempotent approval endpoint with a version check, an append-only audit table written in the same transaction as the decision, and a v1 that deliberately excludes collaboration, OCR, e-signature, and multi-region. The marking guide fixes the weights, the per-function deductions, the four review questions, and the resubmission policy.",
+  "parts": [
+    { "kicker": "Answers", "title": "Model answers", "chapters": [ { "file": "answers.md", "kicker": "Sections A–D", "toc": "Answer book" } ] },
+    { "kicker": "Marking", "title": "Marking guide", "chapters": [ { "file": "marking.md", "kicker": "Weights and standards", "toc": "Marking guide" } ] }
+  ]
+}

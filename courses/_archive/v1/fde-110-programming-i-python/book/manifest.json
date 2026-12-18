@@ -1,0 +1,31 @@
+{
+  "code": "FDE-110",
+  "slug": "book",
+  "title": "Programming I: Python",
+  "short": "Python",
+  "lede": "Eight weeks of writing programs that read input, decide correctly, survive bad data, and pass tests. The language of the job, taught as the job uses it.",
+  "motif": "P",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "4 credits · 96 hours",
+  "weeks": "Weeks 9–16",
+  "term": "Semester 1 · 18 Jan – 14 Mar 2027",
+  "author": "the programme author",
+  "shelf": "24 books",
+  "mark": "FDE · Python",
+  "about": "The first programming book in the programme, and deliberately not a tour of Python's features. It teaches the four things every script you ship to a customer must do — read its input, decide correctly, fail loudly, and pass a test somebody else wrote — and it ends with a real command-line tool graded by a test suite you did not write.",
+  "parts": [
+    {
+      "kicker": "Writing code",
+      "title": "Functions, data and failure",
+      "blurb": "Start with the shape of a program rather than its syntax. By the end of chapter 4 you can write a tool that a stranger can run without asking you a question.",
+      "chapters": [
+        { "file": "01-programs-that-behave.md", "kicker": "Chapter 1 · Weeks 9–10", "toc": "Programs that behave" },
+        { "file": "02-collections.md", "kicker": "Chapter 2 · Weeks 11–12", "toc": "Transform data, don't loop over indexes" },
+        { "file": "03-files.md", "kicker": "Chapter 3 · Week 13", "toc": "Files, CSV, JSON and the paths between them" },
+        { "file": "04-fail-loudly.md", "kicker": "Chapter 4 · Week 14", "toc": "Fail loudly, and mean it" },
+        { "file": "05-prove-it-works.md", "kicker": "Chapter 5 · Week 15", "toc": "Prove it works" },
+        { "file": "06-build-week.md", "kicker": "Chapter 6 · Week 16", "toc": "Build week: a tool you would actually use" }
+      ]
+    }
+  ]
+}

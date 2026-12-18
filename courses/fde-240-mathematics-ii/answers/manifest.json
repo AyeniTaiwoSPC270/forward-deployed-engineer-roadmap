@@ -1,0 +1,23 @@
+{
+  "code": "FDE-240",
+  "kind": "answers",
+  "slug": "answers",
+  "title": "Mathematics II — answers and marking",
+  "short": "Mathematics II — answer book",
+  "lede": "Model answers for all four sections — the base-rate arithmetic, the interval computations, the five diagnoses, and the three derivations — plus the marking guide for E40.",
+  "motif": "A40",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "Answers · marking guide · oral defence",
+  "weeks": "Week 42",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Answers",
+  "about": "The answer book shows the pitch arithmetic behind the fraud posterior (0.155), the binomial and Poisson tails, the interval that halves when the sample quadruples, and the Wilson interval that stays below 1. The diagnoses are written as cause, next observation, fix, with the exact evidence that separates overdispersion from a wrong mean and collinearity from a good model. The marking guide gives bands, per-question notes, the common wrong answers and what they score, and the oral defence requirements.",
+  "parts": [
+    { "kicker": "After the paper", "title": "Answer book",
+      "chapters": [ { "file": "answers.md", "kicker": "Model answers", "toc": "Answers to E40" } ] },
+    { "kicker": "For markers", "title": "Marking guide",
+      "chapters": [ { "file": "marking.md", "kicker": "Bands and notes", "toc": "How E40 is marked" } ] }
+  ]
+}

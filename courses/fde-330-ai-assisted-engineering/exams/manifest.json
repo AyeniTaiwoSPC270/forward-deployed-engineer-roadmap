@@ -1,0 +1,20 @@
+{
+  "code": "FDE-330",
+  "kind": "exam",
+  "slug": "exams",
+  "title": "FDE-330 — Examination paper",
+  "short": "AI-Assisted Engineering — exam",
+  "lede": "100 marks, 2.5 hours: when the assistant helps, the five-part specification, context dilution, verification, eval gates, prompt injection, and a design for a cited policy assistant.",
+  "motif": "E30",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "25% of the course mark · pass 70",
+  "weeks": "Week 62",
+  "term": "Term 3 · Product and delivery",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "Section A covers the boundary between helpful and harmful tasks, the five specification parts, why whole-repository context degrades answers, four verification checks, what makes an eval a regression test, prompt injection into an agent with a shell, and slopsquatted dependencies. Section B packs four files into 500 tokens, lints a vague request, computes 85% overall with edge at 71% and unsafe at 67% against a gate, finds two injection patterns, and reviews a generated diff with four concrete findings. Section C diagnoses a verification bottleneck, a prompt change with no eval, customer data pasted into a public assistant, and an unexplainable 600-line merge missing authorisation. Section D designs an eval and security model for a 400-document policy assistant that must cite clauses, refuse when unsupported, and never leak restricted content.",
+  "parts": [
+    { "kicker": "Sections A–D", "title": "Examination", "blurb": "Concepts, application, diagnosis, design.", "chapters": [ { "file": "exam-01.md", "kicker": "Paper", "toc": "FDE-330 examination" } ] }
+  ]
+}

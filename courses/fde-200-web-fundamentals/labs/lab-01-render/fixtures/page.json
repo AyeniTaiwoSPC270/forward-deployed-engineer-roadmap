@@ -1,0 +1,47 @@
+{
+  "site": "Acme Support",
+  "title": "Invoices \u2014 Acme Support",
+  "lang": "en",
+  "heading": "Invoices",
+  "intro": "Everything waiting for approval, newest first.",
+  "items": [
+    {
+      "name": "Order #1042",
+      "href": "/m/1"
+    },
+    {
+      "name": "Order #1043",
+      "href": "/m/2"
+    }
+  ],
+  "images": [
+    {
+      "src": "/logo.png",
+      "alt": "Acme Support",
+      "width": 32,
+      "height": 32
+    }
+  ],
+  "form": {
+    "action": "/invoices",
+    "fields": [
+      {
+        "name": "amount",
+        "label": "Amount (USD)",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "due",
+        "label": "Due date",
+        "type": "date",
+        "required": true
+      },
+      {
+        "name": "note",
+        "label": "Note",
+        "type": "textarea"
+      }
+    ]
+  }
+}

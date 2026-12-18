@@ -1,0 +1,10 @@
+# stack
+push 1
+push 2
+dump
+pop
+size
+cap
+push 3
+peek
+dump

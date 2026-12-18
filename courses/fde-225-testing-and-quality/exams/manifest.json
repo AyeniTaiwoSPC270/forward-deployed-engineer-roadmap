@@ -1,0 +1,21 @@
+{
+  "code": "FDE-225",
+  "kind": "exam",
+  "slug": "exams",
+  "title": "Testing & Quality Engineering — examination",
+  "short": "Testing & Quality Engineering — examination paper",
+  "lede": "Three hours, 100 marks, closed book: concepts, a pricing trace, four diagnosis cases from real pipeline output, and a rescue plan for a suite nobody trusts.",
+  "motif": "E25",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · 3 hours · pass 70",
+  "weeks": "Week 42",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "Section A tests the vocabulary precisely: coverage versus verification, the four doubles, the adapter rule, flake taxonomy, mutation score, and what a skipped check does to a gate. Section B traces a pricing function with integer floor division and asks which mutant a test can and cannot kill. Section C gives four failure logs — a float rounding failure across architectures, a live vendor call, a timing-dependent browser test, and a suite that fails only in random order — and asks for cause, next observation, and fix. Section D asks for a written plan to rescue a 22-minute pipeline with two commented-out tests.",
+  "parts": [
+    { "kicker": "The paper", "title": "FDE-225 Examination",
+      "chapters": [ { "file": "exam-01.md", "kicker": "100 marks · 3 hours", "toc": "Testing & Quality Engineering" } ] }
+  ]
+}

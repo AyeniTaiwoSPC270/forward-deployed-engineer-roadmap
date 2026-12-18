@@ -1,0 +1,21 @@
+{
+  "code": "FDE-305",
+  "kind": "exam",
+  "slug": "exams",
+  "title": "Integrations — examination",
+  "short": "Integrations — examination paper",
+  "lede": "Three hours, 100 marks: PKCE and webhook signatures, a retry trace, queue and idempotency traces, five failure diagnoses, and a full warehouse-to-payments integration contract with failure handling and handover.",
+  "motif": "E05",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · 3 hours · pass 70",
+  "weeks": "Week 49",
+  "term": "Term 3 · Product and delivery",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "Section A covers the four boundary concerns, PKCE, raw-body signatures, timeout ambiguity, at-least-once versus exactly-once, and silent schema corruption. Section B computes six jittered delays, classifies five HTTP responses, traces a visibility-timeout queue to its dead letter, follows out-of-order events, and computes token expiry at the skew boundary. Section C diagnoses ack-before-durable-write, a triple charge from a timeout retry, a rotating-refresh-token race, an unbounded poison message, and a per-worker rate limit against a per-account quota. Section D designs the 4,000-order warehouse payment integration: endpoints, idempotency keys, timeout and retry table, webhook verification, failure paths, queues, dashboard, drills, and one explicitly admitted gap.",
+  "parts": [
+    { "kicker": "The paper", "title": "FDE-305 Examination",
+      "chapters": [ { "file": "exam-01.md", "kicker": "100 marks · 3 hours", "toc": "Integrations" } ] }
+  ]
+}

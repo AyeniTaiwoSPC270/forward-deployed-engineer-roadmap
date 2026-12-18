@@ -1,0 +1,29 @@
+{
+  "code": "FDE-230",
+  "kind": "labs",
+  "slug": "labs",
+  "title": "Engineering Practice — labs",
+  "short": "Engineering Practice — labs",
+  "lede": "Four command-line tools that make practice enforceable: a diff risk scanner, a release-notes generator, a documentation checker, and a pipeline planner with an exit code CI can gate on.",
+  "motif": "L30",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "4 labs · 20 hours of lab time",
+  "weeks": "Weeks 38–41",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Labs",
+  "about": "Lab 1 reads a unified diff and reports the six things reviewers miss — secrets, debug output, unresolved markers, broad handlers, source changes without tests, and diffs too large to review — with exact line numbers and an exit code. Lab 2 turns conventional commits into a semver bump and a changelog, skipping what it cannot parse rather than guessing. Lab 3 checks the documents that survive handover: README sections, relative links, ADR names and shapes. Lab 4 validates a CI job graph, groups it into parallel stages by longest distance, finds the critical path, and fails when the pipeline exceeds its budget. 106 hidden tests across the four, all standard library, all deterministic.",
+  "parts": [
+    { "kicker": "Before you start", "title": "How this lab manual works",
+      "chapters": [ { "file": "00-how-labs-work.md", "kicker": "Rules and marking", "toc": "How the four labs work" } ] },
+    { "kicker": "Week 38", "title": "Lab 1 — Diff review",
+      "chapters": [ { "file": "lab-01-diff-review/lab.md", "kicker": "Lab 1 · 5 hours", "toc": "A scanner for risky diffs" } ] },
+    { "kicker": "Week 39", "title": "Lab 2 — Release notes",
+      "chapters": [ { "file": "lab-02-release-notes/lab.md", "kicker": "Lab 2 · 4 hours", "toc": "Commits to changelog" } ] },
+    { "kicker": "Week 40", "title": "Lab 3 — Docs check",
+      "chapters": [ { "file": "lab-03-docs-check/lab.md", "kicker": "Lab 3 · 4 hours", "toc": "Documentation that survives" } ] },
+    { "kicker": "Week 41", "title": "Lab 4 — Pipeline plan",
+      "chapters": [ { "file": "lab-04-pipeline/lab.md", "kicker": "Lab 4 · 5 hours", "toc": "Stages, critical path, budget" } ] }
+  ]
+}

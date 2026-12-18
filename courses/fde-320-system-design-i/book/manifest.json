@@ -1,0 +1,211 @@
+{
+  "code": "FDE-320",
+  "kind": "book",
+  "slug": "book",
+  "title": "System Design I: contracts, capacity, consistency",
+  "short": "System Design I",
+  "lede": "The five decisions behind every architecture, the API contract as a promise, the arithmetic of capacity, the consistency tier per data type, and the failure path nobody drew.",
+  "motif": "20",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "3 credits · 110 hours · 15 h/week",
+  "weeks": "Weeks 53–57",
+  "term": "Term 3 · Product and delivery · 20 Sep – 24 Oct 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 3",
+  "about": "Design as a stack of five decisions: the unit of work, the source of truth, the consistency contract, the behaviour under slowness, and the growth plan. This book covers requirements with numbers, back-of-envelope arithmetic, API contracts with stable errors and idempotency, batch contracts and partial success, versioning and deprecation; capacity (QPS, storage, working set), Little's law and queueing, latency budgets and percentiles, load testing with a hypothesis, and caching with honest invalidation; consistency per operation, replication and read routing, transactions and anomalies, sagas and the outbox, index design and query shape, and identity, time, and state machines; failure modes and resilience patterns, multi-region and disaster recovery, queues and backpressure, and SLOs with error budgets; scaling reads and writes, derived data, file architecture, zero-downtime migrations, and cost; then the design review, the decision record, and the 45-minute interview.",
+  "parts": [
+    {
+      "kicker": "Part One",
+      "title": "Decisions and contracts",
+      "blurb": "Requirements, numbers, and the promise to strangers.",
+      "chapters": [
+        {
+          "file": "01-design-is-a-stack-of-decisions.md",
+          "kicker": "Chapter 1",
+          "toc": "Design is a stack of decisions"
+        },
+        {
+          "file": "02-requirements-and-numbers.md",
+          "kicker": "Chapter 2",
+          "toc": "Requirements and numbers"
+        },
+        {
+          "file": "03-back-of-envelope-arithmetic.md",
+          "kicker": "Chapter 3",
+          "toc": "Back-of-envelope arithmetic"
+        },
+        {
+          "file": "04-api-contracts.md",
+          "kicker": "Chapter 4",
+          "toc": "API contracts"
+        },
+        {
+          "file": "05-idempotency-and-batch-contracts.md",
+          "kicker": "Chapter 5",
+          "toc": "Idempotency and batch contracts"
+        },
+        {
+          "file": "06-versioning-and-evolution.md",
+          "kicker": "Chapter 6",
+          "toc": "Versioning and evolution"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Two",
+      "title": "Sizing and latency",
+      "blurb": "Arithmetic, queueing, and what a user actually waits for.",
+      "chapters": [
+        {
+          "file": "07-capacity-qps-and-storage.md",
+          "kicker": "Chapter 7",
+          "toc": "Capacity: QPS, storage, and the working set"
+        },
+        {
+          "file": "08-queueing-and-littles-law.md",
+          "kicker": "Chapter 8",
+          "toc": "Queueing and Little's law"
+        },
+        {
+          "file": "09-latency-budgets-and-percentiles.md",
+          "kicker": "Chapter 9",
+          "toc": "Latency budgets and percentiles"
+        },
+        {
+          "file": "10-load-testing.md",
+          "kicker": "Chapter 10",
+          "toc": "Load testing that reports a number"
+        },
+        {
+          "file": "11-caching-layers-and-invalidation.md",
+          "kicker": "Chapter 11",
+          "toc": "Caching: layers, invalidation, and hit rates"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Three",
+      "title": "State",
+      "blurb": "What a reader is allowed to see, and what the database actually promises.",
+      "chapters": [
+        {
+          "file": "12-consistency-per-operation.md",
+          "kicker": "Chapter 12",
+          "toc": "Consistency per operation"
+        },
+        {
+          "file": "13-replication-and-lag.md",
+          "kicker": "Chapter 13",
+          "toc": "Replication, lag, and read routing"
+        },
+        {
+          "file": "14-transactions-and-anomalies.md",
+          "kicker": "Chapter 14",
+          "toc": "Transactions, isolation, and anomalies"
+        },
+        {
+          "file": "15-sagas-and-the-outbox.md",
+          "kicker": "Chapter 15",
+          "toc": "Sagas and the outbox"
+        },
+        {
+          "file": "16-indexes-and-query-shape.md",
+          "kicker": "Chapter 16",
+          "toc": "Indexes and query shape"
+        },
+        {
+          "file": "17-identity-time-and-enums.md",
+          "kicker": "Chapter 17",
+          "toc": "Identity, time, and enums"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Four",
+      "title": "Failure",
+      "blurb": "What the user sees while it breaks.",
+      "chapters": [
+        {
+          "file": "18-failure-modes.md",
+          "kicker": "Chapter 18",
+          "toc": "Failure modes"
+        },
+        {
+          "file": "19-resilience-patterns.md",
+          "kicker": "Chapter 19",
+          "toc": "Resilience patterns and their cost"
+        },
+        {
+          "file": "20-multi-region-and-dr.md",
+          "kicker": "Chapter 20",
+          "toc": "Multi-region and disaster recovery"
+        },
+        {
+          "file": "21-async-and-backpressure.md",
+          "kicker": "Chapter 21",
+          "toc": "Queues, backpressure, and the async backlog"
+        },
+        {
+          "file": "22-slos-and-error-budgets.md",
+          "kicker": "Chapter 22",
+          "toc": "SLOs, SLIs, and error budgets"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Five",
+      "title": "Growth",
+      "blurb": "Scaling, derived data, migrations, and the bill.",
+      "chapters": [
+        {
+          "file": "23-scaling-reads-and-writes.md",
+          "kicker": "Chapter 23",
+          "toc": "Scaling reads and writes"
+        },
+        {
+          "file": "24-search-feeds-and-derived-data.md",
+          "kicker": "Chapter 24",
+          "toc": "Search, feeds, and derived data"
+        },
+        {
+          "file": "25-files-and-blob-architecture.md",
+          "kicker": "Chapter 25",
+          "toc": "Files and blob architecture"
+        },
+        {
+          "file": "26-zero-downtime-migrations.md",
+          "kicker": "Chapter 26",
+          "toc": "Migrations at scale, with zero downtime"
+        },
+        {
+          "file": "27-cost-as-a-design-constraint.md",
+          "kicker": "Chapter 27",
+          "toc": "Cost as a design constraint"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Six",
+      "title": "The review",
+      "blurb": "How to argue, decide, and be assessed.",
+      "chapters": [
+        {
+          "file": "28-tradeoffs-and-decision-records.md",
+          "kicker": "Chapter 28",
+          "toc": "Trade-offs and decision records"
+        },
+        {
+          "file": "29-the-design-review.md",
+          "kicker": "Chapter 29",
+          "toc": "The design review"
+        },
+        {
+          "file": "30-the-design-interview.md",
+          "kicker": "Chapter 30",
+          "toc": "The 45-minute design interview"
+        }
+      ]
+    }
+  ]
+}

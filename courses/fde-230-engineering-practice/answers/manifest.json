@@ -1,0 +1,23 @@
+{
+  "code": "FDE-230",
+  "kind": "answers",
+  "slug": "answers",
+  "title": "Engineering Practice — answers and marking",
+  "short": "Engineering Practice — answer book",
+  "lede": "Model answers for all four sections, including the pipeline arithmetic, the changelog strings, and the handover acceptance tests — plus the marking guide for E30.",
+  "motif": "A30",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "Answers · marking guide · oral defence",
+  "weeks": "Week 42",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Answers",
+  "about": "The answer book works each question the way the marker will: the pipeline finished times in B1, the exact changelog bullet in B4, the line-number count in B5, and the C cases resolved as cause, next observation, fix. The marking guide gives band descriptors and per-question notes: what a review-size answer is missing, why the digest matters in A3, why 21 and 24 beat 22 and 25, and why leaving a noisy alert in place fails D5.",
+  "parts": [
+    { "kicker": "After the paper", "title": "Answer book",
+      "chapters": [ { "file": "answers.md", "kicker": "Model answers", "toc": "Answers to E30" } ] },
+    { "kicker": "For markers", "title": "Marking guide",
+      "chapters": [ { "file": "marking.md", "kicker": "Bands and notes", "toc": "How E30 is marked" } ] }
+  ]
+}

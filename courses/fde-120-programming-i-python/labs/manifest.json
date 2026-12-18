@@ -1,0 +1,82 @@
+{
+  "code": "FDE-120",
+  "kind": "labs",
+  "slug": "labs",
+  "title": "Programming I: Python",
+  "short": "Programming I: Python — labs",
+  "lede": "Eight labs across nine weeks: repair broken functions from tracebacks, fold text safely, report stock from a CSV, summarise logs, dig through JSON, merge customer exports, ship a package, and clean a CRM export.",
+  "motif": "L20",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "8 labs · 35 hours of lab time",
+  "weeks": "Weeks 6–14",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Labs",
+  "about": "Every lab is a specification with hidden acceptance tests and a fixed command-line contract. The tests check stdout, files and exit codes rather than the shape of your code, so any design that honours the contract passes. Read the brief, build in submission/, run pytest.",
+  "parts": [
+    {
+      "kicker": "Before you start",
+      "title": "How this lab manual works",
+      "chapters": [
+        { "file": "00-how-labs-work.md", "kicker": "Rules and marking", "toc": "How the eight labs work" }
+      ]
+    },
+    {
+      "kicker": "Week 7",
+      "title": "Lab 1 — Triage",
+      "chapters": [
+        { "file": "lab-01-traceback-triage/lab.md", "kicker": "Lab 1 · 4 hours", "toc": "Read the traceback, repair the function" }
+      ]
+    },
+    {
+      "kicker": "Week 8",
+      "title": "Lab 2 — Textkit",
+      "chapters": [
+        { "file": "lab-02-textkit/lab.md", "kicker": "Lab 2 · 4 hours", "toc": "Text that survives contact with users" }
+      ]
+    },
+    {
+      "kicker": "Week 9",
+      "title": "Lab 3 — Stockcheck",
+      "chapters": [
+        { "file": "lab-03-stockcheck/lab.md", "kicker": "Lab 3 · 4 hours", "toc": "A stock report from a spreadsheet export" }
+      ]
+    },
+    {
+      "kicker": "Week 10",
+      "title": "Lab 4 — Parselog",
+      "chapters": [
+        { "file": "lab-04-parselog/lab.md", "kicker": "Lab 4 · 4 hours", "toc": "Reading a log file like an engineer" }
+      ]
+    },
+    {
+      "kicker": "Week 11",
+      "title": "Lab 5 — Jsondig",
+      "chapters": [
+        { "file": "lab-05-jsondig/lab.md", "kicker": "Lab 5 · 4 hours", "toc": "Digging through an API response" }
+      ]
+    },
+    {
+      "kicker": "Week 12",
+      "title": "Lab 6 — Mergecontacts",
+      "chapters": [
+        { "file": "lab-06-mergecontacts/lab.md", "kicker": "Lab 6 · 4 hours", "toc": "Two exports, one customer list" }
+      ]
+    },
+    {
+      "kicker": "Week 13",
+      "title": "Lab 7 — Logreport",
+      "chapters": [
+        { "file": "lab-07-logreport/lab.md", "kicker": "Lab 7 · 5 hours", "toc": "Shipping a package, not a script" }
+      ]
+    },
+    {
+      "kicker": "Week 14",
+      "title": "Lab 8 — Cleancrm",
+      "chapters": [
+        { "file": "lab-08-cleancrm/lab.md", "kicker": "Lab 8 · 6 hours", "toc": "The capstone: clean a CRM export" }
+      ]
+    }
+  ]
+}

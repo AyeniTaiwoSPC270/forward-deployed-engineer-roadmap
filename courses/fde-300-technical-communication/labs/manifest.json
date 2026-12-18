@@ -1,0 +1,29 @@
+{
+  "code": "FDE-300",
+  "kind": "labs",
+  "slug": "labs",
+  "title": "Technical Communication — labs",
+  "short": "Technical Communication — labs",
+  "lede": "Four tools that make documentation defects visible: a prose linter for long sentences, passive voice, and undefined acronyms; a README audit; a runbook validator; and an incident-update generator with a cadence.",
+  "motif": "L00",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "4 labs · 18 hours of lab time",
+  "weeks": "Weeks 43–45",
+  "term": "Term 3 · Product and delivery",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Labs",
+  "about": "Lab 1 lints prose for the three defects that make a procedure ambiguous: sentences over twenty words, passive constructions that hide the actor, and acronyms that are never expanded. Lab 2 audits a README for the sections that get a stranger to a running system, unclosed code fences, TODO markers, bare commands, and relative links. Lab 3 validates a runbook's mandatory sections and flags placeholders, steps without expected output, bundled actions, and unmarked destructive commands with their step numbers. Lab 4 renders the four-line incident update, computes duration across time zones, applies a severity cadence, and marks an update overdue at the exact boundary. 74 hidden tests, all standard library, all deterministic.",
+  "parts": [
+    { "kicker": "Before you start", "title": "How this lab manual works",
+      "chapters": [ { "file": "00-how-labs-work.md", "kicker": "Rules and marking", "toc": "How the four labs work" } ] },
+    { "kicker": "Week 43", "title": "Lab 1 — Prose linter",
+      "chapters": [ { "file": "lab-01-prose-lint/lab.md", "kicker": "Lab 1 · 4 hours", "toc": "Length, passive, acronyms" } ] },
+    { "kicker": "Week 43", "title": "Lab 2 — README audit",
+      "chapters": [ { "file": "lab-02-readme-audit/lab.md", "kicker": "Lab 2 · 4 hours", "toc": "Sections, fences, commands" } ] },
+    { "kicker": "Week 44", "title": "Lab 3 — Runbook validator",
+      "chapters": [ { "file": "lab-03-runbook-validator/lab.md", "kicker": "Lab 3 · 5 hours", "toc": "A runbook that works at 3 a.m." } ] },
+    { "kicker": "Week 45", "title": "Lab 4 — Incident updates",
+      "chapters": [ { "file": "lab-04-incident-update/lab.md", "kicker": "Lab 4 · 5 hours", "toc": "Four lines, on a cadence" } ] }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "code": "FDE-110",
+  "kind": "deck",
+  "slug": "deck",
+  "title": "Computing Foundations",
+  "short": "Computing Foundations",
+  "lede": "Twenty slides for five weeks: the machine, the kernel, addresses, DNS, HTTP, and the ladder you climb when something is down.",
+  "motif": "10",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "20 slides",
+  "weeks": "Weeks 4–8",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "mark": "FDE · Term 1"
+}

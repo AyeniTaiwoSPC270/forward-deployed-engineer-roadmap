@@ -1,0 +1,30 @@
+{
+  "code": "FDE-105",
+  "kind": "exam",
+  "slug": "exam",
+  "title": "Tools of the Trade",
+  "short": "Tools of the Trade — examination",
+  "lede": "Two hours, closed book, 100 marks. Permissions, pipes, scripts, Git, and one incident at 08:55. 70 marks to pass.",
+  "motif": "E05",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · 2 hours · pass 70",
+  "weeks": "End of week 6",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "This paper is about the machine, not about flags. Section C asks you to predict the damage in commands you did not write; Section E asks what you do when a customer is waiting. Sit it under time with no notes, then mark it with the separate answer book.",
+  "parts": [
+    {
+      "kicker": "Paper",
+      "title": "FDE-105 Examination",
+      "chapters": [
+        {
+          "file": "exam-01.md",
+          "kicker": "2 hours · 100 marks",
+          "toc": "Examination paper"
+        }
+      ]
+    }
+  ]
+}

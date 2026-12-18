@@ -1,0 +1,54 @@
+{
+  "code": "FDE-310",
+  "slug": "book",
+  "title": "Linux, Networking & Cloud Foundations",
+  "short": "Linux, Networking & Cloud Foundations",
+  "lede": "From here on, every bug you debug is either your code or something underneath it. Without the layer underneath — the process, the port, the DNS record, the firewall rule, the IAM policy — you cannot tell which, and you will spend your…",
+  "motif": "L",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "2.5 (60 hours)",
+  "weeks": "53–57",
+  "term": "22 Nov – 26 Dec 2027",
+  "author": "the programme author",
+  "shelf": "24 books",
+  "mark": "FDE · 310",
+  "about": "The course pack for FDE-310 Linux, Networking & Cloud Foundations. It contains the syllabus and its week-by-week plan, every assignment brief with its rubric, and the quiz paper — everything needed to work through the course on paper. Prerequisite: FDE-250.",
+  "parts": [
+    {
+      "kicker": "The course",
+      "title": "Plan of work",
+      "blurb": "Why the course exists, what you will be able to do at the end, the week it happens, and where to watch or read it.",
+      "chapters": [
+        {
+          "file": "00-course.md",
+          "kicker": "FDE-310 · Plan of work",
+          "toc": "Linux, Networking & Cloud Foundations — the plan of work"
+        }
+      ]
+    },
+    {
+      "kicker": "The work",
+      "title": "Assignment briefs",
+      "blurb": "Every brief, its rubric and its due week. Read the rubric before you start, not after.",
+      "chapters": [
+        {
+          "file": "01-work.md",
+          "kicker": "FDE-310 · Assignments",
+          "toc": "The work — briefs and rubrics"
+        }
+      ]
+    },
+    {
+      "kicker": "The check",
+      "title": "Quiz paper",
+      "blurb": "Closed book, timed. Answers live in the answer book so this volume can be handed to somebody else.",
+      "chapters": [
+        {
+          "file": "02-test.md",
+          "kicker": "FDE-310 · Quiz and exam",
+          "toc": "Test yourself — the paper"
+        }
+      ]
+    }
+  ]
+}

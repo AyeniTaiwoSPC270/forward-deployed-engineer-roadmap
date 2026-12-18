@@ -1,0 +1,128 @@
+# FDE-140 Examination — Mathematics I
+
+**2 hours · closed book · 100 marks · pass 70**
+
+Answer all questions. Show the reasoning; marks are attached to the steps named in each question. Calculators are not needed and are not permitted. A truth table may be drawn for any question in Section B.
+
+## Section A — Short answers (20 marks, 2 each)
+
+**A1.** Let `U = {1, 2, 3, 4, 5}`, `A = {1, 2, 3}` and `B = {3, 4}`. Give `A △ B` and `U \ (A ∪ B)`.
+
+**A2.** State De Morgan's two laws for sets, using a universe `U`.
+
+**A3.** Under the assignment `p = False`, `q = False`, give the truth value of `(p → q) ∧ (q → p)`.
+
+**A4.** Negate, with the quantifier flipped: "Every order has exactly one customer."
+
+**A5.** Fifty log files are placed into seven buckets. What is the smallest number that must be in the fullest bucket?
+
+**A6.** Give `C(10, 3)`, and state in one sentence what it counts.
+
+**A7.** How many integers from 1 to 100 are divisible by 4 or by 6? Show the inclusion–exclusion.
+
+**A8.** Compute `3^100 mod 7`, showing the reduction you used.
+
+**A9.** `T(n) = 2T(n/2) + n`, `T(1) = 1`. Give `T(n)` in Θ notation.
+
+**A10.** Classify: "Is there a subset of these 30 invoices whose amounts sum to exactly 10,000?" Name the class and say what that implies for an exact algorithm.
+
+## Section B — Reading code (25 marks)
+
+**B1 (12 marks).**
+
+```python
+def count_pairs(xs):
+    total = 0
+    for i in range(len(xs)):
+        for j in range(i + 1, len(xs)):
+            if xs[i] + xs[j] == 0:
+                total += 1
+    return total
+```
+
+1. Give the return value for `xs = [1, -1, 2, -2, 0, 3]`. (2)
+2. Give the exact number of times the `if` condition is evaluated for `len(xs) == 6`. (2)
+3. Give the closed form for the number of evaluations in terms of n, and say why. (3)
+4. Give the time complexity in Θ notation. (2)
+5. The function takes 40 ms on 1,000 elements. Estimate the time on 10,000, and state the assumption your estimate uses. (3)
+
+**B2 (13 marks).**
+
+```python
+def f(n):
+    if n <= 1:
+        return n
+    return f(n - 1) + f(n - 2)
+```
+
+1. Give `f(6)`. (2)
+2. Give the exact number of calls to `f` made while computing `f(6)`, including the outermost call. (3)
+3. The number of calls grows like `φⁿ` where `φ ≈ 1.618`. Explain in one sentence why the growth is exponential rather than linear, in terms of the call tree. (3)
+4. Give the time and space complexity of a memoised version that stores `f(k)` for each k. (3)
+5. Using `calls(n) = 2·F(n+1) − 1`, give the smallest n for which `calls(n)` exceeds one million. `F(27) = 196418`, `F(28) = 317811`, `F(29) = 514229`, `F(30) = 832040`. (2)
+
+## Section C — Diagnose the argument (25 marks)
+
+**C1 (8 marks).** A colleague "proves" that `(A \ B) ∪ B = A`:
+
+> Take any `x` in the left side. Either `x ∈ A` and `x ∉ B`, or `x ∈ B`. In the first case `x ∈ A`; in the second, since `B ⊆ A`, `x ∈ A`. So the left side is contained in `A`. Conversely, take `x ∈ A`; then `x ∈ A \ B` unless `x ∈ B`, in which case `x ∈ B`. So `A` is contained in the left side. Therefore the sets are equal.
+
+The claim is false. Identify the flaw, give a concrete counterexample with `U = {1, 2, 3, 4}`, and state the correct identity.
+
+**C2 (9 marks).**
+
+```python
+def crt(pairs):
+    x, M = 0, 1
+    for a, m in pairs:
+        for k in range(m):
+            if (x + M * k) % m == a % m:
+                x = x + M * k
+                M = M * m
+                break
+        else:
+            raise ValueError("inconsistent")
+    return x, M
+```
+
+1. Give the return value of `crt([(1, 4), (3, 6)])`, and verify both congruences hold. (3)
+2. The second component of the result is wrong. Say what it should be and why. (3)
+3. Give one consequence for a caller that uses the returned modulus to enumerate all solutions, and the one-word change that fixes the function. (3)
+
+**C3 (8 marks).** A student solves `T(n) = 2T(n/2) + n log n` as follows:
+
+> `a = 2`, `b = 2`, so `n^{log_b a} = n`. Here `f(n) = n log n` is larger than `n`, so this is case 3 of the master theorem, and `T(n) = Θ(n log n)`.
+
+1. Identify the error in the case selection. (3)
+2. Give the correct complexity. (3)
+3. Explain why "`f(n)` is larger than `n^{log_b a}`" is not the same as "`f(n)` is polynomially larger". (2)
+
+## Section D — Write code (20 marks)
+
+**D1 (12 marks).** Write `inverse_mod(a, m)`:
+
+- returns the unique `x` in `[0, m)` with `a·x ≡ 1 (mod m)`;
+- raises `ValueError` when no inverse exists;
+- works for `m >= 2` and does not use `pow(a, -1, m)`;
+- has a docstring stating the complexity in terms of m.
+
+Include the two-or-three lines of extended Euclid you rely on. (Marks: correctness 5, the no-inverse case 3, complexity statement 2, range normalisation 2.)
+
+**D2 (8 marks).** Write `classes(elements, pairs)`:
+
+- `elements` is a list of unique hashables, `pairs` a list of `(a, b)` pairs;
+- returns the equivalence classes generated by the pairs (the reflexive–symmetric–transitive closure), as a list of lists, each class sorted, and the classes sorted by their first element;
+- must not assume the input pairs are already an equivalence relation;
+- state the complexity.
+
+(Marks: correct grouping 4, order-independence 2, complexity 2.)
+
+## Section E — Judgement (10 marks)
+
+**E1 (5 marks).** A customer has 40 configuration options, 12 feature flags and 9 test environments, and asks for "full coverage". Give the three counts (pairs, flag combinations, total environment matrix), say which are feasible, and state your recommendation in one sentence.
+
+**E2 (5 marks).** A customer wants "the cheapest set of up to 30 upgrades that satisfies all compatibility rules" from a catalogue of 400, with 1,200 rules. Classify the problem, name the two approaches you would consider, and say what you would tell the customer about optimality.
+
+---
+
+**End of paper.** Total 100 marks. Pass 70.

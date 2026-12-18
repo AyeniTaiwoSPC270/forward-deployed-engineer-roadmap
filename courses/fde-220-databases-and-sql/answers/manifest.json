@@ -1,0 +1,27 @@
+{
+  "code": "FDE-220",
+  "kind": "answers",
+  "slug": "answers",
+  "title": "Databases & SQL",
+  "short": "Databases & SQL — model answers",
+  "lede": "Every row of the trace section, every defect named with its user-visible symptom, and the corrected DDL, indexes and payment handler — with the marks attached to each element.",
+  "motif": "A20",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · marker's copy",
+  "weeks": "End of week 38",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Answers",
+  "about": "Model answers for all four sections: the exact ordered rows for the trace questions, the reason Delta must appear with a count of zero, the four reasons `NOT IN` can return nothing, and a payment handler whose check happens inside the same `update` that writes. The marking guide separates naming a defect from repairing it, and specifies which plausible-looking fixes still lose marks — `sum(distinct ...)` for fan-out, or an index on `status` alone.",
+  "parts": [
+    {
+      "kicker": "Marker's copy",
+      "title": "FDE-220 Model Answers",
+      "chapters": [
+        { "file": "answers.md", "kicker": "Model answers", "toc": "Answers and marks" },
+        { "file": "marking.md", "kicker": "Marking guide", "toc": "Bands and section rules" }
+      ]
+    }
+  ]
+}

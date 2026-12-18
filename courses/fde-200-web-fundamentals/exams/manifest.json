@@ -1,0 +1,26 @@
+{
+  "code": "FDE-200",
+  "kind": "exam",
+  "slug": "exam",
+  "title": "Web Fundamentals: HTML, CSS, JavaScript",
+  "short": "Web Fundamentals — examination",
+  "lede": "Two hours, closed book, 100 marks. Specificity arithmetic, box-model measurements, a form to repair, three layouts and an event handler to diagnose, a contrast function and a delegated handler to write, and two delivery judgements.",
+  "motif": "E00",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · 2 hours · pass 70",
+  "weeks": "End of week 26",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "The paper tests the browser's rules as numbers: a specificity tuple, an occupied width, a collapsed gap, a contrast ratio. Section C diagnoses real layout and event bugs; section D writes the contrast function and a delegated handler, and section E asks what you would fix first and how you would know.",
+  "parts": [
+    {
+      "kicker": "Paper",
+      "title": "FDE-200 Examination",
+      "chapters": [
+        { "file": "exam-01.md", "kicker": "2 hours · 100 marks", "toc": "Examination paper" }
+      ]
+    }
+  ]
+}

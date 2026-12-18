@@ -1,0 +1,16 @@
+# product catalogue
+router 40
+routing 12
+route 55
+switch 30
+switchboard 4
+Router 5
+firewall 22
+firewalls 3
+gatway 2
+gateway 18
+loadbalancer 9
+cache 44
+caching 6
+cluster 15
+clustering 7

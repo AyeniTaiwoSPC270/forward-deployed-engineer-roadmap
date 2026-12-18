@@ -1,0 +1,82 @@
+{
+  "code": "FDE-130",
+  "kind": "labs",
+  "slug": "labs",
+  "title": "Programming II: Data Structures & Algorithms",
+  "short": "Programming II: DSA — labs",
+  "lede": "Eight labs across seven weeks: measure growth by counting operations, build a vector and a ring buffer, a hash table with tombstones, three instrumented sorts, a BST and a heap, four graph traversals, and an autocomplete with a trie and edit distance.",
+  "motif": "L20",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "8 labs · 38 hours of lab time",
+  "weeks": "Weeks 14–20",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Labs",
+  "about": "Every lab is a specification with hidden acceptance tests and a fixed command-line contract. Several labs also pin exact operation counts, so a correct-but-unmeasured implementation fails: the point of this course is knowing what a line costs, not only that it works.",
+  "parts": [
+    {
+      "kicker": "Before you start",
+      "title": "How this lab manual works",
+      "chapters": [
+        { "file": "00-how-labs-work.md", "kicker": "Rules and marking", "toc": "How the eight labs work" }
+      ]
+    },
+    {
+      "kicker": "Week 14",
+      "title": "Lab 1 — Growth",
+      "chapters": [
+        { "file": "lab-01-growth/lab.md", "kicker": "Lab 1 · 4 hours", "toc": "Measuring growth instead of guessing" }
+      ]
+    },
+    {
+      "kicker": "Week 15",
+      "title": "Lab 2 — Dynamic array",
+      "chapters": [
+        { "file": "lab-02-dynamic-array/lab.md", "kicker": "Lab 2 · 4 hours", "toc": "The dynamic array, capacity on show" }
+      ]
+    },
+    {
+      "kicker": "Week 15",
+      "title": "Lab 3 — Buffers",
+      "chapters": [
+        { "file": "lab-03-stack-queue-ring/lab.md", "kicker": "Lab 3 · 4 hours", "toc": "Stack, queue, and the ring that overwrites" }
+      ]
+    },
+    {
+      "kicker": "Week 16",
+      "title": "Lab 4 — Hashmap",
+      "chapters": [
+        { "file": "lab-04-hashmap/lab.md", "kicker": "Lab 4 · 5 hours", "toc": "Open addressing and tombstones" }
+      ]
+    },
+    {
+      "kicker": "Week 16",
+      "title": "Lab 5 — Sorts",
+      "chapters": [
+        { "file": "lab-05-sorts/lab.md", "kicker": "Lab 5 · 5 hours", "toc": "Three sorts, counted" }
+      ]
+    },
+    {
+      "kicker": "Week 17",
+      "title": "Lab 6 — Trees",
+      "chapters": [
+        { "file": "lab-06-trees/lab.md", "kicker": "Lab 6 · 5 hours", "toc": "A BST delete, and a heap for the top ten" }
+      ]
+    },
+    {
+      "kicker": "Week 17",
+      "title": "Lab 7 — Graphs",
+      "chapters": [
+        { "file": "lab-07-graphs/lab.md", "kicker": "Lab 7 · 5 hours", "toc": "Hops, order, and the cheapest route" }
+      ]
+    },
+    {
+      "kicker": "Week 18",
+      "title": "Lab 8 — Autocomplete",
+      "chapters": [
+        { "file": "lab-08-autocomplete/lab.md", "kicker": "Lab 8 · 6 hours", "toc": "Trie, edit distance, ranking" }
+      ]
+    }
+  ]
+}

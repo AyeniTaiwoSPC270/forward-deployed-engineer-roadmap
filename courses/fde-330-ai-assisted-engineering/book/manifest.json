@@ -1,0 +1,47 @@
+{
+  "code": "FDE-330",
+  "kind": "book",
+  "slug": "book",
+  "title": "AI-Assisted Engineering: specification, verification, evals",
+  "short": "AI-Assisted Engineering",
+  "lede": "An assistant that has read every public repository and none of yours: how to specify the work, what belongs in the window, why verification is the job, how to review a diff you did not write, how to eval a feature that calls a model, and how to ship it without losing the plot.",
+  "motif": "30",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "2 credits · 70 hours · 15 h/week",
+  "weeks": "Weeks 58–62",
+  "term": "Term 3 · Product and delivery · 1 Nov – 5 Dec 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 3",
+  "about": "The assistant as a junior with perfect recall and no context: strong on bounded tasks with cheap checks, blind to your invariants. Part One: what the model cannot know, the five-part task specification, and context engineering as a budget. Part Two: verification as a ladder from 'does it run' to 'read every line', and the seven smells of generated code with a worked diff. Part Three: evals with case sets, structural scoring, calibrated rubrics, a pinned model and a gate that blocks a merge; security and licensing, including prompt injection into an agent with tools, slopsquatting, secrets and copyleft. Part Four: team norms and honest metrics, agent loops and human checkpoints, and how to measure your own competence. Part Five: debugging with evidence, characterisation tests for legacy systems, documentation that survives, and a versioned prompt library. Part Six: prototypes that are deleted on purpose, and the ten-question launch review for a feature that calls a model in production.",
+  "parts": [
+    { "kicker": "Part One", "title": "Working with the model", "blurb": "What it knows, what you must tell it.", "chapters": [
+      { "file": "01-the-pair-that-doesnt-know-your-system.md", "kicker": "Chapter 1", "toc": "The pair that doesn't know your system" },
+      { "file": "02-specifying-the-task.md", "kicker": "Chapter 2", "toc": "Specifying the task" },
+      { "file": "03-context-engineering.md", "kicker": "Chapter 3", "toc": "Context engineering" }
+    ]},
+    { "kicker": "Part Two", "title": "Trust", "blurb": "Verification, review, and the evidence ladder.", "chapters": [
+      { "file": "04-verification-is-the-job.md", "kicker": "Chapter 4", "toc": "Verification is the job" },
+      { "file": "05-reviewing-generated-code.md", "kicker": "Chapter 5", "toc": "Reviewing generated code" }
+    ]},
+    { "kicker": "Part Three", "title": "Systems", "blurb": "Evals, security, licensing.", "chapters": [
+      { "file": "06-evals-for-ai-features.md", "kicker": "Chapter 6", "toc": "Evals for AI features" },
+      { "file": "07-security-and-licensing.md", "kicker": "Chapter 7", "toc": "Security and licensing" }
+    ]},
+    { "kicker": "Part Four", "title": "Practice and people", "blurb": "Teams, agents, and your own competence.", "chapters": [
+      { "file": "08-working-in-a-team.md", "kicker": "Chapter 8", "toc": "Working in a team" },
+      { "file": "09-agents-tools-and-loops.md", "kicker": "Chapter 9", "toc": "Agents, tools and loops" },
+      { "file": "10-measuring-yourself.md", "kicker": "Chapter 10", "toc": "Measuring yourself" }
+    ]},
+    { "kicker": "Part Five", "title": "Real systems, real words", "blurb": "Debugging, legacy code, documents, and prompts you keep.", "chapters": [
+      { "file": "11-debugging-with-a-model.md", "kicker": "Chapter 11", "toc": "Debugging with a model" },
+      { "file": "12-legacy-code-and-characterisation.md", "kicker": "Chapter 12", "toc": "Legacy code and characterisation tests" },
+      { "file": "13-writing-with-a-model.md", "kicker": "Chapter 13", "toc": "Writing with a model" },
+      { "file": "14-a-prompt-library.md", "kicker": "Chapter 14", "toc": "A prompt library" }
+    ]},
+    { "kicker": "Part Six", "title": "Shipping", "blurb": "Throwaway code, and the launch review.", "chapters": [
+      { "file": "15-prototyping-without-debt.md", "kicker": "Chapter 15", "toc": "Prototyping without debt" },
+      { "file": "16-shipping-an-ai-feature.md", "kicker": "Chapter 16", "toc": "Shipping an AI feature" }
+    ]}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "o-1042",
+  "status": "open",
+  "total": 12500,
+  "lines": [
+    { "sku": "SOCK-3", "qty": 2 },
+    { "sku": "MUG-1", "qty": 1 }
+  ],
+  "paid_at": null
+}

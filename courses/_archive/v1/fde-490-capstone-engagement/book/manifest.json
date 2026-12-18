@@ -1,0 +1,54 @@
+{
+  "code": "FDE-490",
+  "slug": "book",
+  "title": "Capstone: Forward Deployed Engagement",
+  "short": "Capstone",
+  "lede": "This is the artefact you will actually talk about in interviews. Not a course project — an engagement: a real user with a real problem, a discovery, a scoped build, a live deployment, a measured outcome, a handover, and a written…",
+  "motif": "C",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "5 (120 hours)",
+  "weeks": "105–114",
+  "term": "20 Nov 2028 – 28 Jan 2029",
+  "author": "the programme author",
+  "shelf": "24 books",
+  "mark": "FDE · 490",
+  "about": "The course pack for FDE-490 Capstone: Forward Deployed Engagement. It contains the syllabus and its week-by-week plan, every assignment brief with its rubric, and the quiz paper — everything needed to work through the course on paper. Prerequisite: All Semesters 1–4.",
+  "parts": [
+    {
+      "kicker": "The course",
+      "title": "Plan of work",
+      "blurb": "Why the course exists, what you will be able to do at the end, the week it happens, and where to watch or read it.",
+      "chapters": [
+        {
+          "file": "00-course.md",
+          "kicker": "FDE-490 · Plan of work",
+          "toc": "Capstone: Forward Deployed Engagement — the plan of work"
+        }
+      ]
+    },
+    {
+      "kicker": "The work",
+      "title": "Assignment briefs",
+      "blurb": "Every brief, its rubric and its due week. Read the rubric before you start, not after.",
+      "chapters": [
+        {
+          "file": "01-work.md",
+          "kicker": "FDE-490 · Assignments",
+          "toc": "The work — briefs and rubrics"
+        }
+      ]
+    },
+    {
+      "kicker": "The check",
+      "title": "Quiz paper",
+      "blurb": "Closed book, timed. Answers live in the answer book so this volume can be handed to somebody else.",
+      "chapters": [
+        {
+          "file": "02-test.md",
+          "kicker": "FDE-490 · Quiz and exam",
+          "toc": "Test yourself — the paper"
+        }
+      ]
+    }
+  ]
+}

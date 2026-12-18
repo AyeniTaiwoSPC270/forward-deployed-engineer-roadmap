@@ -1,0 +1,31 @@
+{
+  "code": "FDE-205",
+  "kind": "labs",
+  "slug": "labs",
+  "title": "TypeScript in Depth",
+  "short": "TypeScript in Depth — labs",
+  "lede": "Five tools across four weeks: a structural assignability checker, a narrowing engine, a generic inference engine, a mapped-type evaluator, and a runtime parser with field-level errors.",
+  "motif": "L05",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "5 labs · 26 hours of lab time",
+  "weeks": "Weeks 24–27",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Labs",
+  "about": "Each lab reimplements an algorithm the TypeScript compiler runs, in Python, against a JSON type language: assignability with reasons and paths, narrowing over unions, inference with constraints, mapped and conditional type evaluation, and the runtime parser that turns unknown input into a typed value or a list of field errors. The hidden tests check exact reasons, exact paths and exact exit codes.",
+  "parts": [
+    { "kicker": "Before you start", "title": "How this lab manual works",
+      "chapters": [ { "file": "00-how-labs-work.md", "kicker": "Rules and marking", "toc": "How the five labs work" } ] },
+    { "kicker": "Week 24", "title": "Lab 1 — Assign",
+      "chapters": [ { "file": "lab-01-assign/lab.md", "kicker": "Lab 1 · 5 hours", "toc": "Decide assignability, and say why" } ] },
+    { "kicker": "Week 25", "title": "Lab 2 — Narrow",
+      "chapters": [ { "file": "lab-02-narrow/lab.md", "kicker": "Lab 2 · 5 hours", "toc": "Narrow a union, step by step" } ] },
+    { "kicker": "Week 25", "title": "Lab 3 — Infer",
+      "chapters": [ { "file": "lab-03-infer/lab.md", "kicker": "Lab 3 · 5 hours", "toc": "Infer type arguments and check them" } ] },
+    { "kicker": "Week 26", "title": "Lab 4 — Map",
+      "chapters": [ { "file": "lab-04-map/lab.md", "kicker": "Lab 4 · 5 hours", "toc": "Evaluate mapped and conditional types" } ] },
+    { "kicker": "Week 27", "title": "Lab 5 — Parse",
+      "chapters": [ { "file": "lab-05-parse/lab.md", "kicker": "Lab 5 · 6 hours", "toc": "Parse untrusted data, with paths" } ] }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "code": "FDE-210",
+  "kind": "exam",
+  "slug": "exam",
+  "title": "Frontend Engineering: React",
+  "short": "Frontend Engineering — examination",
+  "lede": "Two hours, closed book, 100 marks. Elements versus nodes, snapshot semantics, index keys, stale effects, a fetch race, memoisation that never hits, and three pieces of React to write — including an accessible filter group.",
+  "motif": "E10",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · 2 hours · pass 70",
+  "weeks": "End of week 33",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "The paper tests the render model as a set of predictable consequences: what a component closes over, what a key preserves, when an effect re-runs, and when a memo is pure overhead. Section C diagnoses a lost-input list, a leaking interval and a stale title; section D writes a debounce hook, a derived search hook and an accessible radio group.",
+  "parts": [
+    {
+      "kicker": "Paper",
+      "title": "FDE-210 Examination",
+      "chapters": [
+        { "file": "exam-01.md", "kicker": "2 hours · 100 marks", "toc": "Examination paper" }
+      ]
+    }
+  ]
+}

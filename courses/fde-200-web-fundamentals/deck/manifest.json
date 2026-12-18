@@ -1,0 +1,26 @@
+{
+  "code": "FDE-200",
+  "kind": "deck",
+  "slug": "deck",
+  "title": "Web Fundamentals: HTML, CSS, JavaScript",
+  "short": "Web Fundamentals — lecture deck",
+  "lede": "Twenty-two slides for the six-week course: the browser pipeline, specificity and the box model, flex distribution, the three event phases, the four cache states, accessibility and performance budgets, and what the labs and the exam ask for.",
+  "motif": "00",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "22 slides · lecture deck",
+  "weeks": "Weeks 21–26",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Lecture deck",
+  "about": "The deck follows the book's four parts and ends on the labs: each of the eight tools is one slide of mechanism and one of contract. Numbers are on the slides on purpose — a specificity tuple, 372, 4.54, a 304 — because the course is about being able to compute them.",
+  "parts": [
+    {
+      "kicker": "Lecture",
+      "title": "Web Fundamentals",
+      "chapters": [
+        { "file": "deck.md", "kicker": "22 slides", "toc": "Lecture deck" }
+      ]
+    }
+  ]
+}

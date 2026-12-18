@@ -1,0 +1,30 @@
+{
+  "code": "FDE-360",
+  "slug": "answers",
+  "title": "Answer Book",
+  "short": "Answers & marking notes",
+  "lede": "Marking companion to FDE-360 Support Engineering & Incident Response. Keep it closed until you have written your answers down.",
+  "motif": "S",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "Companion to FDE-360 · 1.5 (36 hours)",
+  "weeks": "76–78",
+  "term": "24 Apr – 14 May 2028",
+  "author": "the programme author",
+  "shelf": "24 books",
+  "mark": "FDE · Answer book",
+  "about": "The marking companion to the FDE-360 course pack: quiz and exam answers with the notes that explain what a half-correct answer is missing.",
+  "parts": [
+    {
+      "kicker": "Marking",
+      "title": "Keys and guides",
+      "blurb": "Mark in a different colour, on the day you submit.",
+      "chapters": [
+        {
+          "file": "../quiz-key.md",
+          "kicker": "FDE-360 · Quiz and exam",
+          "toc": "Answers, with marking notes"
+        }
+      ]
+    }
+  ]
+}

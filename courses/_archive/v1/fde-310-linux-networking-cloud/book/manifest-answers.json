@@ -1,0 +1,30 @@
+{
+  "code": "FDE-310",
+  "slug": "answers",
+  "title": "Answer Book",
+  "short": "Answers & marking notes",
+  "lede": "Marking companion to FDE-310 Linux, Networking & Cloud Foundations. Keep it closed until you have written your answers down.",
+  "motif": "L",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "Companion to FDE-310 · 2.5 (60 hours)",
+  "weeks": "53–57",
+  "term": "22 Nov – 26 Dec 2027",
+  "author": "the programme author",
+  "shelf": "24 books",
+  "mark": "FDE · Answer book",
+  "about": "The marking companion to the FDE-310 course pack: quiz and exam answers with the notes that explain what a half-correct answer is missing.",
+  "parts": [
+    {
+      "kicker": "Marking",
+      "title": "Keys and guides",
+      "blurb": "Mark in a different colour, on the day you submit.",
+      "chapters": [
+        {
+          "file": "../quiz-key.md",
+          "kicker": "FDE-310 · Quiz and exam",
+          "toc": "Answers, with marking notes"
+        }
+      ]
+    }
+  ]
+}

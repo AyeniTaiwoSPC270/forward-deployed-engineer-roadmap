@@ -1,0 +1,31 @@
+{
+  "code": "FDE-215",
+  "kind": "labs",
+  "slug": "labs",
+  "title": "Backend Engineering: FastAPI",
+  "short": "Backend Engineering: FastAPI — labs",
+  "lede": "Five tools that build the request pipeline by hand: a router with converters and 405 handling, a schema validator with field-level errors, a dependency resolver with caching and overrides, an exception-to-response mapper, and keyset pagination with an opaque cursor.",
+  "motif": "L15",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "5 labs · 24 hours of lab time",
+  "weeks": "Weeks 30–34",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Labs",
+  "about": "Each lab takes one mechanism FastAPI hides and makes it executable in plain Python: segment-by-segment route matching with registration order and Allow headers, validation that reports every field error at a root-first path, dependency resolution that builds each provider once and refuses cycles, dispatch over an exception hierarchy with header rules, and keyset pagination whose cursor is opaque base64url. The hidden tests check exact JSON, exact exit codes and the boundary cases that break real services.",
+  "parts": [
+    { "kicker": "Before you start", "title": "How this lab manual works",
+      "chapters": [ { "file": "00-how-labs-work.md", "kicker": "Rules and marking", "toc": "How the five labs work" } ] },
+    { "kicker": "Week 30", "title": "Lab 1 — Route",
+      "chapters": [ { "file": "lab-01-route/lab.md", "kicker": "Lab 1 · 5 hours", "toc": "Match a request to a handler" } ] },
+    { "kicker": "Week 31", "title": "Lab 2 — Validate",
+      "chapters": [ { "file": "lab-02-validate/lab.md", "kicker": "Lab 2 · 5 hours", "toc": "Turn untrusted JSON into typed values" } ] },
+    { "kicker": "Week 32", "title": "Lab 3 — Dependencies",
+      "chapters": [ { "file": "lab-03-deps/lab.md", "kicker": "Lab 3 · 4 hours", "toc": "Resolve a provider graph once per request" } ] },
+    { "kicker": "Week 33", "title": "Lab 4 — Errors",
+      "chapters": [ { "file": "lab-04-errors/lab.md", "kicker": "Lab 4 · 5 hours", "toc": "Map exceptions to responses" } ] },
+    { "kicker": "Week 34", "title": "Lab 5 — Pagination",
+      "chapters": [ { "file": "lab-05-paginate/lab.md", "kicker": "Lab 5 · 5 hours", "toc": "Page with a cursor that never repeats a row" } ] }
+  ]
+}

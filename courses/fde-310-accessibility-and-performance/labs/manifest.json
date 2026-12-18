@@ -1,0 +1,29 @@
+{
+  "code": "FDE-310",
+  "kind": "labs",
+  "slug": "labs",
+  "title": "Accessibility & Performance — labs",
+  "short": "Accessibility & Performance — labs",
+  "lede": "Four tools that make the interface measurable: a WCAG contrast calculator, a semantic HTML audit, a Core Web Vitals budget checker, and a cache-policy auditor.",
+  "motif": "L10",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "4 labs · 13 hours of lab time",
+  "weeks": "Weeks 47–50",
+  "term": "Term 3 · Product and delivery",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Labs",
+  "about": "Lab 1 computes relative luminance and the WCAG contrast ratio, applies AA and AAA thresholds for normal and large text, blends translucent colours, and audits a palette. Lab 2 parses HTML and reports missing h1s, heading skips, images without alt, unnamed buttons, unlabelled inputs, and div buttons. Lab 3 computes nearest-rank percentiles, rates LCP/INP/CLS at the official boundaries, and lists every metric that breaches a budget. Lab 4 parses Cache-Control, applies shared-cache precedence, checks freshness, matches weak and listed ETags, and flags unsafe combinations before a CDN acts on them. 85 hidden tests, all offline, all deterministic.",
+  "parts": [
+    { "kicker": "Before you start", "title": "How this lab manual works",
+      "chapters": [ { "file": "00-how-labs-work.md", "kicker": "Rules and marking", "toc": "How the four labs work" } ] },
+    { "kicker": "Week 47", "title": "Lab 1 — Contrast",
+      "chapters": [ { "file": "lab-01-contrast/lab.md", "kicker": "Lab 1 · 3 hours", "toc": "Luminance and ratios" } ] },
+    { "kicker": "Week 48", "title": "Lab 2 — Semantic audit",
+      "chapters": [ { "file": "lab-02-semantic-audit/lab.md", "kicker": "Lab 2 · 4 hours", "toc": "The accessibility tree" } ] },
+    { "kicker": "Week 49", "title": "Lab 3 — Performance budget",
+      "chapters": [ { "file": "lab-03-perf-budget/lab.md", "kicker": "Lab 3 · 3 hours", "toc": "Percentiles and budgets" } ] },
+    { "kicker": "Week 50", "title": "Lab 4 — Cache policy",
+      "chapters": [ { "file": "lab-04-cache-policy/lab.md", "kicker": "Lab 4 · 3 hours", "toc": "Freshness and safety" } ] }
+  ]
+}

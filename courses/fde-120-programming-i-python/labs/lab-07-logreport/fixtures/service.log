@@ -1,0 +1,7 @@
+2026-03-04T09:12:33Z INFO api: request started
+2026-03-04T09:12:34Z INFO api: request finished 200
+2026-03-04T09:13:01Z WARN worker: queue depth 120
+2026-03-04T09:13:02Z ERROR payment: gateway timeout
+2026-03-04T09:13:10Z ERROR payment: gateway timeout
+2026-03-04T09:14:00Z DEBUG cache: hit ratio 0.93
+garbage

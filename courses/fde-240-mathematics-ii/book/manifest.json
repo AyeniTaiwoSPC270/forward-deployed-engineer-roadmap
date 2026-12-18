@@ -1,0 +1,169 @@
+{
+  "code": "FDE-240",
+  "kind": "book",
+  "slug": "book",
+  "title": "Mathematics II: probability and linear algebra",
+  "short": "Mathematics II",
+  "lede": "The two languages behind every model you will deploy: probability for uncertainty that does not lie, linear algebra for data as geometry — with the arithmetic done by hand before it is done by a library.",
+  "motif": "40",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "2 credits · 60 hours · 15 h/week",
+  "weeks": "Weeks 28–42",
+  "term": "Term 2 · Software craft · 15 Feb – 20 Jun 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 2",
+  "about": "Most engineers meet probability as a library call and linear algebra as a matrix multiplication, and then cannot tell when the library is wrong. This book rebuilds both from the definitions: counting and conditional probability, Bayes as a working tool, random variables and the four distributions that cover most production questions, expectation and variance with their traps, the law of large numbers and the central limit theorem, confidence intervals you can defend to a client, vectors and projections, matrices as transformations, solving systems and what rank tells you, least squares from the normal equations to gradient descent, and eigenvalues as the directions a transformation cannot bend. Every result is computed by hand at least once, then checked in Python.",
+  "parts": [
+    {
+      "kicker": "Part One",
+      "title": "Probability",
+      "blurb": "Uncertainty has rules. Learn them before you let a library apply them for you.",
+      "chapters": [
+        {
+          "file": "01-probability.md",
+          "kicker": "Chapter 1",
+          "toc": "Probability, counting, and the sample space"
+        },
+        {
+          "file": "02-conditional-bayes.md",
+          "kicker": "Chapter 2",
+          "toc": "Conditioning and Bayes"
+        },
+        {
+          "file": "03-random-variables.md",
+          "kicker": "Chapter 3",
+          "toc": "Random variables"
+        },
+        {
+          "file": "04-distributions.md",
+          "kicker": "Chapter 4",
+          "toc": "Four distributions that do the work"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Two",
+      "title": "Inference",
+      "blurb": "From a sample to a claim, with an honest statement of how wrong the claim might be.",
+      "chapters": [
+        {
+          "file": "05-expectation-variance.md",
+          "kicker": "Chapter 5",
+          "toc": "Expectation and variance"
+        },
+        {
+          "file": "06-laws-and-limits.md",
+          "kicker": "Chapter 6",
+          "toc": "Large numbers and the central limit"
+        },
+        {
+          "file": "07-estimation.md",
+          "kicker": "Chapter 7",
+          "toc": "Estimation and intervals"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Three",
+      "title": "Linear algebra",
+      "blurb": "Vectors are data, matrices are transformations, and the interesting question is always which direction survives.",
+      "chapters": [
+        {
+          "file": "08-vectors.md",
+          "kicker": "Chapter 8",
+          "toc": "Vectors, distance, projection"
+        },
+        {
+          "file": "09-matrices.md",
+          "kicker": "Chapter 9",
+          "toc": "Matrices as transformations"
+        },
+        {
+          "file": "10-systems-rank.md",
+          "kicker": "Chapter 10",
+          "toc": "Systems, rank, and inverses"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Four",
+      "title": "Fitting",
+      "blurb": "The mathematics of a line through data, and of the directions that matter most.",
+      "chapters": [
+        {
+          "file": "11-least-squares.md",
+          "kicker": "Chapter 11",
+          "toc": "Least squares and regression"
+        },
+        {
+          "file": "12-eigen-pca.md",
+          "kicker": "Chapter 12",
+          "toc": "Eigenvalues, PCA, and a reference"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Five",
+      "title": "Deciding with data",
+      "blurb": "Simulation, tests, regression, optimisation, information and time — the arithmetic of an actual decision, done honestly and checked.",
+      "chapters": [
+        {
+          "file": "13-monte-carlo.md",
+          "kicker": "Chapter 13",
+          "toc": "Simulation: when the maths is too hard"
+        },
+        {
+          "file": "14-hypothesis-tests.md",
+          "kicker": "Chapter 14",
+          "toc": "Tests, errors, and decisions"
+        },
+        {
+          "file": "15-multiple-regression.md",
+          "kicker": "Chapter 15",
+          "toc": "Regression with more than one cause"
+        },
+        {
+          "file": "16-optimisation.md",
+          "kicker": "Chapter 16",
+          "toc": "Optimisation: the best you can afford"
+        },
+        {
+          "file": "17-information-theory.md",
+          "kicker": "Chapter 17",
+          "toc": "Information, entropy, divergence"
+        },
+        {
+          "file": "18-high-dimensions.md",
+          "kicker": "Chapter 18",
+          "toc": "Life in high dimensions"
+        },
+        {
+          "file": "19-time-series.md",
+          "kicker": "Chapter 19",
+          "toc": "Time series and the baseline"
+        },
+        {
+          "file": "20-numerics.md",
+          "kicker": "Chapter 20",
+          "toc": "Numbers that are not exact"
+        },
+        {
+          "file": "21-queueing.md",
+          "kicker": "Chapter 21",
+          "toc": "Queues: the mathematics of waiting"
+        },
+        {
+          "file": "22-graphs.md",
+          "kicker": "Chapter 22",
+          "toc": "Graphs: systems as nodes and edges"
+        },
+        {
+          "file": "23-decisions.md",
+          "kicker": "Chapter 23",
+          "toc": "Deciding under uncertainty"
+        }
+      ]
+    }
+  ]
+}

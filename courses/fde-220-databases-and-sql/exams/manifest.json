@@ -1,0 +1,26 @@
+{
+  "code": "FDE-220",
+  "kind": "exam",
+  "slug": "exam",
+  "title": "Databases & SQL",
+  "short": "Databases & SQL — examination",
+  "lede": "Two hours, 100 marks. Exact row traces with NULLs and left joins, four production defects to diagnose, and a schema, an index set and a payment handler to write.",
+  "motif": "E20",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · 2 hours · pass 70",
+  "weeks": "End of week 38",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "The paper asks for rows, not descriptions: section B gives one fixture and four queries whose answers depend on NULLs, `ON` versus `WHERE`, and the ordering of a composite index. Section C diagnoses the four defects that cause most data incidents — `NOT IN` with NULLs, fan-out doubling a money total, an N+1, and a schema with no constraints. Section D writes the customer summary, justifies three indexes including the one that should not exist, and repairs a payment handler that can double-charge.",
+  "parts": [
+    {
+      "kicker": "Paper",
+      "title": "FDE-220 Examination",
+      "chapters": [
+        { "file": "exam-01.md", "kicker": "2 hours · 100 marks", "toc": "Examination paper" }
+      ]
+    }
+  ]
+}

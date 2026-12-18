@@ -1,0 +1,208 @@
+{
+  "code": "FDE-210",
+  "kind": "book",
+  "slug": "book",
+  "title": "Frontend Engineering: React",
+  "short": "Frontend Engineering",
+  "lede": "React as a rendering model, not a bag of hooks: elements as descriptions, state as a snapshot, identity as the thing reconciliation preserves, effects as synchronisation, and a component tree you can change without fear.",
+  "motif": "10",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "4 credits · 120 hours · 15 h/week",
+  "weeks": "Weeks 27–33",
+  "term": "Term 2 · Software craft · 1 Mar – 11 Apr 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 2",
+  "about": "This is a book about the model behind React: a component is a function from props and state to a description of the UI, and the runtime is the thing that compares one description with the next. Once you can see the description, the snapshot, the identity and the commit, the hooks stop being rules to memorise and start being consequences. Every chapter builds one screen of a real invoice application, and the labs make the reconciler and the effect scheduler execute.",
+  "parts": [
+    {
+      "kicker": "Part One",
+      "title": "Components",
+      "chapters": [
+        {
+          "file": "01-why-components.md",
+          "kicker": "Chapter 1",
+          "toc": "Why components, and what React actually promises"
+        },
+        {
+          "file": "02-jsx-and-rendering.md",
+          "kicker": "Chapter 2",
+          "toc": "JSX, elements, and the render phase"
+        },
+        {
+          "file": "03-props-and-composition.md",
+          "kicker": "Chapter 3",
+          "toc": "Props, children, and composition"
+        },
+        {
+          "file": "04-state-and-snapshots.md",
+          "kicker": "Chapter 4",
+          "toc": "State is a snapshot, not a variable"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Two",
+      "title": "State that survives",
+      "chapters": [
+        {
+          "file": "05-derived-state.md",
+          "kicker": "Chapter 5",
+          "toc": "Derived state, reducers, and the single source of truth"
+        },
+        {
+          "file": "06-lists-and-identity.md",
+          "kicker": "Chapter 6",
+          "toc": "Lists, keys, and why identity matters"
+        },
+        {
+          "file": "07-forms.md",
+          "kicker": "Chapter 7",
+          "toc": "Forms: controlled, uncontrolled, and validated"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Three",
+      "title": "Effects and data",
+      "chapters": [
+        {
+          "file": "08-effects.md",
+          "kicker": "Chapter 8",
+          "toc": "Effects: synchronising with the outside world"
+        },
+        {
+          "file": "09-fetching.md",
+          "kicker": "Chapter 9",
+          "toc": "Fetching, races, and cancellation"
+        },
+        {
+          "file": "10-custom-hooks.md",
+          "kicker": "Chapter 10",
+          "toc": "Custom hooks and the rules behind the rules"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Four",
+      "title": "At scale",
+      "chapters": [
+        {
+          "file": "11-context-and-structure.md",
+          "kicker": "Chapter 11",
+          "toc": "Context, prop drilling, and component structure"
+        },
+        {
+          "file": "12-performance.md",
+          "kicker": "Chapter 12",
+          "toc": "Re-renders, memoisation, and measuring first"
+        },
+        {
+          "file": "13-testing-and-reference.md",
+          "kicker": "Chapter 13",
+          "toc": "Testing behaviour, and the reference shelf"
+        }
+      ]
+    },
+    {
+      "title": "Part Five — The rest of the browser",
+      "chapters": [
+        {
+          "title": "Routing: the URL is the state",
+          "file": "14-routing.md",
+          "summary": "The URL as the single source of truth, nested routes, search-param state, loaders, code splitting and navigation guards."
+        },
+        {
+          "title": "Server state is not client state",
+          "file": "15-server-state.md",
+          "summary": "Keyed caches, stale time, invalidation, optimistic updates, pagination and the four states every data view needs."
+        },
+        {
+          "title": "Layout: why it looks wrong",
+          "file": "16-css-layout.md",
+          "summary": "The box model, flex, grid, positioning, stacking contexts, units, responsive type and how to debug an overflow."
+        },
+        {
+          "title": "Accessibility: what is required",
+          "file": "17-accessibility.md",
+          "summary": "Semantics, labels, focus management, live regions, contrast, keyboard completeness and a cheap audit."
+        },
+        {
+          "title": "Dates, numbers, and the rest of the world",
+          "file": "18-i18n.md",
+          "summary": "Intl formatting, timezone traps, plurals, currency in minor units, RTL and translation workflow."
+        },
+        {
+          "title": "What the browser already does",
+          "file": "19-browser-apis.md",
+          "summary": "Storage, clipboard, files, dialog and popover, observers, workers, capability detection and network awareness."
+        },
+        {
+          "title": "The build, end to end",
+          "file": "20-build.md",
+          "summary": "Transform, resolve, bundle, optimise; environment variables, bundle size, caching headers and CI order."
+        },
+        {
+          "title": "A component library that does not rot",
+          "file": "21-design-systems.md",
+          "summary": "Tokens, component APIs, compound components, documentation, governance and a migration path."
+        },
+        {
+          "title": "When things break",
+          "file": "22-errors-and-offline.md",
+          "summary": "Error boundaries, reporting with source maps, retries, offline queues with idempotency and graceful degradation."
+        },
+        {
+          "title": "The browser is hostile ground",
+          "file": "23-frontend-security.md",
+          "summary": "XSS surfaces, CSP, token storage, third-party scripts, client-side authorisation and the pre-launch list."
+        },
+        {
+          "title": "Speed that users can feel",
+          "file": "24-web-vitals.md",
+          "summary": "LCP, INP and CLS: how to measure both lab and field, and the fixes that actually move each number."
+        },
+        {
+          "title": "The contract with the backend",
+          "file": "25-contracts.md",
+          "summary": "Generated types, runtime validation, one error shape, idempotency keys, cursor pagination and contract tests."
+        },
+        {
+          "title": "Realtime, without the chaos",
+          "file": "26-realtime.md",
+          "summary": "SSE, websockets, cache versus replica, reconnection with backoff, ordering, conflicts and presence."
+        },
+        {
+          "title": "Tables: the hardest ordinary component",
+          "file": "27-data-tables.md",
+          "summary": "Server-side state in the URL, sorting, selection, empty states, virtualisation and keyboard accessibility."
+        },
+        {
+          "title": "Motion: the feedback layer",
+          "file": "28-motion.md",
+          "summary": "The four jobs of motion, timing tokens, transform-only animation, reduced motion and what to delete."
+        },
+        {
+          "title": "Knowing what the frontend is doing",
+          "file": "29-observability.md",
+          "summary": "Error reporting with context, typed analytics, funnels, feature flags, experiments and percentiles."
+        },
+        {
+          "title": "Working in someone else's React",
+          "file": "30-legacy-react.md",
+          "summary": "Reading an inherited codebase, version upgrades, class to hooks, strangler rewrites and safe refactoring."
+        },
+        {
+          "title": "Long forms: wizards and validation",
+          "file": "31-wizards.md",
+          "summary": "Steps as data, one draft, persistence, validation timing, idempotent submit and accessible step changes."
+        },
+        {
+          "title": "Uploads that survive big files",
+          "file": "32-uploads.md",
+          "summary": "Progress with XHR, presigned URLs, multipart resumability, previews, queues and specific failure messages."
+        }
+      ]
+    }
+  ]
+}

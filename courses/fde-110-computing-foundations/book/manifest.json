@@ -1,0 +1,171 @@
+{
+  "code": "FDE-110",
+  "kind": "book",
+  "slug": "book",
+  "title": "Computing Foundations: hardware, OS, networks, web",
+  "short": "Computing Foundations",
+  "lede": "What is actually inside the machine, what the operating system does with it, how a packet finds its way to a server, and what really happens between typing a URL and seeing a page.",
+  "motif": "10",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "3 credits · 75 hours · 15 h/week",
+  "weeks": "Weeks 4–8",
+  "term": "Term 1 · Foundations · 14 Dec 2026 – 24 Jan 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 1",
+  "about": "Every later course assumes this model: memory is the scarce resource, the kernel schedules what runs, names become addresses through DNS, addresses become connections through TCP, connections become pages through HTTP. This book builds that model on the laptop the reader already owns, including the 4 GB one, and ends with a page served from that laptop and reachable from a phone.",
+  "parts": [
+    {
+      "kicker": "Part One",
+      "title": "The machine you were given",
+      "blurb": "Five components, one bottleneck, and the software layer that arbitrates between them. Everything slow you will ever experience is on this map.",
+      "chapters": [
+        {
+          "file": "01-inside-the-box.md",
+          "kicker": "Chapter 1",
+          "toc": "What is inside the box"
+        },
+        {
+          "file": "02-memory-is-the-bottleneck.md",
+          "kicker": "Chapter 2",
+          "toc": "Memory is the bottleneck"
+        },
+        {
+          "file": "03-the-operating-systems-job.md",
+          "kicker": "Chapter 3",
+          "toc": "The operating system's job"
+        },
+        {
+          "file": "04-storage-and-filesystems.md",
+          "kicker": "Chapter 4",
+          "toc": "Storage, filesystems, and where the bytes live"
+        },
+        {
+          "file": "05-vms-and-containers.md",
+          "kicker": "Chapter 5",
+          "toc": "Virtual machines and containers on 8 GB"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Two",
+      "title": "The network",
+      "blurb": "Four protocols in order, each solving the problem the previous one left. Learn the order and every outage becomes a stage, not a mystery.",
+      "chapters": [
+        {
+          "file": "06-packets-ip-ports.md",
+          "kicker": "Chapter 6",
+          "toc": "Packets, IP addresses, and ports"
+        },
+        {
+          "file": "07-dns.md",
+          "kicker": "Chapter 7",
+          "toc": "DNS: names into numbers"
+        },
+        {
+          "file": "08-tcp-tls.md",
+          "kicker": "Chapter 8",
+          "toc": "TCP, TLS, and what \"secure\" means"
+        },
+        {
+          "file": "09-http.md",
+          "kicker": "Chapter 9",
+          "toc": "HTTP: the request and the response"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Three",
+      "title": "The web",
+      "blurb": "The browser as a runtime, the path a page takes from a server to your screen, and the machines that serve it.",
+      "chapters": [
+        {
+          "file": "10-the-browser.md",
+          "kicker": "Chapter 10",
+          "toc": "The browser is a runtime"
+        },
+        {
+          "file": "11-how-a-page-arrives.md",
+          "kicker": "Chapter 11",
+          "toc": "How a page actually arrives"
+        },
+        {
+          "file": "12-servers-and-cloud.md",
+          "kicker": "Chapter 12",
+          "toc": "Servers, hosting, and the cloud"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Four",
+      "title": "Making it work on a small machine",
+      "blurb": "Ship something from the laptop you have, then learn the diagnosis order that turns a vague outage into a stage, a command and a sentence — and the arithmetic that says what breaks first.",
+      "chapters": [
+        {
+          "file": "13-ship-from-your-laptop.md",
+          "kicker": "Chapter 13",
+          "toc": "Ship a page from the laptop you have"
+        },
+        {
+          "file": "14-the-troubleshooting-playbook.md",
+          "kicker": "Chapter 14",
+          "toc": "The troubleshooting playbook"
+        },
+        {
+          "file": "15-reading-architecture.md",
+          "kicker": "Chapter 15",
+          "toc": "Reading someone else's architecture"
+        },
+        {
+          "file": "16-capacity-arithmetic.md",
+          "kicker": "Chapter 16",
+          "toc": "Capacity: doing the arithmetic"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Five",
+      "title": "Things that fail, and things you rent",
+      "blurb": "Five chapters on how software actually runs and what happens when it stops: processes and signals, the road from source to a running binary, where the milliseconds go, what the cloud is really selling, and how to survive the disk that dies.",
+      "chapters": [
+        {
+          "file": "17-processes-and-signals.md",
+          "kicker": "Chapter 17",
+          "toc": "Processes, signals, and the kernel boundary"
+        },
+        {
+          "file": "18-from-source-to-running.md",
+          "kicker": "Chapter 18",
+          "toc": "From source to running program"
+        },
+        {
+          "file": "19-where-the-milliseconds-go.md",
+          "kicker": "Chapter 19",
+          "toc": "Where the milliseconds go"
+        },
+        {
+          "file": "20-what-you-are-renting.md",
+          "kicker": "Chapter 20",
+          "toc": "What you are actually renting"
+        },
+        {
+          "file": "21-failure-and-backups.md",
+          "kicker": "Chapter 21",
+          "toc": "Failure, backups, and the disk that dies"
+        }
+      ]
+    },
+    {
+      "kicker": "Appendix",
+      "title": "The one-page machine",
+      "blurb": "Numbers worth remembering, the diagnostic ladder, and the terms this book uses without apology.",
+      "chapters": [
+        {
+          "file": "22-reference.md",
+          "kicker": "Appendix A",
+          "toc": "Reference: numbers, ladder, glossary"
+        }
+      ]
+    }
+  ]
+}

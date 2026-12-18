@@ -1,0 +1,65 @@
+{
+  "key": "root",
+  "tag": "div",
+  "children": [
+    {
+      "key": "nav",
+      "tag": "nav",
+      "children": [
+        {
+          "key": "link",
+          "tag": "a",
+          "children": [],
+          "href": "/"
+        }
+      ]
+    },
+    {
+      "key": "main",
+      "tag": "main",
+      "children": [
+        {
+          "key": "card",
+          "tag": "article",
+          "children": [
+            {
+              "key": "title",
+              "tag": "h2",
+              "children": []
+            }
+          ],
+          "classes": [
+            "card",
+            "wide"
+          ]
+        },
+        {
+          "key": "aside",
+          "tag": "aside",
+          "children": [
+            {
+              "key": "note",
+              "tag": "p",
+              "children": [],
+              "classes": [
+                "note"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "second",
+          "tag": "p",
+          "children": [],
+          "classes": [
+            "note"
+          ]
+        }
+      ]
+    }
+  ],
+  "id": "app",
+  "classes": [
+    "page"
+  ]
+}

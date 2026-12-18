@@ -1,0 +1,1 @@
+{"variables": ["p", "q"], "expr": "(p or q) and (p -> q)", "assignment": {"p": true, "q": true}}

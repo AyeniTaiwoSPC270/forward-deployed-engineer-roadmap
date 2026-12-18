@@ -1,0 +1,9 @@
+{
+  "id": "o",
+  "status": "pending",
+  "total": -5,
+  "lines": [
+    { "sku": "SOCK-3", "qty": 0, "colour": "red" }
+  ],
+  "extra": true
+}

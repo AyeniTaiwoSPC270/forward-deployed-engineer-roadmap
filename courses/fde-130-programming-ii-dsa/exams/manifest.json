@@ -1,0 +1,26 @@
+{
+  "code": "FDE-130",
+  "kind": "exam",
+  "slug": "exam",
+  "title": "Programming II: Data Structures & Algorithms",
+  "short": "Programming II: DSA — examination",
+  "lede": "Two hours, closed book, 100 marks. Growth rates, exact outputs from loops and heaps, three broken algorithms to diagnose, a top-k function under a memory bound and a logarithmic search for a gap. 70 marks to pass.",
+  "motif": "E20",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · 2 hours · pass 70",
+  "weeks": "End of week 20",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "The paper tests execution in your head: count the steps of a loop, evaluate a lower bound by hand, diagnose an infinite probe and a lost subtree, then write two functions that respect a cost bound you have to state yourself.",
+  "parts": [
+    {
+      "kicker": "Paper",
+      "title": "FDE-130 Examination",
+      "chapters": [
+        { "file": "exam-01.md", "kicker": "2 hours · 100 marks", "toc": "Examination paper" }
+      ]
+    }
+  ]
+}

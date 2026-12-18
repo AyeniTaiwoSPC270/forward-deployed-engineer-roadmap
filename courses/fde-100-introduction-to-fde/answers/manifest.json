@@ -1,0 +1,46 @@
+{
+  "code": "FDE-100",
+  "kind": "answers",
+  "slug": "answers",
+  "title": "Introduction to Forward Deployed Engineering",
+  "short": "Introduction to FDE — answers",
+  "lede": "Model answers, marking notes and partial-credit rules for the FDE-100 examination. Marker's copy: do not read before sitting the paper.",
+  "motif": "A01",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · marking notes",
+  "weeks": "End of week 3",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Answers",
+  "about": "Every question has a model answer and a rule for partial credit. Where several answers are defensible, the notes say so and give the range. Mark your own paper honestly: the score is only useful if it is true.",
+  "parts": [
+    {
+      "kicker": "Marking",
+      "title": "Answer book",
+      "chapters": [
+        {
+          "file": "answers.md",
+          "kicker": "Marker's copy",
+          "toc": "Model answers and marking notes"
+        },
+        {
+          "file": "marking.md",
+          "kicker": "Marker's copy",
+          "toc": "How to mark, and what to do with the score"
+        }
+      ]
+    },
+    {
+      "kicker": "Self-test",
+      "title": "Answers to the fifty questions",
+      "chapters": [
+        {
+          "file": "self-test-answers.md",
+          "kicker": "Marker's copy",
+          "toc": "Self-test answers"
+        }
+      ]
+    }
+  ]
+}

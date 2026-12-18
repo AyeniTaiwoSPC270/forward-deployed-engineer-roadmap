@@ -1,0 +1,20 @@
+{
+  "code": "FDE-320",
+  "kind": "exam",
+  "slug": "exams",
+  "title": "FDE-320 — Examination paper",
+  "short": "System Design I — exam",
+  "lede": "100 marks, 3 hours: five concept answers, capacity and SLO arithmetic, five field diagnoses, and a legally auditable document review workflow.",
+  "motif": "E20",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "25% of the course mark · pass 70",
+  "weeks": "Week 57",
+  "term": "Term 3 · Product and delivery",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "Section A covers the five structural decisions, error contracts, Little's law and queueing, replica-lag symptoms, liveness versus readiness, and the cost of sharding. Section B computes peak QPS, concurrency and instance count; storage at 46 GB/year; a 21.6-minute SLO budget at 99.95% and a 10× burn; assigns consistency tiers to five data types; and traces a 45-item cursor pagination across an insert. Section C diagnoses an N+1 list, a synchronised retry storm, offset pagination duplicates, connection exhaustion at 400 against 100, and a stale read after save. Section D designs a seven-year document review system with presigned uploads, idempotent legally significant approvals, a same-transaction audit row, and explicit scope discipline.",
+  "parts": [
+    { "kicker": "Sections A–D", "title": "Examination", "blurb": "Concepts, traces, diagnosis, design.", "chapters": [ { "file": "exam-01.md", "kicker": "Paper", "toc": "FDE-320 examination" } ] }
+  ]
+}

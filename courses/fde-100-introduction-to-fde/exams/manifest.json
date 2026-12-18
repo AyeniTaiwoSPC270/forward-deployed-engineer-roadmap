@@ -1,0 +1,26 @@
+{
+  "code": "FDE-100",
+  "kind": "exam",
+  "slug": "exam",
+  "title": "Introduction to Forward Deployed Engineering",
+  "short": "Introduction to FDE — examination",
+  "lede": "Two hours, closed book, 100 marks. Sections on the role, the machine, the network, reading code and writing it. 70 marks to pass.",
+  "motif": "E01",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · 2 hours · pass 70",
+  "weeks": "End of week 3",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "Sit this under time, with no notes and no browser history. Mark it with the separate answer book, including the partial-credit rules. A score below 70 is information: it tells you which chapter to reread before FDE-105 starts, not that you cannot do this.",
+  "parts": [
+    {
+      "kicker": "Paper",
+      "title": "FDE-100 Examination",
+      "chapters": [
+        { "file": "exam-01.md", "kicker": "2 hours · 100 marks", "toc": "Examination paper" }
+      ]
+    }
+  ]
+}

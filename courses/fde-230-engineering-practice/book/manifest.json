@@ -1,0 +1,171 @@
+{
+  "code": "FDE-230",
+  "kind": "book",
+  "slug": "book",
+  "title": "Engineering Practice: review, CI, docs",
+  "short": "Engineering Practice",
+  "lede": "The work around the code: a diff a stranger can review, a pipeline that finishes before you lose interest, a release you can undo, and documentation that a client can act on at 2 a.m.",
+  "motif": "30",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "2 credits · 60 hours · 15 h/week",
+  "weeks": "Weeks 38–42",
+  "term": "Term 2 · Software craft · 10 May – 20 Jun 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 2",
+  "about": "A forward deployed engineer ships into someone else's organisation, where the code is the easy part. This book is about the rest: how to make a change small enough to review and safe enough to deploy on a Friday; how to read a diff for the things tests do not catch; how a pipeline is a product with users and a latency budget; how to version, release, and roll back without a meeting; how to write a README, an ADR, and a runbook that survive contact with a client; and how to run an incident without inventing a hero. Every chapter ends with the artefact you should be able to produce by hand, because in the first month on site you will be asked to produce it by hand.",
+  "parts": [
+    {
+      "kicker": "Part One",
+      "title": "The work around the code",
+      "blurb": "Practice is what makes a change reviewable, reversible, and explainable — none of which the compiler checks.",
+      "chapters": [
+        {
+          "file": "01-what-practice-is.md",
+          "kicker": "Chapter 1",
+          "toc": "What engineering practice is"
+        },
+        {
+          "file": "02-the-review.md",
+          "kicker": "Chapter 2",
+          "toc": "The review as a design conversation"
+        },
+        {
+          "file": "03-reading-a-diff.md",
+          "kicker": "Chapter 3",
+          "toc": "Reading a diff"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Two",
+      "title": "Change in small pieces",
+      "blurb": "A commit is a promise about what changed and why. Most process failure is a broken promise at that scale.",
+      "chapters": [
+        {
+          "file": "04-small-changes.md",
+          "kicker": "Chapter 4",
+          "toc": "Small changes, trunk-based"
+        },
+        {
+          "file": "05-commits-and-history.md",
+          "kicker": "Chapter 5",
+          "toc": "Commits, branches, history"
+        },
+        {
+          "file": "06-the-pipeline.md",
+          "kicker": "Chapter 6",
+          "toc": "The pipeline as a product"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Three",
+      "title": "Getting it live",
+      "blurb": "The last mile is where trust is won: a build you can reproduce, a release you can name, and a rollback you have rehearsed.",
+      "chapters": [
+        {
+          "file": "07-builds-and-artifacts.md",
+          "kicker": "Chapter 7",
+          "toc": "Builds, caches, artifacts"
+        },
+        {
+          "file": "08-release-and-rollback.md",
+          "kicker": "Chapter 8",
+          "toc": "Release and rollback"
+        },
+        {
+          "file": "09-incidents.md",
+          "kicker": "Chapter 9",
+          "toc": "Incidents and on-call"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Four",
+      "title": "Writing it down",
+      "blurb": "Documentation is a deliverable, not a chore. These are the four documents a client will actually use.",
+      "chapters": [
+        {
+          "file": "10-readme-adr-runbook.md",
+          "kicker": "Chapter 10",
+          "toc": "README, ADR, runbook"
+        },
+        {
+          "file": "11-handover.md",
+          "kicker": "Chapter 11",
+          "toc": "Handover and the demo"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Five",
+      "title": "The practice around the practice",
+      "blurb": "Six chapters on the parts of engineering that happen between people: estimating honestly, releasing behind flags, seeing production, working in a customer's environment, paying down debt deliberately, and negotiating what you can actually deliver.",
+      "chapters": [
+        {
+          "file": "12-estimation-and-plans.md",
+          "kicker": "Chapter 12",
+          "toc": "Estimation, and the shape of a plan"
+        },
+        {
+          "file": "13-feature-flags.md",
+          "kicker": "Chapter 13",
+          "toc": "Feature flags and progressive delivery"
+        },
+        {
+          "file": "14-observability.md",
+          "kicker": "Chapter 14",
+          "toc": "Observability: logs, metrics, and traces"
+        },
+        {
+          "file": "15-customer-environment.md",
+          "kicker": "Chapter 15",
+          "toc": "Working inside someone else's environment"
+        },
+        {
+          "file": "16-technical-debt.md",
+          "kicker": "Chapter 16",
+          "toc": "Technical debt as a budget"
+        },
+        {
+          "file": "17-scope-negotiation.md",
+          "kicker": "Chapter 17",
+          "toc": "Saying no, and negotiating scope"
+        },
+        {
+          "file": "18-debugging-method.md",
+          "kicker": "Chapter 18",
+          "toc": "Debugging is a method, not a mood"
+        },
+        {
+          "file": "19-migrations-and-compatibility.md",
+          "kicker": "Chapter 19",
+          "toc": "Changing things that other things depend on"
+        },
+        {
+          "file": "20-working-across-teams.md",
+          "kicker": "Chapter 20",
+          "toc": "Interfaces between teams"
+        },
+        {
+          "file": "21-definition-of-done.md",
+          "kicker": "Chapter 21",
+          "toc": "Done means something specific"
+        }
+      ]
+    },
+    {
+      "kicker": "Appendix",
+      "title": "Reference",
+      "blurb": "The checklists, in the order you will reach for them.",
+      "chapters": [
+        {
+          "file": "22-reference.md",
+          "kicker": "Appendix A",
+          "toc": "Reference"
+        }
+      ]
+    }
+  ]
+}

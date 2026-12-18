@@ -1,0 +1,13 @@
+# month, transaction id
+30 jan
+10 mar
+30 feb
+10 jan
+50 x
+-3 neg
+30 dec
+7 mid
+10 apr
+50 y
+0 zero
+30 zz

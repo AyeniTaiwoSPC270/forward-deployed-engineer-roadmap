@@ -1,0 +1,59 @@
+{
+  "code": "FDE-400",
+  "kind": "book",
+  "slug": "book",
+  "title": "Linux, Networking & Cloud: the machine, the wire, the platform",
+  "short": "Linux, Networking & Cloud",
+  "lede": "A server you do not own, reached through a keyboard that is not attached to it. How to map a Linux host, prove where a failure is on the wire, read a cloud account as a set of policies and routes, run it with backups and alerts, and diagnose it at 03:00.",
+  "motif": "40",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "3 credits · 110 hours · 15 h/week",
+  "weeks": "Weeks 63–68",
+  "term": "Term 4 · Infrastructure · 31 Jan – 6 Feb 2028",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 4",
+  "about": "Part One, the machine: what ownership changes, the shell as a language of streams, the filesystem and its links, users and permissions, processes and signals, systemd units and timers, logs you can read, and disk, CPU and pressure. Part Two, the wire: addresses, subnets and routes, DNS in practice, TCP and TLS handshakes, HTTP headers read as evidence, firewalls, NAT and proxies, and how to read a packet capture. Part Three, the platform: cloud accounts and identity, choosing compute, object storage, the virtual network, the edges of managed services, and what it all costs. Part Four, running it: configuration and secrets, backups that restore, the signals worth watching, and runbooks written for 03:00. Part Five, diagnosis: narrowing by bisection, and five classic outages worked end to end. Part Six, the engagement: working inside a customer's cloud, and the handover that makes you unnecessary.",
+  "parts": [
+    { "kicker": "Part One", "title": "The machine", "blurb": "A Linux host, mapped with evidence.", "chapters": [
+      { "file": "01-the-machine-you-dont-own.md", "kicker": "Chapter 1", "toc": "The machine you don't own" },
+      { "file": "02-the-shell-as-a-language.md", "kicker": "Chapter 2", "toc": "The shell as a language" },
+      { "file": "03-files-links-and-where-things-live.md", "kicker": "Chapter 3", "toc": "Files, links and where things live" },
+      { "file": "04-users-groups-and-permissions.md", "kicker": "Chapter 4", "toc": "Users, groups and permissions" },
+      { "file": "05-processes-and-signals.md", "kicker": "Chapter 5", "toc": "Processes and signals" },
+      { "file": "06-services-and-systemd.md", "kicker": "Chapter 6", "toc": "Services: systemd and what it actually does" },
+      { "file": "07-logs-you-can-actually-read.md", "kicker": "Chapter 7", "toc": "Logs you can actually read" },
+      { "file": "08-disk-cpu-and-pressure.md", "kicker": "Chapter 8", "toc": "Disk, CPU and pressure" }
+    ]},
+    { "kicker": "Part Two", "title": "The wire", "blurb": "From an address to a packet capture.", "chapters": [
+      { "file": "09-addresses-subnets-and-routes.md", "kicker": "Chapter 9", "toc": "Addresses, subnets and routes" },
+      { "file": "10-dns-in-practice.md", "kicker": "Chapter 10", "toc": "DNS in practice" },
+      { "file": "11-tcp-tls-and-the-handshake.md", "kicker": "Chapter 11", "toc": "TCP, TLS and the handshake" },
+      { "file": "12-http-over-the-wire.md", "kicker": "Chapter 12", "toc": "HTTP over the wire" },
+      { "file": "13-firewalls-nat-and-proxies.md", "kicker": "Chapter 13", "toc": "Firewalls, NAT and proxies" },
+      { "file": "14-reading-packets.md", "kicker": "Chapter 14", "toc": "Reading packets" }
+    ]},
+    { "kicker": "Part Three", "title": "The platform", "blurb": "Accounts, compute, storage, networks and cost.", "chapters": [
+      { "file": "15-cloud-accounts-and-identity.md", "kicker": "Chapter 15", "toc": "Cloud accounts and identity" },
+      { "file": "16-compute-choices.md", "kicker": "Chapter 16", "toc": "Compute choices" },
+      { "file": "17-object-storage.md", "kicker": "Chapter 17", "toc": "Object storage" },
+      { "file": "18-the-virtual-network.md", "kicker": "Chapter 18", "toc": "The virtual network" },
+      { "file": "19-managed-services-and-their-edges.md", "kicker": "Chapter 19", "toc": "Managed services and their edges" },
+      { "file": "20-what-it-costs.md", "kicker": "Chapter 20", "toc": "What it costs" }
+    ]},
+    { "kicker": "Part Four", "title": "Running it", "blurb": "Configuration, backups, alerts, runbooks.", "chapters": [
+      { "file": "21-configuration-and-secrets.md", "kicker": "Chapter 21", "toc": "Configuration and secrets" },
+      { "file": "22-backups-that-restore.md", "kicker": "Chapter 22", "toc": "Backups that restore" },
+      { "file": "23-the-things-you-watch.md", "kicker": "Chapter 23", "toc": "The things you watch" },
+      { "file": "24-runbooks-and-the-03-00-test.md", "kicker": "Chapter 24", "toc": "Runbooks, alerts and the 03:00 test" }
+    ]},
+    { "kicker": "Part Five", "title": "Diagnosis", "blurb": "A method, and five worked outages.", "chapters": [
+      { "file": "25-diagnosing-by-narrowing.md", "kicker": "Chapter 25", "toc": "Diagnosing by narrowing" },
+      { "file": "26-five-classic-outages.md", "kicker": "Chapter 26", "toc": "Five classic outages, worked" }
+    ]},
+    { "kicker": "Part Six", "title": "The engagement", "blurb": "A customer's cloud, and the handover.", "chapters": [
+      { "file": "27-working-inside-a-client-cloud.md", "kicker": "Chapter 27", "toc": "Working inside a client's cloud" },
+      { "file": "28-handover-and-the-review.md", "kicker": "Chapter 28", "toc": "Handover and the review" }
+    ]}
+  ]
+}

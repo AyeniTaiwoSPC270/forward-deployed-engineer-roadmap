@@ -1,0 +1,77 @@
+{
+  "code": "FDE-105",
+  "kind": "book",
+  "slug": "book",
+  "title": "Tools of the Trade: Unix, Git, Editors",
+  "short": "Tools of the Trade",
+  "lede": "The shell, the text toolbox, version control and the editor — learned by using them on real files, until the terminal is the shortest path between a question and an answer.",
+  "motif": "05",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "2 credits · 45 hours · 15 h/week",
+  "weeks": "Weeks 4–6",
+  "term": "Term 1 · Foundations · 14 Dec 2026 – 3 Jan 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 1",
+  "about": "Every tool in this programme is reachable from a terminal, and most are only reachable there. This book builds the mental model — files, processes, streams, the Git object graph — and then the habits: small commits, scripts that fail loudly, keys instead of passwords, an editor you do not fight. It assumes Windows and teaches Git Bash, because that is the machine the reader has.",
+  "parts": [
+    {
+      "kicker": "Part One",
+      "title": "The shell is the interface",
+      "blurb": "What a terminal is, how the filesystem is arranged, and what is actually running when a command hangs. Three chapters, no assumptions.",
+      "chapters": [
+        { "file": "01-why-the-terminal.md", "kicker": "Chapter 1", "toc": "Why the terminal, and why yours will be Git Bash" },
+        { "file": "02-files-and-paths.md", "kicker": "Chapter 2", "toc": "Files, paths, and the six commands you use every day" },
+        { "file": "03-processes-and-permissions.md", "kicker": "Chapter 3", "toc": "Processes, permissions, and what is actually running" }
+      ]
+    },
+    {
+      "kicker": "Part Two",
+      "title": "Text is the data",
+      "blurb": "The shell's real power is joining small programs with pipes. Then turning the result into a script that fails loudly rather than quietly corrupting something.",
+      "chapters": [
+        { "file": "04-pipes-and-redirection.md", "kicker": "Chapter 4", "toc": "Pipes and redirection: the shell as plumbing" },
+        { "file": "05-text-toolbox.md", "kicker": "Chapter 5", "toc": "grep, sed, awk: the text toolbox" },
+        { "file": "06-scripts-that-dont-lie.md", "kicker": "Chapter 6", "toc": "Writing a shell script that doesn't lie" },
+        { "file": "07-automation.md", "kicker": "Chapter 7", "toc": "Automation: doing it to a thousand files" }
+      ]
+    },
+    {
+      "kicker": "Part Three",
+      "title": "Version control is memory",
+      "blurb": "Git is four objects and three pointers. Once that is clear, branching, merging, conflicts and the reflog stop being scary commands and become a model you can reason from.",
+      "chapters": [
+        { "file": "08-git-model.md", "kicker": "Chapter 8", "toc": "Git is a filing cabinet, not a dropbox" },
+        { "file": "09-daily-git.md", "kicker": "Chapter 9", "toc": "The daily loop: add, commit, push" },
+        { "file": "10-branches-and-conflicts.md", "kicker": "Chapter 10", "toc": "Branches, conflicts, and the reflog" }
+      ]
+    },
+    {
+      "kicker": "Part Four",
+      "title": "The machine you work on",
+      "blurb": "The editor, the keys, and the traps. This part is about the surface you type into and the environment that follows you to every server.",
+      "chapters": [
+        { "file": "11-editors.md", "kicker": "Chapter 11", "toc": "Editors that pay rent" },
+        { "file": "12-ssh-and-dotfiles.md", "kicker": "Chapter 12", "toc": "Keys, dotfiles, and a machine that is yours" },
+        { "file": "13-when-it-lies.md", "kicker": "Chapter 13", "toc": "When the terminal lies to you" }
+      ]
+    },
+    {
+      "kicker": "Part Five",
+      "title": "A repository other people can run",
+      "blurb": "Two chapters that decide whether the project survives contact with another machine: one entry point instead of eleven README steps, and configuration that is explicit about what is code, what is a setting and what is a secret.",
+      "chapters": [
+        { "file": "14-make-and-task-runners.md", "kicker": "Chapter 14", "toc": "Make, and the commands you stop retyping" },
+        { "file": "15-environment-and-secrets.md", "kicker": "Chapter 15", "toc": "Environment variables, secrets, and a setup that survives" }
+      ]
+    },
+    {
+      "kicker": "Appendix",
+      "title": "Reference",
+      "blurb": "The commands, in the order you will reach for them.",
+      "chapters": [
+        { "file": "16-cheatsheet.md", "kicker": "Appendix A", "toc": "The cheat sheet" }
+      ]
+    }
+  ]
+}

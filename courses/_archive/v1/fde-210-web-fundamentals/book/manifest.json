@@ -1,0 +1,54 @@
+{
+  "code": "FDE-210",
+  "slug": "book",
+  "title": "Web Fundamentals: HTML, CSS, JavaScript",
+  "short": "Web Fundamentals",
+  "lede": "Every tool an FDE ships ends up with a screen: an admin panel, a status page, a review UI for a data pipeline. You are not becoming a designer, but you must be able to build a clean, responsive, accessible page from scratch and debug…",
+  "motif": "W",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "3 (72 hours)",
+  "weeks": "27–32",
+  "term": "24 May – 4 Jul 2027",
+  "author": "the programme author",
+  "shelf": "24 books",
+  "mark": "FDE · 210",
+  "about": "The course pack for FDE-210 Web Fundamentals: HTML, CSS, JavaScript. It contains the syllabus and its week-by-week plan, every assignment brief with its rubric, and the quiz paper — everything needed to work through the course on paper. Prerequisite: FDE-120.",
+  "parts": [
+    {
+      "kicker": "The course",
+      "title": "Plan of work",
+      "blurb": "Why the course exists, what you will be able to do at the end, the week it happens, and where to watch or read it.",
+      "chapters": [
+        {
+          "file": "00-course.md",
+          "kicker": "FDE-210 · Plan of work",
+          "toc": "Web Fundamentals: HTML, CSS, JavaScript — the plan of work"
+        }
+      ]
+    },
+    {
+      "kicker": "The work",
+      "title": "Assignment briefs",
+      "blurb": "Every brief, its rubric and its due week. Read the rubric before you start, not after.",
+      "chapters": [
+        {
+          "file": "01-work.md",
+          "kicker": "FDE-210 · Assignments",
+          "toc": "The work — briefs and rubrics"
+        }
+      ]
+    },
+    {
+      "kicker": "The check",
+      "title": "Quiz paper",
+      "blurb": "Closed book, timed. Answers live in the answer book so this volume can be handed to somebody else.",
+      "chapters": [
+        {
+          "file": "02-test.md",
+          "kicker": "FDE-210 · Quiz and exam",
+          "toc": "Test yourself — the paper"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# collisions at capacity 16: alpha/theta, beta/eta
+put alpha 1
+put theta 2
+put beta 3
+get alpha
+delete alpha
+get theta
+put iota 4
+get beta
+dump
+size
+capacity

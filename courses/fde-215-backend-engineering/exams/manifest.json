@@ -1,0 +1,26 @@
+{
+  "code": "FDE-215",
+  "kind": "exam",
+  "slug": "exam",
+  "title": "Backend Engineering: FastAPI",
+  "short": "Backend Engineering: FastAPI — examination",
+  "lede": "Two hours, closed book, 100 marks. Routing traces with converters and Allow headers, validation errors at exact paths, dependency order and caching by hand, four broken services to diagnose, and an endpoint, an error hierarchy and a test to write.",
+  "motif": "E15",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · 2 hours · pass 70",
+  "weeks": "End of week 37",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "The paper tests the request pipeline as a set of rules you can apply without a running server: which handler owns a request and why, what a validation failure tells the client, the order and count of dependency calls in one request, and the status and headers each failure must carry. Section C diagnoses four services with real production defects — a shadowed route, a connection leak, a leaking catch-all and an unfiltered user response — and section D writes the paginated endpoint, the handler set and the test.",
+  "parts": [
+    {
+      "kicker": "Paper",
+      "title": "FDE-215 Examination",
+      "chapters": [
+        { "file": "exam-01.md", "kicker": "2 hours · 100 marks", "toc": "Examination paper" }
+      ]
+    }
+  ]
+}

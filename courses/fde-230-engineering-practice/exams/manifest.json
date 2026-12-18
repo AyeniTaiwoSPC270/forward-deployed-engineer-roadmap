@@ -1,0 +1,21 @@
+{
+  "code": "FDE-230",
+  "kind": "exam",
+  "slug": "exams",
+  "title": "Engineering Practice — examination",
+  "short": "Engineering Practice — examination paper",
+  "lede": "Three hours, 100 marks: the four artefacts of a change, a pipeline trace with a critical path, a version bump from four commits, four diagnosis cases, and a handover plan for a client who takes over on Monday.",
+  "motif": "E30",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · 3 hours · pass 70",
+  "weeks": "Week 42",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "Section A covers the artefacts of a change, review quality at scale, build-once-promote, the deploy/release/migrate split, bypassed checks, and ADR shape. Section B traces a five-job pipeline into stages and a critical path, then a budget failure and a semver bump from four commits with a breaking chore. Section C diagnoses a 62%-pass pipeline, an irreversible migration during a rollback, a 1,900-line LGTM, and a chaotic incident. Section D is a two-week handover plan with acceptance tests, reverse shadowing, an access inventory, a demo that deliberately fails, and a noisy alert.",
+  "parts": [
+    { "kicker": "The paper", "title": "FDE-230 Examination",
+      "chapters": [ { "file": "exam-01.md", "kicker": "100 marks · 3 hours", "toc": "Engineering Practice" } ] }
+  ]
+}

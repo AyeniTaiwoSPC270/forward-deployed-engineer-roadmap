@@ -1,0 +1,1 @@
+{"nodes": {"root": {"parent": null}, "list": {"parent": "root"}, "row": {"parent": "list"}, "button": {"parent": "row"}}, "target": "button", "listeners": [{"id": "root-capture", "node": "root", "phase": "capture", "order": 1}, {"id": "button", "node": "button", "order": 1}, {"id": "list-bubble", "node": "list", "order": 1}, {"id": "root-bubble", "node": "root", "order": 1}]}

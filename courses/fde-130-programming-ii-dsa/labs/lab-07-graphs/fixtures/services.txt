@@ -1,0 +1,6 @@
+# service latency, milliseconds
+api auth 20
+api db 5
+auth db 3
+worker db 1
+batch cache 4

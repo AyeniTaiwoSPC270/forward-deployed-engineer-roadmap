@@ -1,0 +1,191 @@
+/* Course site reference styling. Replace it freely: the data is in data.js, not here. */
+
+:root {
+  --ink: #16150f;
+  --muted: #5d5748;
+  --line: #ddd6c6;
+  --paper: #faf8f2;
+  --card: #fffdf7;
+  --accent: #6b4f2a;
+  --ok: #2f6b45;
+  --radius: 4px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+a { color: var(--accent); }
+
+header {
+  border-bottom: 1px solid var(--line);
+  padding: 28px 24px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+header .kicker {
+  font-size: 12px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+header h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: normal;
+  font-size: 30px;
+  margin: 6px 0 4px;
+}
+
+header p { margin: 0; color: var(--muted); max-width: 62ch; }
+
+main { max-width: 1100px; margin: 0 auto; padding: 24px; }
+
+.controls {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+input[type="search"] {
+  flex: 1 1 260px;
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  font: inherit;
+  color: inherit;
+}
+
+.bar {
+  height: 6px;
+  background: var(--line);
+  border-radius: 999px;
+  overflow: hidden;
+  flex: 1 1 160px;
+  min-width: 120px;
+}
+
+.bar > span { display: block; height: 100%; background: var(--ok); }
+
+.count { font-size: 13px; color: var(--muted); white-space: nowrap; }
+
+h2.term {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 21px;
+  margin: 36px 0 4px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+}
+
+h2.term small { font-family: system-ui, sans-serif; font-size: 13px; color: var(--muted); margin-left: 8px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.card {
+  display: block;
+  padding: 16px 18px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  text-decoration: none;
+  color: inherit;
+}
+
+.card:hover { border-color: var(--accent); }
+.card .code { font-size: 12px; letter-spacing: .08em; color: var(--muted); }
+.card h3 { font-size: 16px; margin: 4px 0 8px; font-weight: 600; }
+.card .meta { font-size: 13px; color: var(--muted); }
+.card.pending { opacity: .55; }
+
+.tag {
+  display: inline-block;
+  font-size: 11px;
+  padding: 2px 7px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  margin-right: 6px;
+}
+
+.tag.ok { color: var(--ok); border-color: var(--ok); }
+
+/* course page */
+
+.chapter {
+  border-top: 1px solid var(--line);
+  padding: 18px 0;
+}
+
+.chapter h4 { margin: 0 0 4px; font-size: 16px; }
+.chapter .kicker { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+
+.videos { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 12px; }
+
+.video {
+  width: 300px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--card);
+}
+
+.video .frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  cursor: pointer;
+}
+
+.video .frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.video iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; display: block; }
+
+.video .play {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: 30px;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, .6);
+}
+
+.video .body { padding: 10px 12px; font-size: 13px; }
+.video .body strong { display: block; font-size: 14px; margin-bottom: 2px; }
+.video .body a { font-size: 13px; }
+
+.files { display: flex; gap: 10px; flex-wrap: wrap; margin: 16px 0 8px; }
+.files a {
+  padding: 7px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-size: 14px;
+  background: var(--card);
+}
+.files a:hover { border-color: var(--accent); }
+
+footer {
+  max-width: 1100px;
+  margin: 40px auto 0;
+  padding: 18px 24px 40px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.empty { color: var(--muted); font-style: italic; }

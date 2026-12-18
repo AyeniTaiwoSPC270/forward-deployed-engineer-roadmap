@@ -1,0 +1,15 @@
+{
+  "type": {
+    "kind": "object",
+    "props": {
+      "id": { "type": { "kind": "prim", "name": "string" } },
+      "total": { "type": { "kind": "prim", "name": "number" } },
+      "note": { "type": { "kind": "prim", "name": "string" }, "optional": true }
+    }
+  },
+  "ops": [
+    { "op": "keyof" },
+    { "op": "exclude", "type": { "kind": "literal", "value": "note" } },
+    { "op": "exclude", "type": { "kind": "literal", "value": "id" } }
+  ]
+}

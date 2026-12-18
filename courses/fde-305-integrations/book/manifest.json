@@ -1,0 +1,216 @@
+{
+  "code": "FDE-305",
+  "kind": "book",
+  "slug": "book",
+  "title": "Integrations: auth, webhooks, queues, third parties",
+  "short": "Integrations",
+  "lede": "The boundary is the product: OAuth and PKCE, signed webhooks that survive duplicates, retries that do not double-charge, queues that fail visibly, and a vendor outage you can explain at 3 a.m.",
+  "motif": "05",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "3 credits · 90 hours · 15 h/week",
+  "weeks": "Weeks 44–49",
+  "term": "Term 3 · Product and delivery · 5 Jul – 15 Aug 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 3",
+  "about": "An integration is a contract between two systems that fail independently. This book covers the four things that cross the boundary — identity, data, intent, and failure — and the mechanisms that carry them: OAuth 2.0 with PKCE and OIDC, least-privilege scopes, tenant isolation, key inventories and rotation; canonical data mapping, money as integers, UTC timestamps, and versioning against schema drift; signed webhooks with replay protection and idempotent handlers; retry classification, timeouts, jitter, and retry budgets; at-least-once queues with visibility timeouts, dead letters, and the transactional outbox; circuit breakers, bulkheads, rate limits, and honest fallbacks; files and batches with atomic placement and checksums; polling, change feeds, reconciliation, and drift; observability, alerting, and the runbook; testing with fakes and failure injection; security and data protection; migration and cutover; vendor selection and cost; and a handover the client can operate. It closes with payments, messaging channels, long-running operations, and many-party topologies.",
+  "parts": [
+    {
+      "kicker": "Part One",
+      "title": "The boundary",
+      "blurb": "What crosses it, and who proves identity.",
+      "chapters": [
+        {
+          "file": "01-the-integration-surface.md",
+          "kicker": "Chapter 1",
+          "toc": "The integration surface"
+        },
+        {
+          "file": "02-authentication-oauth-and-oidc.md",
+          "kicker": "Chapter 2",
+          "toc": "Authentication: OAuth 2.0 and OIDC"
+        },
+        {
+          "file": "03-authorization-and-least-privilege.md",
+          "kicker": "Chapter 3",
+          "toc": "Authorization: scopes, roles, and least privilege"
+        },
+        {
+          "file": "04-keys-secrets-and-rotation.md",
+          "kicker": "Chapter 4",
+          "toc": "Keys, secrets, and rotation"
+        },
+        {
+          "file": "05-data-mapping-and-canonical-models.md",
+          "kicker": "Chapter 5",
+          "toc": "Data mapping and canonical models"
+        },
+        {
+          "file": "06-versioning-and-schema-drift.md",
+          "kicker": "Chapter 6",
+          "toc": "Versioning and schema drift"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Two",
+      "title": "Events and delivery",
+      "blurb": "Webhooks, retries, and queues: at-least-once is a design constraint.",
+      "chapters": [
+        {
+          "file": "07-webhooks.md",
+          "kicker": "Chapter 7",
+          "toc": "Webhooks"
+        },
+        {
+          "file": "08-idempotency-across-systems.md",
+          "kicker": "Chapter 8",
+          "toc": "Idempotency across systems"
+        },
+        {
+          "file": "09-retries-timeouts-and-backoff.md",
+          "kicker": "Chapter 9",
+          "toc": "Retries, timeouts, and backoff"
+        },
+        {
+          "file": "10-queues-and-async-work.md",
+          "kicker": "Chapter 10",
+          "toc": "Queues and async work"
+        },
+        {
+          "file": "11-the-transactional-outbox.md",
+          "kicker": "Chapter 11",
+          "toc": "The transactional outbox"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Three",
+      "title": "The other side",
+      "blurb": "Vendors fail, limits bind, and someone must notice.",
+      "chapters": [
+        {
+          "file": "12-third-party-failure.md",
+          "kicker": "Chapter 12",
+          "toc": "Third-party failure"
+        },
+        {
+          "file": "13-rate-limits-and-quotas.md",
+          "kicker": "Chapter 13",
+          "toc": "Rate limits and quotas"
+        },
+        {
+          "file": "14-bulkheads-and-isolation.md",
+          "kicker": "Chapter 14",
+          "toc": "Bulkheads and isolation"
+        },
+        {
+          "file": "15-files-batches-and-large-payloads.md",
+          "kicker": "Chapter 15",
+          "toc": "Files, batches, and large payloads"
+        },
+        {
+          "file": "16-polling-change-feeds-and-scheduled-sync.md",
+          "kicker": "Chapter 16",
+          "toc": "Polling, change feeds, and scheduled sync"
+        },
+        {
+          "file": "17-reconciliation-and-drift.md",
+          "kicker": "Chapter 17",
+          "toc": "Reconciliation and drift"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Four",
+      "title": "Operations",
+      "blurb": "What you see, what you do at 3 a.m., and what you can prove.",
+      "chapters": [
+        {
+          "file": "18-observability-for-integrations.md",
+          "kicker": "Chapter 18",
+          "toc": "Observability for integrations"
+        },
+        {
+          "file": "19-alerting-and-incident-response.md",
+          "kicker": "Chapter 19",
+          "toc": "Alerting, on-call, and the integration incident"
+        },
+        {
+          "file": "20-testing-and-failure-injection.md",
+          "kicker": "Chapter 20",
+          "toc": "Testing and failure injection"
+        },
+        {
+          "file": "21-sandboxes-and-test-doubles.md",
+          "kicker": "Chapter 21",
+          "toc": "Sandboxes and test doubles"
+        },
+        {
+          "file": "22-security-and-data-protection.md",
+          "kicker": "Chapter 22",
+          "toc": "Security and data protection"
+        },
+        {
+          "file": "23-the-integration-runbook.md",
+          "kicker": "Chapter 23",
+          "toc": "The integration runbook"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Five",
+      "title": "Delivery",
+      "blurb": "Cutover, contracts, and the handover.",
+      "chapters": [
+        {
+          "file": "24-migration-and-cutover.md",
+          "kicker": "Chapter 24",
+          "toc": "Migration and cutover"
+        },
+        {
+          "file": "25-vendor-selection-and-cost.md",
+          "kicker": "Chapter 25",
+          "toc": "Vendor selection, contracts, and cost"
+        },
+        {
+          "file": "26-handover-of-an-integration.md",
+          "kicker": "Chapter 26",
+          "toc": "Handover of an integration"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Six",
+      "title": "Beyond one boundary",
+      "blurb": "Money, messages, long operations, and many parties.",
+      "chapters": [
+        {
+          "file": "27-a-patterns-catalogue.md",
+          "kicker": "Chapter 27",
+          "toc": "A patterns catalogue"
+        },
+        {
+          "file": "28-payments-and-financial-integrations.md",
+          "kicker": "Chapter 28",
+          "toc": "Payments and financial integrations"
+        },
+        {
+          "file": "29-email-sms-and-messaging-channels.md",
+          "kicker": "Chapter 29",
+          "toc": "Email, SMS, and messaging channels"
+        },
+        {
+          "file": "30-long-running-operations.md",
+          "kicker": "Chapter 30",
+          "toc": "Long-running operations and status endpoints"
+        },
+        {
+          "file": "31-many-parties-and-marketplaces.md",
+          "kicker": "Chapter 31",
+          "toc": "Many parties: hubs, marketplaces, and shared data"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "code": "FDE-210",
+  "kind": "answers",
+  "slug": "answers",
+  "title": "Frontend Engineering: React",
+  "short": "Frontend Engineering — model answers",
+  "lede": "The marker's copy: every verdict, every mechanism, every model program, and the marking notes that separate a fix from a workaround.",
+  "motif": "A10",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · marker's copy",
+  "weeks": "End of week 33",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Answers",
+  "about": "Model answers for all four marked sections with mark allocations, the common wrong answer and why it fails, and a marking guide that maps a band to the chapters and labs that fix it.",
+  "parts": [
+    {
+      "kicker": "Marker's copy",
+      "title": "FDE-210 Model Answers",
+      "chapters": [
+        { "file": "answers.md", "kicker": "Model answers", "toc": "Answers and marks" },
+        { "file": "marking.md", "kicker": "Marking guide", "toc": "Bands and section rules" }
+      ]
+    }
+  ]
+}

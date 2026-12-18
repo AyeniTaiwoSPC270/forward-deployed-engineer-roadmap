@@ -1,0 +1,20 @@
+{
+  "code": "FDE-325",
+  "kind": "exam",
+  "slug": "exams",
+  "title": "FDE-325 — Examination paper",
+  "short": "Product Discovery — exam",
+  "lede": "100 marks, 3 hours: product risks, non-leading questions, sample-size arithmetic, a z-test decision, RICE ranking, and a two-week discovery plan for an AI dispatcher.",
+  "motif": "E25",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "25% of the course mark · pass 70",
+  "weeks": "Week 60",
+  "term": "Term 3 · Product and delivery",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "Section A tests the four risks, rewriting leading questions, the problem-statement template, the job/task/solution distinction, the cost of peeking, and a MoSCoW that has lost its constraint. Section B computes 2,033 per arm at a 12% baseline and a 3-point MDE, runs a z-test from 400/4,000 against 480/4,000 to z = 2.86 and p = 0.0043, ranks two RICE items, checks a MoSCoW against capacity, and diagnoses an unready story's missing edges. Section C covers selection bias, optional stopping, inflated reach, an untestable story, and a delivery with no problem statement. Section D plans discovery for a 40-coordinator logistics client with a kill assumption, five scored slices, and a behavioural 30-day metric.",
+  "parts": [
+    { "kicker": "Sections A–D", "title": "Examination", "blurb": "Concepts, arithmetic, diagnosis, design.", "chapters": [ { "file": "exam-01.md", "kicker": "Paper", "toc": "FDE-325 examination" } ] }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "code": "FDE-325",
+  "kind": "book",
+  "slug": "book",
+  "title": "Product Discovery: from a client's idea to evidence",
+  "short": "Product Discovery",
+  "lede": "Discovery as risk reduction: interviews that do not lead, a problem statement with a cost, assumptions ranked and tested cheaply, prioritisation you can argue with, and stories that survive a second engineer.",
+  "motif": "30",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "3 credits · 90 hours · 15 h/week",
+  "weeks": "Weeks 56–60",
+  "term": "Term 3 · Product and delivery · 11 Oct – 14 Nov 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 3",
+  "about": "The four risks (desirability, viability, feasibility, usability) and why the comfortable one is over-tested. Interview mechanics: past behaviour over future intention, workarounds as the strongest signal, artefacts over recollection, and coding notes by participant so a theme is a pattern. Contextual inquiry and shadowing: the four principles, the observation protocol, artefact analysis, and constraints instead of wireframes. Analysis without fooling yourself: coding alone first, prevalence counts, disconfirming cases, severity against confidence. Assumptions written to be falsified and tested up a ladder from desk research to pilot, with pre-registered thresholds. Prototypes whose fidelity matches the question, Wizard of Oz, task tests with numbers. RICE, cost of delay and CD3, MoSCoW's capacity constraint, weighted matrices. Scope as the only variable: walking skeleton, vertical slices, the scope sheet and the 70% date. Requirements with Given/When/Then criteria, the six edges where defects live, non-functional numbers, and the handoff pack. Workshops with authority in the room, anonymous divergence, and handling the HiPPO. Discovery on the live estate: system inventory, data profiles, integration tracing, migrations, and the report that sells or kills the next phase.",
+  "parts": [
+    {
+      "kicker": "Part One",
+      "title": "Understanding the problem",
+      "blurb": "Risks, interviews, and the statement that can be wrong.",
+      "chapters": [
+        {
+          "file": "01-discovery-is-risk-reduction.md",
+          "kicker": "Chapter 1",
+          "toc": "Discovery is risk reduction"
+        },
+        {
+          "file": "02-interviews-that-dont-lead.md",
+          "kicker": "Chapter 2",
+          "toc": "Interviews that don't lead"
+        },
+        {
+          "file": "03-jobs-and-problem-statements.md",
+          "kicker": "Chapter 3",
+          "toc": "Jobs, pains, and problem statements"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Two",
+      "title": "Evidence from the field",
+      "blurb": "Watching the work, and turning notes into findings.",
+      "chapters": [
+        {
+          "file": "04-contextual-inquiry.md",
+          "kicker": "Chapter 4",
+          "toc": "Contextual inquiry"
+        },
+        {
+          "file": "05-qualitative-analysis.md",
+          "kicker": "Chapter 5",
+          "toc": "From notes to findings"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Three",
+      "title": "Testing and choosing",
+      "blurb": "Assumptions, cheap tests, and the cost of doing it first.",
+      "chapters": [
+        {
+          "file": "06-assumptions-and-experiments.md",
+          "kicker": "Chapter 6",
+          "toc": "Assumptions and experiments"
+        },
+        {
+          "file": "07-prototypes-and-cheap-tests.md",
+          "kicker": "Chapter 7",
+          "toc": "Prototypes and cheap tests"
+        },
+        {
+          "file": "08-prioritisation.md",
+          "kicker": "Chapter 8",
+          "toc": "Prioritisation"
+        },
+        {
+          "file": "09-scoping-and-slices.md",
+          "kicker": "Chapter 9",
+          "toc": "Scoping and slicing"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Four",
+      "title": "Turning it into work",
+      "blurb": "Requirements, rooms, and the handoff.",
+      "chapters": [
+        {
+          "file": "10-requirements-that-survive.md",
+          "kicker": "Chapter 10",
+          "toc": "Requirements that survive contact"
+        },
+        {
+          "file": "11-workshops-and-stakeholders.md",
+          "kicker": "Chapter 11",
+          "toc": "Workshops and stakeholders"
+        },
+        {
+          "file": "12-from-discovery-to-delivery.md",
+          "kicker": "Chapter 12",
+          "toc": "From discovery to delivery"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Five",
+      "title": "The customer's real world",
+      "blurb": "Live systems, inherited contracts, and the report that decides.",
+      "chapters": [
+        {
+          "file": "13-discovery-on-a-live-system.md",
+          "kicker": "Chapter 13",
+          "toc": "Discovery on a live system"
+        },
+        {
+          "file": "14-the-discovery-report.md",
+          "kicker": "Chapter 14",
+          "toc": "The discovery report"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Six",
+      "title": "Discovery in practice",
+      "blurb": "Compliance, value, AI, the ten-day shape, and the decision to walk away.",
+      "chapters": [
+        {
+          "file": "15-regulatory-and-compliance-discovery.md",
+          "kicker": "Chapter 15",
+          "toc": "Regulatory and compliance discovery"
+        },
+        {
+          "file": "16-value-and-willingness-to-pay.md",
+          "kicker": "Chapter 16",
+          "toc": "Value and willingness to pay"
+        },
+        {
+          "file": "17-discovery-for-ai-features.md",
+          "kicker": "Chapter 17",
+          "toc": "Discovery for AI features"
+        },
+        {
+          "file": "18-personas-maps-and-blueprints.md",
+          "kicker": "Chapter 18",
+          "toc": "Personas, maps, and blueprints"
+        },
+        {
+          "file": "19-the-two-week-discovery-sprint.md",
+          "kicker": "Chapter 19",
+          "toc": "The two-week sprint"
+        },
+        {
+          "file": "20-anti-patterns-and-go-no-go.md",
+          "kicker": "Chapter 20",
+          "toc": "Anti-patterns and go/no-go"
+        },
+        {
+          "file": "21-the-discovery-toolkit.md",
+          "kicker": "Chapter 21",
+          "toc": "The discovery toolkit"
+        }
+      ]
+    }
+  ]
+}

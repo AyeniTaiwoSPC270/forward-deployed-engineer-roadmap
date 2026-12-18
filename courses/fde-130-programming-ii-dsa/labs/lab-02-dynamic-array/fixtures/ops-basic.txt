@@ -1,0 +1,21 @@
+# basic script: grow, shift, shrink
+push 10
+push 20
+
+push 30
+get 0
+set 1 25
+insert 0 5
+delete 2
+find 25
+find 99
+pop
+push 60
+push 70
+pop
+pop
+pop
+pop
+cap
+len
+items

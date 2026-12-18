@@ -1,0 +1,33 @@
+{
+  "code": "FDE-225",
+  "kind": "labs",
+  "slug": "labs",
+  "title": "Testing & Quality Engineering",
+  "short": "Testing & Quality Engineering — labs",
+  "lede": "Six tools that make a suite trustworthy: assertions with path-level diffs, deterministic factories, honest doubles, an AST mutation engine, a flake analyser with a quarantine ledger, and a CI gate that refuses to pass on missing evidence.",
+  "motif": "L25",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "6 labs · 34 hours of lab time",
+  "weeks": "Weeks 36–41",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Labs",
+  "about": "Each lab takes one mechanism from the book and makes it executable. Lab 1 turns assertion failures into diagnoses, reporting the deepest path that diverged. Lab 2 builds test data that cannot produce an invalid record. Lab 3 separates spies from stubs from fakes, each failing loudly when exceeded. Lab 4 parses Python with ast and emits single-fault mutants until every survivor is explained. Lab 5 classifies a flaky failure and quarantines it with an owner and a deadline. Lab 6 is the gate: four checks, a policy, and exit codes a CI system can act on. The hidden tests run to 141 cases, including the error messages and the zero-denominator cases that most candidates miss.",
+  "parts": [
+    { "kicker": "Before you start", "title": "How this lab manual works",
+      "chapters": [ { "file": "00-how-labs-work.md", "kicker": "Rules and marking", "toc": "How the six labs work" } ] },
+    { "kicker": "Week 36", "title": "Lab 1 — Expect",
+      "chapters": [ { "file": "lab-01-expect/lab.md", "kicker": "Lab 1 · 5 hours", "toc": "Assertions that explain" } ] },
+    { "kicker": "Week 37", "title": "Lab 2 — Factory",
+      "chapters": [ { "file": "lab-02-factory/lab.md", "kicker": "Lab 2 · 4 hours", "toc": "Test data that cannot be nonsense" } ] },
+    { "kicker": "Week 38", "title": "Lab 3 — Doubles",
+      "chapters": [ { "file": "lab-03-doubles/lab.md", "kicker": "Lab 3 · 5 hours", "toc": "Spies, stubs, and fakes" } ] },
+    { "kicker": "Week 39", "title": "Lab 4 — Mutate",
+      "chapters": [ { "file": "lab-04-mutate/lab.md", "kicker": "Lab 4 · 6 hours", "toc": "A mutation engine" } ] },
+    { "kicker": "Week 40", "title": "Lab 5 — Flaky",
+      "chapters": [ { "file": "lab-05-flaky/lab.md", "kicker": "Lab 5 · 5 hours", "toc": "Classify and quarantine" } ] },
+    { "kicker": "Week 41", "title": "Lab 6 — Gate",
+      "chapters": [ { "file": "lab-06-gate/lab.md", "kicker": "Lab 6 · 6 hours", "toc": "The integrity gate" } ] }
+  ]
+}

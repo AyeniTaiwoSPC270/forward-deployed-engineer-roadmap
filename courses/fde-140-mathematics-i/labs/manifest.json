@@ -1,0 +1,68 @@
+{
+  "code": "FDE-140",
+  "kind": "labs",
+  "slug": "labs",
+  "title": "Mathematics I: discrete maths and complexity",
+  "short": "Mathematics I — labs",
+  "lede": "Six tools over twelve weeks: a set identity checker that hunts counterexamples, a logic parser with truth tables and satisfiability, a relation classifier with union–find and topological order, a counting calculator, modular arithmetic through toy RSA, and a recurrence solver.",
+  "motif": "L40",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "6 labs · 28 hours of lab time",
+  "weeks": "Weeks 8–20",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Labs",
+  "about": "Every lab turns a piece of discrete mathematics into a command-line tool with a JSON contract and hidden tests. The tests check exact values, exact refusals and exact exit codes: a checker that cannot report a counterexample, or a count that is only approximately right, fails.",
+  "parts": [
+    {
+      "kicker": "Before you start",
+      "title": "How this lab manual works",
+      "chapters": [
+        { "file": "00-how-labs-work.md", "kicker": "Rules and marking", "toc": "How the six labs work" }
+      ]
+    },
+    {
+      "kicker": "Week 10",
+      "title": "Lab 1 — Sets",
+      "chapters": [
+        { "file": "lab-01-sets/lab.md", "kicker": "Lab 1 · 4 hours", "toc": "Set algebra and an identity checker" }
+      ]
+    },
+    {
+      "kicker": "Week 11",
+      "title": "Lab 2 — Logic",
+      "chapters": [
+        { "file": "lab-02-logic/lab.md", "kicker": "Lab 2 · 4 hours", "toc": "Truth tables and contradictions" }
+      ]
+    },
+    {
+      "kicker": "Week 13",
+      "title": "Lab 3 — Relations",
+      "chapters": [
+        { "file": "lab-03-relations/lab.md", "kicker": "Lab 3 · 5 hours", "toc": "Same, before, and the order that follows" }
+      ]
+    },
+    {
+      "kicker": "Week 15",
+      "title": "Lab 4 — Counting",
+      "chapters": [
+        { "file": "lab-04-counting/lab.md", "kicker": "Lab 4 · 5 hours", "toc": "Counting before promising coverage" }
+      ]
+    },
+    {
+      "kicker": "Week 17",
+      "title": "Lab 5 — Modular",
+      "chapters": [
+        { "file": "lab-05-modular/lab.md", "kicker": "Lab 5 · 5 hours", "toc": "From Euclid to a toy RSA" }
+      ]
+    },
+    {
+      "kicker": "Week 19",
+      "title": "Lab 6 — Recurrences",
+      "chapters": [
+        { "file": "lab-06-recurrences/lab.md", "kicker": "Lab 6 · 5 hours", "toc": "Solve, then expand the tree" }
+      ]
+    }
+  ]
+}

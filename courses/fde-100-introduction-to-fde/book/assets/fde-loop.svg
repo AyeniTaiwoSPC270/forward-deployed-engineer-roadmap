@@ -1,0 +1,59 @@
+<svg viewBox="0 0 660 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The forward deployed engineering loop">
+  <defs>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1c4a37"/>
+    </marker>
+    <marker id="arwA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c47a14"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="660" height="340" fill="#fbf8f1"/>
+
+  <!-- the loop path -->
+  <path d="M150,92 C250,20 410,20 510,92" fill="none" stroke="#c47a14" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arwA)"/>
+  <path d="M560,132 C600,190 600,240 520,272" fill="none" stroke="#1c4a37" stroke-width="1.4" marker-end="url(#arw)"/>
+  <path d="M455,296 L205,296" fill="none" stroke="#1c4a37" stroke-width="1.4" marker-end="url(#arw)"/>
+  <path d="M100,272 C30,240 30,180 78,132" fill="none" stroke="#1c4a37" stroke-width="1.4" marker-end="url(#arw)"/>
+
+  <!-- nodes -->
+  <g font-family="Georgia, serif" font-size="13" fill="#10231b" text-anchor="middle">
+    <!-- discover -->
+    <rect x="60" y="76" width="150" height="56" rx="3" fill="#ffffff" stroke="#1c4a37" stroke-width="1.2"/>
+    <text x="135" y="99" font-size="9" font-family="Segoe UI, sans-serif" letter-spacing="1.6" fill="#a8620c">STEP 1</text>
+    <text x="135" y="118">Discover the problem</text>
+
+    <!-- prototype -->
+    <rect x="255" y="60" width="150" height="56" rx="3" fill="#eff4ef" stroke="#1c4a37" stroke-width="1.2"/>
+    <text x="330" y="83" font-size="9" font-family="Segoe UI, sans-serif" letter-spacing="1.6" fill="#a8620c">STEP 2</text>
+    <text x="330" y="102">Prototype in days</text>
+
+    <!-- deploy -->
+    <rect x="450" y="76" width="150" height="56" rx="3" fill="#ffffff" stroke="#1c4a37" stroke-width="1.2"/>
+    <text x="525" y="99" font-size="9" font-family="Segoe UI, sans-serif" letter-spacing="1.6" fill="#a8620c">STEP 3</text>
+    <text x="525" y="118">Deploy in their world</text>
+
+    <!-- operate -->
+    <rect x="450" y="270" width="150" height="56" rx="3" fill="#ffffff" stroke="#1c4a37" stroke-width="1.2"/>
+    <text x="525" y="293" font-size="9" font-family="Segoe UI, sans-serif" letter-spacing="1.6" fill="#a8620c">STEP 4</text>
+    <text x="525" y="312">Operate &amp; observe</text>
+
+    <!-- measure: centre -->
+    <rect x="255" y="268" width="150" height="56" rx="3" fill="#14362a" stroke="#14362a"/>
+    <text x="330" y="291" font-size="9" font-family="Segoe UI, sans-serif" letter-spacing="1.6" fill="#f0d9a8">STEP 5</text>
+    <text x="330" y="310" fill="#fbf8f1">Prove the number moved</text>
+
+    <!-- feed back -->
+    <rect x="60" y="270" width="150" height="56" rx="3" fill="#faeed3" stroke="#c47a14" stroke-width="1.2"/>
+    <text x="135" y="293" font-size="9" font-family="Segoe UI, sans-serif" letter-spacing="1.6" fill="#a8620c">STEP 6</text>
+    <text x="135" y="312">Tell the story</text>
+  </g>
+
+  <!-- annotations -->
+  <g font-family="Segoe UI, sans-serif" font-size="9.5" fill="#7c776e">
+    <text x="330" y="140" text-anchor="middle">the loop runs every two weeks, not every two quarters</text>
+    <text x="330" y="172" text-anchor="middle" font-style="italic">your job is the distance between the customer and the software</text>
+  </g>
+
+  <text x="330" y="30" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="9" letter-spacing="2.4" fill="#24614a">THE FORWARD DEPLOYED ENGINEERING LOOP</text>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "code": "FDE-100",
+  "kind": "deck",
+  "slug": "deck",
+  "title": "Introduction to Forward Deployed Engineering",
+  "short": "Introduction to FDE",
+  "lede": "Seventeen slides for three weeks: the job, the machine, the network, the code, the plan.",
+  "motif": "01",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "17 slides",
+  "weeks": "Weeks 1–3",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "mark": "FDE · Term 1"
+}

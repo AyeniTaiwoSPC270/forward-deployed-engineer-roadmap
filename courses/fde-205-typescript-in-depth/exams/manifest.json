@@ -1,0 +1,26 @@
+{
+  "code": "FDE-205",
+  "kind": "exam",
+  "slug": "exam",
+  "title": "TypeScript in Depth",
+  "short": "TypeScript in Depth — examination",
+  "lede": "Two hours, closed book, 100 marks. Assignability verdicts with reasons, a reducer to diagnose, generic inference by hand, a deep mapped type to write, three compiler errors to repair, an unchecked JSON boundary to close, two strictness bugs, and three pieces of typed code.",
+  "motif": "E05",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · 2 hours · pass 70",
+  "weeks": "End of week 27",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "The paper tests the type system as a set of rules you can apply by hand: which type is assignable to which and why, what a guard narrows a union to, what a call site infers for a constrained parameter, what a conditional type distributes over. Section C diagnoses real compiler errors and an unchecked parse; section D writes a generic grouping function, an exhaustive reducer and a type predicate.",
+  "parts": [
+    {
+      "kicker": "Paper",
+      "title": "FDE-205 Examination",
+      "chapters": [
+        { "file": "exam-01.md", "kicker": "2 hours · 100 marks", "toc": "Examination paper" }
+      ]
+    }
+  ]
+}

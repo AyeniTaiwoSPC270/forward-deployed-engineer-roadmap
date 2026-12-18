@@ -1,0 +1,137 @@
+{
+  "code": "FDE-310",
+  "kind": "book",
+  "slug": "book",
+  "title": "Accessibility and Performance: the interface that works",
+  "short": "Accessibility & Performance",
+  "lede": "An interface is correct when a keyboard, a screen reader, a slow connection, and a mid-range phone can all complete the task — measured, budgeted, and enforced in CI.",
+  "motif": "10",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "2 credits · 60 hours · 15 h/week",
+  "weeks": "Weeks 47–50",
+  "term": "Term 3 · Product and delivery · 2 Aug – 29 Aug 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 3",
+  "about": "An interface is correct when a keyboard, a screen reader, a slow connection, and a mid-range phone can all complete the task. This book treats accessibility and performance as one discipline because they are: both are the conditions under which the product works, both are cheap to design in and expensive to retrofit, and both can be measured and gated. It covers WCAG AA in practice, the accessibility tree, focus management, contrast and text, forms and error summaries, motion and media, Core Web Vitals, performance budgets, the critical rendering path, JavaScript weight and hydration, images and fonts, caching and CDN delivery, field data on low-end devices, audits by hand and by tool, CI gates, conformance statements, review checklists, and the handover that keeps a team at the standard after you go.",
+  "parts": [
+    {
+      "kicker": "Part One",
+      "title": "Accessible by construction",
+      "blurb": "Correctness, semantics, keyboard and focus, contrast and text, forms and errors, motion and media.",
+      "chapters": [
+        {
+          "file": "01-accessibility-as-correctness.md",
+          "kicker": "Chapter 1",
+          "toc": "Accessibility is correctness"
+        },
+        {
+          "file": "02-semantics-and-screen-readers.md",
+          "kicker": "Chapter 2",
+          "toc": "Semantics, the accessibility tree, and screen readers"
+        },
+        {
+          "file": "03-keyboard-and-focus.md",
+          "kicker": "Chapter 3",
+          "toc": "Keyboard, focus, and the parts nobody tests"
+        },
+        {
+          "file": "04-colour-contrast-and-text.md",
+          "kicker": "Chapter 4",
+          "toc": "Colour, contrast, and text"
+        },
+        {
+          "file": "05-forms-and-errors.md",
+          "kicker": "Chapter 5",
+          "toc": "Forms and errors"
+        },
+        {
+          "file": "06-motion-media-and-documents.md",
+          "kicker": "Chapter 6",
+          "toc": "Motion, media, and documents"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Two",
+      "title": "Fast enough",
+      "blurb": "Performance as UX, measurement and budgets, the critical path, JavaScript weight, assets, caching.",
+      "chapters": [
+        {
+          "file": "07-performance-as-ux.md",
+          "kicker": "Chapter 7",
+          "toc": "Performance is user experience"
+        },
+        {
+          "file": "08-measuring-and-budgeting.md",
+          "kicker": "Chapter 8",
+          "toc": "Measuring and setting budgets"
+        },
+        {
+          "file": "09-the-critical-path.md",
+          "kicker": "Chapter 9",
+          "toc": "The critical rendering path"
+        },
+        {
+          "file": "10-javascript-weight.md",
+          "kicker": "Chapter 10",
+          "toc": "JavaScript weight, hydration, and interaction"
+        },
+        {
+          "file": "11-images-fonts-and-media.md",
+          "kicker": "Chapter 11",
+          "toc": "Images, fonts, and media"
+        },
+        {
+          "file": "12-caching-and-delivery.md",
+          "kicker": "Chapter 12",
+          "toc": "Caching and delivery"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Three",
+      "title": "Proof",
+      "blurb": "Field data and real devices, auditing by hand and by tool, gates in CI, and conformance documents.",
+      "chapters": [
+        {
+          "file": "13-field-data-and-devices.md",
+          "kicker": "Chapter 13",
+          "toc": "Field data, low-end devices, and the rig that tells the truth"
+        },
+        {
+          "file": "14-auditing-and-testing.md",
+          "kicker": "Chapter 14",
+          "toc": "Auditing and testing accessibility"
+        },
+        {
+          "file": "15-regression-gates.md",
+          "kicker": "Chapter 15",
+          "toc": "Regression gates"
+        },
+        {
+          "file": "16-statements-and-conformance.md",
+          "kicker": "Chapter 16",
+          "toc": "Statements, conformance reports, and procurement"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Four",
+      "title": "Keeping it",
+      "blurb": "Reviews that prevent defects, and the handover that makes the property survive the team.",
+      "chapters": [
+        {
+          "file": "17-reviewing-designs-and-code.md",
+          "kicker": "Chapter 17",
+          "toc": "Reviewing designs and code"
+        },
+        {
+          "file": "18-handover-and-sustaining-it.md",
+          "kicker": "Chapter 18",
+          "toc": "Handing over a fast, accessible product"
+        }
+      ]
+    }
+  ]
+}

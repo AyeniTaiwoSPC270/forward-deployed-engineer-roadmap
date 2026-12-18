@@ -1,0 +1,15 @@
+{
+  "code": "FDE-140",
+  "kind": "deck",
+  "slug": "deck",
+  "title": "Mathematics I: discrete maths and complexity",
+  "short": "Mathematics I",
+  "lede": "Twenty-two slides for thirteen weeks: the permissions bug that was a word, why proof differs from testing, sets as specifications, counting before promising coverage, modular arithmetic and RSA, recurrences and the numbers that decide a meeting, graph structure, P vs NP, and the four questions on every complexity claim.",
+  "motif": "40",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "22 slides",
+  "weeks": "Weeks 8–20",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "mark": "FDE · Term 1"
+}

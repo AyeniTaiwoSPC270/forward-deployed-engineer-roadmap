@@ -1,0 +1,20 @@
+{
+  "code": "FDE-315",
+  "kind": "exam",
+  "slug": "exams",
+  "title": "FDE-315 — Examination paper",
+  "short": "Mobile Delivery — exam",
+  "lede": "100 marks, 3 hours, closed book: concepts, traces, five field diagnoses, and a full offline-first design for a field-service client.",
+  "motif": "E15",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "25% of the course mark · pass 70",
+  "weeks": "Week 55",
+  "term": "Term 3 · Product and delivery",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "Section A tests the constraints of the platform, secure storage, the outbox, best-effort push, runtime versioning, and the state matrix. Section B traces an outbox drain across a process kill, routes six deep links, selects image variants for a phone and a tablet, classifies three update situations, and evicts from a 100 KB LRU cache. Section C diagnoses duplicate orders, a refresh loop, a missing Android channel, a cold-start link that opens home, and an OTA that crashes the previous binary. Section D designs an offline inspection app for 120 technicians: data model and sync, conflict policy, push and permission flow, and a release and handover plan the client's own team can run.",
+  "parts": [
+    { "kicker": "Section A", "title": "Concepts", "blurb": "Five of six, 5 marks each.", "chapters": [ { "file": "exam-01.md", "kicker": "Paper", "toc": "FDE-315 examination" } ] }
+  ]
+}

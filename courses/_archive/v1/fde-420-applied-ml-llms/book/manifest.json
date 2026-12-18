@@ -1,0 +1,54 @@
+{
+  "code": "FDE-420",
+  "slug": "book",
+  "title": "Applied ML & LLM Foundations",
+  "short": "Applied ML & LLM Foundations",
+  "lede": "Most \"AI features\" in customer work are one of four things: classify this text, extract these fields, summarise this thread, answer from these documents. You do not need to train a model to ship any of them — but you do need to know…",
+  "motif": "A",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "3 (72 hours)",
+  "weeks": "85–90",
+  "term": "3 Jul – 13 Aug 2028",
+  "author": "the programme author",
+  "shelf": "24 books",
+  "mark": "FDE · 420",
+  "about": "The course pack for FDE-420 Applied ML & LLM Foundations. It contains the syllabus and its week-by-week plan, every assignment brief with its rubric, and the quiz paper — everything needed to work through the course on paper. Prerequisite: FDE-410.",
+  "parts": [
+    {
+      "kicker": "The course",
+      "title": "Plan of work",
+      "blurb": "Why the course exists, what you will be able to do at the end, the week it happens, and where to watch or read it.",
+      "chapters": [
+        {
+          "file": "00-course.md",
+          "kicker": "FDE-420 · Plan of work",
+          "toc": "Applied ML & LLM Foundations — the plan of work"
+        }
+      ]
+    },
+    {
+      "kicker": "The work",
+      "title": "Assignment briefs",
+      "blurb": "Every brief, its rubric and its due week. Read the rubric before you start, not after.",
+      "chapters": [
+        {
+          "file": "01-work.md",
+          "kicker": "FDE-420 · Assignments",
+          "toc": "The work — briefs and rubrics"
+        }
+      ]
+    },
+    {
+      "kicker": "The check",
+      "title": "Quiz paper",
+      "blurb": "Closed book, timed. Answers live in the answer book so this volume can be handed to somebody else.",
+      "chapters": [
+        {
+          "file": "02-test.md",
+          "kicker": "FDE-420 · Quiz and exam",
+          "toc": "Test yourself — the paper"
+        }
+      ]
+    }
+  ]
+}

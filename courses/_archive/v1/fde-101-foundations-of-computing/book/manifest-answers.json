@@ -1,0 +1,26 @@
+{
+  "code": "FDE-101",
+  "slug": "answers",
+  "title": "Answer Book",
+  "short": "Answers & marking notes",
+  "lede": "Quiz keys and exam marking guides for the two weeks in which the machine stops being a mystery. Mark in a different colour, on the day you submit.",
+  "motif": "I",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "Companion to FDE-101 · 1 credit",
+  "weeks": "Weeks 7–8",
+  "term": "Semester 1 · 4–17 Jan 2027",
+  "author": "the programme author",
+  "shelf": "24 books",
+  "mark": "FDE · Answer book",
+  "about": "The marking companion to the FDE-101 course book, kept separate so the course book can be shared without spoiling the questions.",
+  "parts": [
+    {
+      "kicker": "Marking",
+      "title": "Keys and guides",
+      "blurb": "A correct answer you cannot explain is worth marking twice: once for the mark you earned and once for the gap that is left.",
+      "chapters": [
+        { "file": "../quiz-key.md", "kicker": "FDE-101 · Q1, Q2 and E1", "toc": "Quiz and exam answers, with marking notes" }
+      ]
+    }
+  ]
+}

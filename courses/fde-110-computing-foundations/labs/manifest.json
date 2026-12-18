@@ -1,0 +1,85 @@
+{
+  "code": "FDE-110",
+  "kind": "labs",
+  "slug": "labs",
+  "title": "Computing Foundations",
+  "short": "Computing Foundations — labs",
+  "lede": "Five labs across five weeks: measure a machine you do not own, do IPv4 arithmetic by hand, lint a DNS zone, parse a raw HTTP response, then ship a page and measure it.",
+  "motif": "L10",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "5 labs · 18 hours of lab time",
+  "weeks": "Weeks 4–8",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Labs",
+  "about": "Each lab is a specification with hidden acceptance tests. The tests here check the numbers, not the shape of your code: a subnet that is off by one bit, a DNS loop reported twice, or a body length that ignores chunk framing fails, and the failure tells you which. Read the brief, build, run pytest.",
+  "parts": [
+    {
+      "kicker": "Before you start",
+      "title": "How this lab manual works",
+      "chapters": [
+        {
+          "file": "00-how-labs-work.md",
+          "kicker": "Rules and marking",
+          "toc": "How the five labs work"
+        }
+      ]
+    },
+    {
+      "kicker": "Week 4",
+      "title": "Lab 1 — Measure",
+      "chapters": [
+        {
+          "file": "lab-01-sysinfo/lab.md",
+          "kicker": "Lab 1 · 3 hours",
+          "toc": "Measure the machine"
+        }
+      ]
+    },
+    {
+      "kicker": "Week 5",
+      "title": "Lab 2 — Addresses",
+      "chapters": [
+        {
+          "file": "lab-02-subnet/lab.md",
+          "kicker": "Lab 2 · 4 hours",
+          "toc": "Address arithmetic"
+        }
+      ]
+    },
+    {
+      "kicker": "Week 6",
+      "title": "Lab 3 — DNS",
+      "chapters": [
+        {
+          "file": "lab-03-dns/lab.md",
+          "kicker": "Lab 3 · 4 hours",
+          "toc": "Audit a DNS zone"
+        }
+      ]
+    },
+    {
+      "kicker": "Week 7",
+      "title": "Lab 4 — HTTP",
+      "chapters": [
+        {
+          "file": "lab-04-http/lab.md",
+          "kicker": "Lab 4 · 4 hours",
+          "toc": "Read a raw response"
+        }
+      ]
+    },
+    {
+      "kicker": "Week 8",
+      "title": "Lab 5 — Ship",
+      "chapters": [
+        {
+          "file": "lab-05-ship-a-page/lab.md",
+          "kicker": "Lab 5 · 3 hours",
+          "toc": "Ship a page, then measure it"
+        }
+      ]
+    }
+  ]
+}

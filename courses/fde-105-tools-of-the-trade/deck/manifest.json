@@ -1,0 +1,15 @@
+{
+  "code": "FDE-105",
+  "kind": "deck",
+  "slug": "deck",
+  "title": "Tools of the Trade",
+  "short": "Tools of the Trade",
+  "lede": "Twenty slides for three weeks: the shell, text as data, Git as memory, and the four labs.",
+  "motif": "05",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "20 slides",
+  "weeks": "Weeks 4–6",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "mark": "FDE · Term 1"
+}

@@ -1,0 +1,23 @@
+{
+  "code": "FDE-310",
+  "kind": "answers",
+  "slug": "answers",
+  "title": "Accessibility & Performance — answers and marking",
+  "short": "Accessibility & Performance — answer book",
+  "lede": "Model answers for all four sections — the contrast arithmetic, the semantic audit, the p75/p95 calculation, the five diagnoses, and the full checkout fix plan — plus the marking guide for E10.",
+  "motif": "A10",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "Answers · marking guide · oral defence",
+  "weeks": "Week 50",
+  "term": "Term 3 · Product and delivery",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Answers",
+  "about": "The answer book shows the luminance and ratio for #767676 and #999999 on white, the six semantic defects in the checkout markup, the nearest-rank p75 and p95 for eight LCP samples, and a cache table that separates private from public. The diagnoses are written as cause, impact, fix, with the field-versus-lab distinction and the cache leak treated as a security incident. Section D contains a seven-item plan ordered by task completion, each with a WCAG criterion or metric and an acceptance test, a keyboard and screen-reader protocol, CI budgets, image and font strategy, three cache policies, and the performance trade-off disclosed to the client.",
+  "parts": [
+    { "kicker": "After the paper", "title": "Answer book",
+      "chapters": [ { "file": "answers.md", "kicker": "Model answers", "toc": "Answers to E10" } ] },
+    { "kicker": "For markers", "title": "Marking guide",
+      "chapters": [ { "file": "marking.md", "kicker": "Bands and notes", "toc": "How E10 is marked" } ] }
+  ]
+}

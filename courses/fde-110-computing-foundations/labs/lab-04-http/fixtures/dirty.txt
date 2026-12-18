@@ -1,0 +1,10 @@
+HTTP/1.1 301 Moved
+Content-Length: 99
+Transfer-Encoding: chunked
+Content-Type: text/plain, text/html
+Content-Type: text/plain
+
+3
+abc
+0
+

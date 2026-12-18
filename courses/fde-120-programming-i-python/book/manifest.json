@@ -1,0 +1,166 @@
+{
+  "code": "FDE-120",
+  "kind": "book",
+  "slug": "book",
+  "title": "Programming I: Python",
+  "short": "Programming I: Python",
+  "lede": "From the first traceback to a tested command-line tool: values, functions, text, files, APIs, tests and logs, built in the order you will need them.",
+  "motif": "20",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "4 credits · 135 hours · 15 h/week",
+  "weeks": "Weeks 6–14",
+  "term": "Term 1 · Foundations · 14 Dec 2026 – 24 Jan 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 1",
+  "about": "This is a book about writing programs that other people can run, read and trust. It starts at the traceback and ends at a tested tool with a README and exit codes, using nothing outside the standard library plus pytest. Every chapter ends with a practice that produces an artefact for the learning log.",
+  "parts": [
+    {
+      "kicker": "Part One",
+      "title": "First programs",
+      "blurb": "The loop, the values, the decisions, and the functions. By the end of this part you can write a program that reads something, changes it and prints an answer.",
+      "chapters": [
+        {
+          "file": "01-python-on-your-laptop.md",
+          "kicker": "Chapter 1",
+          "toc": "Python on the laptop you have"
+        },
+        {
+          "file": "02-values-names-types.md",
+          "kicker": "Chapter 2",
+          "toc": "Values, names and types"
+        },
+        {
+          "file": "03-control-flow.md",
+          "kicker": "Chapter 3",
+          "toc": "Control flow, and the shape of a program"
+        },
+        {
+          "file": "04-functions.md",
+          "kicker": "Chapter 4",
+          "toc": "Functions, arguments, and the call stack"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Two",
+      "title": "Data",
+      "blurb": "Text, lists, dictionaries and files: the four structures that hold almost everything a program touches, and the traps each one sets.",
+      "chapters": [
+        {
+          "file": "05-text.md",
+          "kicker": "Chapter 5",
+          "toc": "Text: strings, encodings, and the mess in between"
+        },
+        {
+          "file": "06-lists-and-iteration.md",
+          "kicker": "Chapter 6",
+          "toc": "Lists, tuples, and iteration"
+        },
+        {
+          "file": "07-dictionaries.md",
+          "kicker": "Chapter 7",
+          "toc": "Dictionaries and sets: the lookup structures"
+        },
+        {
+          "file": "08-files-and-csv.md",
+          "kicker": "Chapter 8",
+          "toc": "Files, paths, and CSV as data"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Three",
+      "title": "Structure",
+      "blurb": "How a program fails, how it is split into modules, and when a class earns its keep instead of a dictionary.",
+      "chapters": [
+        {
+          "file": "09-errors.md",
+          "kicker": "Chapter 9",
+          "toc": "Errors, exceptions, and failing well"
+        },
+        {
+          "file": "10-modules-and-stdlib.md",
+          "kicker": "Chapter 10",
+          "toc": "Modules, packages, and the standard library"
+        },
+        {
+          "file": "11-classes.md",
+          "kicker": "Chapter 11",
+          "toc": "Classes, dataclasses, and when not to write either"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Four",
+      "title": "The world",
+      "blurb": "APIs, tests and logs: the three things that separate a script that works on your machine from a tool that works on a customer's.",
+      "chapters": [
+        {
+          "file": "12-http-and-apis.md",
+          "kicker": "Chapter 12",
+          "toc": "Talking to APIs"
+        },
+        {
+          "file": "13-testing.md",
+          "kicker": "Chapter 13",
+          "toc": "Testing with pytest"
+        },
+        {
+          "file": "14-debugging-and-logging.md",
+          "kicker": "Chapter 14",
+          "toc": "Debugging and logging"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Five",
+      "title": "Ship it",
+      "blurb": "One complete tool, built in seven steps, with the tests, the README and the exit codes a customer needs. Then regexes, the layout that makes a project portable, and the chapter on reading code you did not write.",
+      "chapters": [
+        {
+          "file": "15-capstone-script.md",
+          "kicker": "Chapter 15",
+          "toc": "The capstone: one script, built properly"
+        },
+        {
+          "file": "16-types-and-reading-code.md",
+          "kicker": "Chapter 16",
+          "toc": "Type hints, and reading code you did not write"
+        },
+        {
+          "file": "17-regex-and-messy-text.md",
+          "kicker": "Chapter 17",
+          "toc": "Regular expressions, and text that fights back"
+        },
+        {
+          "file": "18-project-layout-and-environments.md",
+          "kicker": "Chapter 18",
+          "toc": "Project layout, virtual environments, and dependencies"
+        },
+        {
+          "file": "19-dates-and-json.md",
+          "kicker": "Chapter 19",
+          "toc": "Dates, times, and JSON"
+        },
+        {
+          "file": "20-decorators-generators-context-managers.md",
+          "kicker": "Chapter 20",
+          "toc": "Decorators, generators, and context managers"
+        },
+        {
+          "file": "21-concurrency-and-async.md",
+          "kicker": "Chapter 21",
+          "toc": "Concurrency: threads, processes, and async"
+        }
+      ]
+    }
+  ],
+  "appendix": [
+    {
+      "file": "22-reference.md",
+      "kicker": "Appendix A",
+      "toc": "Reference"
+    }
+  ]
+}

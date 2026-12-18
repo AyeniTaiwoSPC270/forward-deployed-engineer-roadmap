@@ -1,0 +1,5 @@
+build test
+build lint
+test deploy
+lint deploy
+deploy notify

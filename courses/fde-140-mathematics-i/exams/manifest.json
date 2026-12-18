@@ -1,0 +1,26 @@
+{
+  "code": "FDE-140",
+  "kind": "exam",
+  "slug": "exam",
+  "title": "Mathematics I: discrete maths and complexity",
+  "short": "Mathematics I — examination",
+  "lede": "Two hours, closed book, 100 marks. Set identities, quantifier negation, pigeonhole and inclusion–exclusion, a modular reduction, reading a quadratic loop and an exponential recursion, three flawed arguments to diagnose, and two functions to write with their costs stated.",
+  "motif": "E40",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · 2 hours · pass 70",
+  "weeks": "End of week 20",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "The paper tests exactness: a count is a number, a complexity is a case and an order, and a diagnosis names the false step rather than the corrected code. Section D asks for an inverse without pow and a union–find, each with its complexity.",
+  "parts": [
+    {
+      "kicker": "Paper",
+      "title": "FDE-140 Examination",
+      "chapters": [
+        { "file": "exam-01.md", "kicker": "2 hours · 100 marks", "toc": "Examination paper" }
+      ]
+    }
+  ]
+}

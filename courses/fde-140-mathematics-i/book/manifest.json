@@ -1,0 +1,195 @@
+{
+  "code": "FDE-140",
+  "kind": "book",
+  "slug": "book",
+  "title": "Mathematics I: discrete maths and complexity",
+  "short": "Mathematics I",
+  "lede": "Sets, logic and proof, relations and counting, modular arithmetic and recurrences, graphs and complexity classes — the maths you actually use when you write a specification, an access rule or a performance claim.",
+  "motif": "40",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "3 credits · 90 hours · 15 h/week",
+  "weeks": "Weeks 8–20",
+  "term": "Term 1 · Foundations · 7 Dec 2026 – 28 Feb 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 1",
+  "about": "This is not a maths degree in a hundred pages. It is the subset of discrete mathematics that a forward deployed engineer uses: sets to write specifications nobody can misread, logic to find the contradiction in a requirements meeting, induction to trust a loop, counting to size a test space, modular arithmetic to understand hashing and auth tokens, recurrences to predict a running time, and complexity classes to know when to stop looking for a faster algorithm.",
+  "parts": [
+    {
+      "kicker": "Part One",
+      "title": "Statements and proof",
+      "blurb": "The vocabulary of exactness: sets, propositions, quantifiers, and the four proof shapes that cover almost every argument you will make about code.",
+      "chapters": [
+        {
+          "file": "01-why-proof.md",
+          "kicker": "Chapter 1",
+          "toc": "Why proof, and what this course is not"
+        },
+        {
+          "file": "02-sets.md",
+          "kicker": "Chapter 2",
+          "toc": "Sets: the language of specifications"
+        },
+        {
+          "file": "03-logic.md",
+          "kicker": "Chapter 3",
+          "toc": "Logic, quantifiers, and the negation of a requirement"
+        },
+        {
+          "file": "04-proofs.md",
+          "kicker": "Chapter 4",
+          "toc": "Proof: direct, contrapositive, contradiction, induction"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Two",
+      "title": "Structure and counting",
+      "blurb": "Relations that sort data and relations that decide access, functions that lose information, and the counting rules that tell you how big a problem really is.",
+      "chapters": [
+        {
+          "file": "05-relations.md",
+          "kicker": "Chapter 5",
+          "toc": "Relations, equivalence and order"
+        },
+        {
+          "file": "06-functions.md",
+          "kicker": "Chapter 6",
+          "toc": "Functions, injections, and the pigeonhole principle"
+        },
+        {
+          "file": "07-counting.md",
+          "kicker": "Chapter 7",
+          "toc": "Counting: permutations, combinations, inclusion–exclusion"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Three",
+      "title": "Numbers",
+      "blurb": "Arithmetic under a modulus, the algorithm that has protected every password you have typed, and the recurrences that predict what a recursive function will cost.",
+      "chapters": [
+        {
+          "file": "08-modular-arithmetic.md",
+          "kicker": "Chapter 8",
+          "toc": "Modular arithmetic and the Euclidean algorithm"
+        },
+        {
+          "file": "09-rsa-and-hashing.md",
+          "kicker": "Chapter 9",
+          "toc": "RSA, hashing, and why a modulus is a one-way door"
+        },
+        {
+          "file": "10-recurrences.md",
+          "kicker": "Chapter 10",
+          "toc": "Recurrences: predicting what recursion costs"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Four",
+      "title": "Graphs and limits",
+      "blurb": "The structure behind dependencies, permissions and networks; the formal meaning of big-O; and the honest answer to \"can we make it faster\".",
+      "chapters": [
+        {
+          "file": "11-graph-theory.md",
+          "kicker": "Chapter 11",
+          "toc": "Graph theory: trees, connectivity, colouring"
+        },
+        {
+          "file": "12-asymptotics.md",
+          "kicker": "Chapter 12",
+          "toc": "Asymptotics, properly: limits, lower bounds, averages"
+        },
+        {
+          "file": "13-complexity-classes.md",
+          "kicker": "Chapter 13",
+          "toc": "P, NP, and the problems to stop optimising"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Five",
+      "title": "Quantitative tools",
+      "blurb": "Four instruments used constantly and taught rarely: bit representation, evaluated sums, bitset and matrix algebra, and the arithmetic of rare failures.",
+      "chapters": [
+        {
+          "file": "14-bits-and-bases.md",
+          "kicker": "Chapter 14",
+          "toc": "Bits, bases, and what a number actually is"
+        },
+        {
+          "file": "15-sums-and-series.md",
+          "kicker": "Chapter 15",
+          "toc": "Sums and series: totalling a loop"
+        },
+        {
+          "file": "16-matrices-and-bitsets.md",
+          "kicker": "Chapter 16",
+          "toc": "Matrices, bitsets, and the algebra of graphs"
+        },
+        {
+          "file": "17-failure-probability.md",
+          "kicker": "Chapter 17",
+          "toc": "The probability of failure, in the small"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Six",
+      "title": "The mathematics behind models",
+      "blurb": "Five chapters for the work that comes after the proof: the algebra of transformations, the calculus of improvement, the probability of rare events, the statistics of uncertainty, and the arithmetic that breaks when it meets a real machine.",
+      "chapters": [
+        {
+          "file": "19-linear-algebra.md",
+          "kicker": "Chapter 19",
+          "toc": "Vectors, matrices, and what they transform"
+        },
+        {
+          "file": "20-calculus-and-gradients.md",
+          "kicker": "Chapter 20",
+          "toc": "Derivatives, gradients, and following the slope"
+        },
+        {
+          "file": "21-probability-distributions.md",
+          "kicker": "Chapter 21",
+          "toc": "Random variables, expectation, and the distributions you meet"
+        },
+        {
+          "file": "22-statistics-and-estimation.md",
+          "kicker": "Chapter 22",
+          "toc": "Estimation, uncertainty, and experiments"
+        },
+        {
+          "file": "23-numerical-methods.md",
+          "kicker": "Chapter 23",
+          "toc": "Floating point, stability, and when the maths breaks"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Seven",
+      "title": "Practice",
+      "blurb": "Twelve worked problems of the kind the paper asks, with the reasoning and the marks, and the reference page you will keep coming back to.",
+      "chapters": [
+        {
+          "file": "18-worked-problems.md",
+          "kicker": "Chapter 18",
+          "toc": "Worked problems, with the reasoning shown"
+        }
+      ]
+    },
+    {
+      "kicker": "Appendix",
+      "title": "Reference",
+      "blurb": "Notation, identities, and proof templates.",
+      "chapters": [
+        {
+          "file": "24-reference.md",
+          "kicker": "Reference",
+          "toc": "Notation, identities, and proof templates"
+        }
+      ]
+    }
+  ]
+}

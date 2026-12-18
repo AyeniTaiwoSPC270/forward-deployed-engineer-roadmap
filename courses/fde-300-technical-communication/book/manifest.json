@@ -1,0 +1,137 @@
+{
+  "code": "FDE-300",
+  "kind": "book",
+  "slug": "book",
+  "title": "Technical Communication: runbooks, references, decisions",
+  "short": "Technical Communication",
+  "lede": "The documents a client inherits: a runbook that works at 3 a.m., a reference with the unhappy paths, a decision record that survives the next maintainer, and an incident update that replaces twenty questions.",
+  "motif": "00",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "2 credits · 60 hours · 15 h/week",
+  "weeks": "Weeks 43–45",
+  "term": "Term 3 · Product and delivery · 21 Jun – 11 Jul 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 3",
+  "about": "Forward deployed engineers are judged less by what they know than by what someone else can do with what they wrote. This book covers the four forms that carry that weight: the runbook, the reference, the decision record, and the update, each with a test you can run. It then widens: audience and register, plain style and the three editing passes, READMEs and onboarding, client correspondence including bad news and refusals, demos and teaching, support writing, review and ownership, the documentation system, diagrams that survive, executable documentation checks, and the handover pack that lets a client's team run a normal week without you.",
+  "parts": [
+    {
+      "kicker": "Part One",
+      "title": "The writing problem",
+      "blurb": "Why the document is the deliverable, who actually reads it, and how to structure a page so a busy reader can act on it.",
+      "chapters": [
+        {
+          "file": "01-writing-is-engineering.md",
+          "kicker": "Chapter 1",
+          "toc": "Writing is engineering"
+        },
+        {
+          "file": "02-audience-and-context.md",
+          "kicker": "Chapter 2",
+          "toc": "Audience, context, and the lie of the general reader"
+        },
+        {
+          "file": "03-structure-claim-first.md",
+          "kicker": "Chapter 3",
+          "toc": "Structure: claim first, evidence after"
+        },
+        {
+          "file": "04-plain-style-and-editing.md",
+          "kicker": "Chapter 4",
+          "toc": "Plain style, and the editing that produces it"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Two",
+      "title": "The four artefacts",
+      "blurb": "The runbook that works at 3 a.m., the reference with the unhappy paths, the decision record, and the update that replaces twenty questions.",
+      "chapters": [
+        {
+          "file": "05-runbooks.md",
+          "kicker": "Chapter 5",
+          "toc": "Runbooks: operating under pressure"
+        },
+        {
+          "file": "06-reference-and-api-docs.md",
+          "kicker": "Chapter 6",
+          "toc": "Reference and API documentation"
+        },
+        {
+          "file": "07-adrs-and-design-docs.md",
+          "kicker": "Chapter 7",
+          "toc": "Decision records and design documents"
+        },
+        {
+          "file": "08-incident-comms.md",
+          "kicker": "Chapter 8",
+          "toc": "Incident communication"
+        },
+        {
+          "file": "09-changelogs-and-release-notes.md",
+          "kicker": "Chapter 9",
+          "toc": "Changelogs and release notes"
+        },
+        {
+          "file": "10-readme-and-onboarding.md",
+          "kicker": "Chapter 10",
+          "toc": "READMEs and onboarding paths"
+        },
+        {
+          "file": "11-client-writing.md",
+          "kicker": "Chapter 11",
+          "toc": "Writing to the client"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Three",
+      "title": "Explaining it out loud",
+      "blurb": "Demos, talks, and the support writing that answers the same ten questions every month.",
+      "chapters": [
+        {
+          "file": "12-speaking-and-demos.md",
+          "kicker": "Chapter 12",
+          "toc": "Demos, talks, and teaching"
+        },
+        {
+          "file": "13-support-and-knowledge-bases.md",
+          "kicker": "Chapter 13",
+          "toc": "Support writing and knowledge bases"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Four",
+      "title": "Keeping it true",
+      "blurb": "Ownership, review, docs-as-code, diagrams, executable checks, and the handover pack the client inherits.",
+      "chapters": [
+        {
+          "file": "14-review-and-maintenance.md",
+          "kicker": "Chapter 14",
+          "toc": "Review, and keeping documents true"
+        },
+        {
+          "file": "15-documentation-system.md",
+          "kicker": "Chapter 15",
+          "toc": "The documentation system"
+        },
+        {
+          "file": "16-diagrams-and-visual-explainers.md",
+          "kicker": "Chapter 16",
+          "toc": "Diagrams and visual explainers"
+        },
+        {
+          "file": "17-docs-as-tests-and-tooling.md",
+          "kicker": "Chapter 17",
+          "toc": "Documentation as a test, and the tooling to enforce it"
+        },
+        {
+          "file": "18-the-handover-pack.md",
+          "kicker": "Chapter 18",
+          "toc": "The handover pack"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "code": "FDE-200",
+  "kind": "book",
+  "slug": "book",
+  "title": "Web Fundamentals: HTML, CSS, JavaScript",
+  "short": "Web Fundamentals",
+  "lede": "The browser as a machine: documents, the cascade, the box model, layout, events, the network and performance — built from first principles and shipped as one real page.",
+  "motif": "00",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "3 credits · 110 hours · 15 h/week",
+  "weeks": "Weeks 21–26",
+  "term": "Term 2 · Software craft · 1 Mar – 11 Apr 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 2",
+  "about": "This is not a tour of tags. It is a book about what the browser does with the bytes you send it: how a document becomes a tree, how a stylesheet becomes a set of computed styles, how a box gets its size, how an event travels, and where the milliseconds go. Every chapter ends with something you can inspect in DevTools, and the labs build the mechanisms in Python so the rules stop being magic.",
+  "parts": [
+    {
+      "kicker": "Part One",
+      "title": "The document",
+      "blurb": "From a request to a tree: what HTML is for, how to write it so machines and people can read it, and how a form becomes a request.",
+      "chapters": [
+        {
+          "file": "01-what-the-browser-does.md",
+          "kicker": "Chapter 1",
+          "toc": "What the browser actually does"
+        },
+        {
+          "file": "02-semantic-html.md",
+          "kicker": "Chapter 2",
+          "toc": "Semantic HTML, and the tree underneath"
+        },
+        {
+          "file": "03-forms.md",
+          "kicker": "Chapter 3",
+          "toc": "Forms, validation, and the request they build"
+        },
+        {
+          "file": "04-accessibility.md",
+          "kicker": "Chapter 4",
+          "toc": "Accessibility: the parts that are testable"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Two",
+      "title": "Style and layout",
+      "blurb": "Why a rule applies, why a box is that wide, and how a layout survives a phone. The cascade and the box model are algorithms, and you will implement both.",
+      "chapters": [
+        {
+          "file": "05-cascade.md",
+          "kicker": "Chapter 5",
+          "toc": "The cascade, specificity, and inheritance"
+        },
+        {
+          "file": "06-box-model.md",
+          "kicker": "Chapter 6",
+          "toc": "The box model, and where the width goes"
+        },
+        {
+          "file": "07-flexbox.md",
+          "kicker": "Chapter 7",
+          "toc": "Flexbox: one axis at a time"
+        },
+        {
+          "file": "08-grid-and-responsive.md",
+          "kicker": "Chapter 8",
+          "toc": "Grid, breakpoints, and responsive layout"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Three",
+      "title": "Behaviour",
+      "blurb": "JavaScript as the DOM's scripting language: selecting, listening, fetching and holding state — with the event loop and the network in view.",
+      "chapters": [
+        {
+          "file": "09-javascript-for-the-dom.md",
+          "kicker": "Chapter 9",
+          "toc": "JavaScript for the DOM"
+        },
+        {
+          "file": "10-events.md",
+          "kicker": "Chapter 10",
+          "toc": "Events: capture, target, bubble"
+        },
+        {
+          "file": "11-fetch-and-the-network.md",
+          "kicker": "Chapter 11",
+          "toc": "fetch, HTTP and caching"
+        },
+        {
+          "file": "12-state-and-storage.md",
+          "kicker": "Chapter 12",
+          "toc": "State, storage, and the single source of truth"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Four",
+      "title": "Delivery",
+      "blurb": "The page as a product: performance budgets, the critical path, and the audit you run before a customer sees it.",
+      "chapters": [
+        {
+          "file": "13-performance.md",
+          "kicker": "Chapter 13",
+          "toc": "Performance: the critical path and the budget"
+        },
+        {
+          "file": "14-shipping-a-page.md",
+          "kicker": "Chapter 14",
+          "toc": "Shipping a page, and the audit that precedes it"
+        }
+      ]
+    },
+    {
+      "title": "Part Five — The page in the real world",
+      "chapters": [
+        {
+          "title": "The DOM, for real",
+          "file": "16-dom.md",
+          "summary": "From bytes to tree, script loading, batched insertion, layout thrashing and shadow DOM."
+        },
+        {
+          "title": "Custom properties and animation",
+          "file": "17-css-animation.md",
+          "summary": "Design tokens, transitions, keyframes, what is cheap to animate, reduced motion and a motion scale."
+        },
+        {
+          "title": "Cache headers, and why the deploy did not take",
+          "file": "18-http-caching.md",
+          "summary": "Freshness, ETags, the two-file strategy, Vary, service workers and purge order."
+        },
+        {
+          "title": "Cookies, sessions, and being logged in",
+          "file": "19-cookies-sessions.md",
+          "summary": "Cookie attributes, SameSite, sessions versus tokens, CSRF, rotation and logout."
+        },
+        {
+          "title": "HTTPS and the trip across the network",
+          "file": "20-https.md",
+          "summary": "TLS, handshakes, mixed content, redirects, compression, security headers and HSTS."
+        },
+        {
+          "title": "Debugging with the tools you already have",
+          "file": "21-devtools.md",
+          "summary": "Which panel answers which question, breakpoints, traces and a repeatable debugging method."
+        },
+        {
+          "title": "Images: most of the bytes",
+          "file": "22-images-media.md",
+          "summary": "Formats, srcset and sizes, intrinsic dimensions, lazy loading, video and font preloading."
+        },
+        {
+          "title": "Metadata: how the page is described",
+          "file": "23-seo-metadata.md",
+          "summary": "Title and description, Open Graph, JSON-LD, crawlability, rendering and structured headings."
+        },
+        {
+          "title": "Modules, and why the browser needs a build",
+          "file": "25-modules.md",
+          "summary": "Module scope, the dependency graph, bare specifiers, tree shaking, dynamic import and cycles."
+        },
+        {
+          "title": "Scripts you did not write",
+          "file": "26-xss-csp.md",
+          "summary": "Stored, reflected and DOM XSS, the dangerous sinks, sanitising, URL validation and CSP with nonces."
+        },
+        {
+          "title": "Testing a page without a framework",
+          "file": "27-testing-the-page.md",
+          "summary": "The three layers, role-based queries, Playwright, visual diffs, axe and testing failure paths."
+        },
+        {
+          "title": "Progressive enhancement, and why it still matters",
+          "file": "28-progressive-enhancement.md",
+          "summary": "Real links and forms, the three layers, islands, feature detection, CSS fallbacks and testing the degradation."
+        },
+        {
+          "file": "24-reference.md",
+          "kicker": "Reference",
+          "toc": "Elements, properties, and the checklist"
+        }
+      ]
+    }
+  ]
+}

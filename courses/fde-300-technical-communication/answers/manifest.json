@@ -1,0 +1,23 @@
+{
+  "code": "FDE-300",
+  "kind": "answers",
+  "slug": "answers",
+  "title": "Technical Communication — answers and marking",
+  "short": "Technical Communication — answer book",
+  "lede": "Model answers for all four sections, including the full nightly-export runbook, the customer email, and the handover table — plus the marking guide for E00.",
+  "motif": "A00",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "Answers · marking guide · oral defence",
+  "weeks": "Week 45",
+  "term": "Term 3 · Product and delivery",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Answers",
+  "about": "The answer book gives the four-line incident update with its 42-minute duration, the five runbook defects by validator code, the three README sections, and an API error table that distinguishes fix-your-input from retry-same-request. The diagnosis answers are written as defect, consequence, fix, with the reader's failure named in each. Section D contains a complete runbook with a point of no return, a 150-word customer email with no blame and one ask, and the five-artefact handover table with acceptance tests. The marking guide gives bands, per-question notes, and the common vague answers that lose marks.",
+  "parts": [
+    { "kicker": "After the paper", "title": "Answer book",
+      "chapters": [ { "file": "answers.md", "kicker": "Model answers", "toc": "Answers to E00" } ] },
+    { "kicker": "For markers", "title": "Marking guide",
+      "chapters": [ { "file": "marking.md", "kicker": "Bands and notes", "toc": "How E00 is marked" } ] }
+  ]
+}

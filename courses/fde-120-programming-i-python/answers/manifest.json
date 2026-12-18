@@ -1,0 +1,27 @@
+{
+  "code": "FDE-120",
+  "kind": "answers",
+  "slug": "answers",
+  "title": "Programming I: Python",
+  "short": "Programming I: Python — answers",
+  "lede": "Model answers, per-line mark allocations and the bands for the FDE-120 examination. Marker's copy: do not open before sitting the paper.",
+  "motif": "A20",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · marking notes",
+  "weeks": "End of week 14",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Answers",
+  "about": "Every question has a model answer with marks attached to individual lines, plus a note on what the section is measuring. The marking notes give the bands and the partial-credit rules, including what a fix that passes the stated test but breaks an edge case should score.",
+  "parts": [
+    {
+      "kicker": "Marking",
+      "title": "Answer book",
+      "chapters": [
+        { "file": "answers.md", "kicker": "Marker's copy", "toc": "Model answers and marking notes" },
+        { "file": "marking.md", "kicker": "Marker's copy", "toc": "How to mark, and what to do with the score" }
+      ]
+    }
+  ]
+}

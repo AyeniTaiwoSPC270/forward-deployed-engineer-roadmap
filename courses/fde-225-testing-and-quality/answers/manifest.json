@@ -1,0 +1,23 @@
+{
+  "code": "FDE-225",
+  "kind": "answers",
+  "slug": "answers",
+  "title": "Testing & Quality Engineering — answers and marking",
+  "short": "Testing & Quality Engineering — answer book",
+  "lede": "Model answers for all four sections, with the marks attached to each step and a marking guide that says what a shallow answer costs.",
+  "motif": "A25",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "Answers · marking guide · oral defence",
+  "weeks": "Week 42",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Answers",
+  "about": "The answer book works each question the way the marker will: the arithmetic in B1 shown step by step, the B2 trap explained, the C cases resolved as cause, next observation, fix. The marking guide gives band descriptors, per-question notes on where candidates lose marks (approx as a fix, retries as a fix, fixed test order as a fix), and the oral defence rules. Distinction begins at 85; the pass mark is 70.",
+  "parts": [
+    { "kicker": "After the paper", "title": "Answer book",
+      "chapters": [ { "file": "answers.md", "kicker": "Model answers", "toc": "Answers to E25" } ] },
+    { "kicker": "For markers", "title": "Marking guide",
+      "chapters": [ { "file": "marking.md", "kicker": "Bands and notes", "toc": "How E25 is marked" } ] }
+  ]
+}

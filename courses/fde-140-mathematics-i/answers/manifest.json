@@ -1,0 +1,27 @@
+{
+  "code": "FDE-140",
+  "kind": "answers",
+  "slug": "answers",
+  "title": "Mathematics I: discrete maths and complexity",
+  "short": "Mathematics I — answers",
+  "lede": "Model answers with per-step mark allocations and the bands for FDE-140. Marker's copy: do not open before sitting the paper.",
+  "motif": "A40",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · marking notes",
+  "weeks": "End of week 20",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Answers",
+  "about": "All twelve short answers, the traces of the quadratic loop and the exponential recursion including the 25-call count, the three diagnoses (B ⊆ A, the lcm modulus, the non-polynomial gap), the two code answers with their complexities, and the marking bands.",
+  "parts": [
+    {
+      "kicker": "Marking",
+      "title": "Answer book",
+      "chapters": [
+        { "file": "answers.md", "kicker": "Marker's copy", "toc": "Model answers" },
+        { "file": "marking.md", "kicker": "Marker's copy", "toc": "How to mark, and what the score tells you" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "FDE-240",
+  "kind": "exam",
+  "slug": "exams",
+  "title": "Mathematics II — examination",
+  "short": "Mathematics II — examination paper",
+  "lede": "Three hours, 100 marks: base rates and intervals, four worked computations, five diagnosis cases from real dashboards, and derivations of the union rule, the variance identity, and the least-squares slope — plus an A/B test design.",
+  "motif": "E40",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · 3 hours · pass 70",
+  "weeks": "Week 42",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "Section A tests definitions and the traps: the base-rate posterior, why n − 1, what a confidence interval does and does not say, and what cosine similarity hides. Section B computes a binomial tail, a Poisson tail, a mean interval, a Wilson interval, and a 2×2 inverse and solve. Section C diagnoses a 90%-accuracy fraud model at 2% prevalence, a significant but trivial A/B lift, Poisson overdispersion at ratio 4.2, exactly collinear regression features, and gradient descent diverging on unstandardized data. Section D asks for the union rule and variance identity, the least-squares derivation, and a pre-registered A/B design at 38,400 per arm.",
+  "parts": [
+    { "kicker": "The paper", "title": "FDE-240 Examination",
+      "chapters": [ { "file": "exam-01.md", "kicker": "100 marks · 3 hours", "toc": "Mathematics II" } ] }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "code": "FDE-215",
+  "kind": "book",
+  "slug": "book",
+  "title": "Backend Engineering: FastAPI",
+  "short": "Backend Engineering: FastAPI",
+  "lede": "The server side of a deployed system: HTTP as a contract, routing and precedence, validation at the boundary, dependency graphs, error envelopes, cursors, auth, tests that mean something, and a service that stays up.",
+  "motif": "15",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "4 credits · 120 hours · 15 h/week",
+  "weeks": "Weeks 30–37",
+  "term": "Term 2 · Software craft · 26 Apr – 20 Jun 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 2",
+  "about": "A backend is a machine that turns untrusted bytes into a trustworthy answer, and every part of it is a decision someone has to defend: which route matched, what a 404 means when the path exists but the method does not, where validation stops, why a dependency ran twice, what a client can retry. This book builds that machine with FastAPI, then spends as much time on the parts frameworks hide — errors that do not leak internals, cursors that stay stable under writes, auth that fails closed, and a test suite that would catch a regression at 3 a.m. The labs implement the request pipeline in Python, so the framework stops being magic.",
+  "parts": [
+    {
+      "kicker": "Part One",
+      "title": "The request",
+      "blurb": "Before any code: what arrives, what leaves, and who decides. Then the smallest possible service, and the routing rules that make 404 and 405 mean different things.",
+      "chapters": [
+        {
+          "file": "01-what-a-backend-does.md",
+          "kicker": "Chapter 1",
+          "toc": "What a backend does, and what it owes"
+        },
+        {
+          "file": "02-first-service.md",
+          "kicker": "Chapter 2",
+          "toc": "A first FastAPI service"
+        },
+        {
+          "file": "03-routing.md",
+          "kicker": "Chapter 3",
+          "toc": "Routing, parameters, and precedence"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Two",
+      "title": "The contract",
+      "blurb": "Validation, dependencies and errors are the three places a backend earns trust. Each has a shape a client can rely on and a failure mode that leaks.",
+      "chapters": [
+        {
+          "file": "04-validation.md",
+          "kicker": "Chapter 4",
+          "toc": "Validation at the boundary"
+        },
+        {
+          "file": "05-dependencies.md",
+          "kicker": "Chapter 5",
+          "toc": "Dependencies, caching, and overrides"
+        },
+        {
+          "file": "06-errors.md",
+          "kicker": "Chapter 6",
+          "toc": "Errors, status codes, and envelopes"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Three",
+      "title": "State and identity",
+      "blurb": "A server with no memory is easy. Add a database, a session, and a token, and every guarantee has to be re-earned under concurrency.",
+      "chapters": [
+        {
+          "file": "07-databases.md",
+          "kicker": "Chapter 7",
+          "toc": "Databases, sessions, and transactions"
+        },
+        {
+          "file": "08-auth.md",
+          "kicker": "Chapter 8",
+          "toc": "Authentication and authorization"
+        },
+        {
+          "file": "09-pagination.md",
+          "kicker": "Chapter 9",
+          "toc": "Pagination, filtering, and stable reads"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Four",
+      "title": "Shipping it",
+      "blurb": "Tests, a published contract, and a process that survives a restart. This is the difference between a demo and a service.",
+      "chapters": [
+        {
+          "file": "10-testing.md",
+          "kicker": "Chapter 10",
+          "toc": "Testing a service"
+        },
+        {
+          "file": "11-openapi-and-deploy.md",
+          "kicker": "Chapter 11",
+          "toc": "OpenAPI and deployment"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Five",
+      "title": "Under load",
+      "blurb": "The parts that only appear in production: the event loop, the queue, the cache, the pager, and the attacker.",
+      "chapters": [
+        {
+          "file": "13-async.md",
+          "kicker": "Chapter 12",
+          "toc": "Async, blocking, and the event loop"
+        },
+        {
+          "file": "14-background-jobs.md",
+          "kicker": "Chapter 13",
+          "toc": "Work that outlives the request"
+        },
+        {
+          "file": "15-caching.md",
+          "kicker": "Chapter 14",
+          "toc": "Caching and invalidation"
+        },
+        {
+          "file": "16-rate-limiting.md",
+          "kicker": "Chapter 15",
+          "toc": "Rate limits and quotas"
+        },
+        {
+          "file": "17-observability.md",
+          "kicker": "Chapter 16",
+          "toc": "Logs, metrics, traces"
+        },
+        {
+          "file": "18-streaming.md",
+          "kicker": "Chapter 17",
+          "toc": "Files, streams, large payloads"
+        },
+        {
+          "file": "19-websockets.md",
+          "kicker": "Chapter 18",
+          "toc": "Real time: websockets"
+        },
+        {
+          "file": "20-performance.md",
+          "kicker": "Chapter 19",
+          "toc": "Making an endpoint fast"
+        },
+        {
+          "file": "21-hardening.md",
+          "kicker": "Chapter 20",
+          "toc": "Hardening the defaults"
+        },
+        {
+          "file": "22-multi-tenancy.md",
+          "kicker": "Chapter 21",
+          "toc": "Tenants: one service, many customers"
+        },
+        {
+          "file": "23-versioning.md",
+          "kicker": "Chapter 22",
+          "toc": "Changing an API without breaking anyone"
+        },
+        {
+          "file": "24-integrations.md",
+          "kicker": "Chapter 23",
+          "toc": "Integrating with someone else's service"
+        },
+        {
+          "file": "25-production-debugging.md",
+          "kicker": "Chapter 24",
+          "toc": "Debugging a service you cannot restart"
+        },
+        {
+          "file": "26-reference.md",
+          "kicker": "Reference",
+          "toc": "Status codes, headers, and the review checklist"
+        }
+      ]
+    }
+  ]
+}

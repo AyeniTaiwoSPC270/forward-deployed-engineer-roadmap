@@ -1,0 +1,176 @@
+{
+  "code": "FDE-130",
+  "kind": "book",
+  "slug": "book",
+  "title": "Programming II: Data Structures & Algorithms",
+  "short": "Programming II: Data Structures & Algorithms",
+  "lede": "Why some programs finish in a second and others in nine minutes: counting operations, the structures Python hides, sorting, searching, graphs and dynamic programming — measured, not memorised.",
+  "motif": "20",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "4 credits · 105 hours · 15 h/week",
+  "weeks": "Weeks 14–20",
+  "term": "Term 1 · Foundations · 18 Jan – 28 Feb 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 1",
+  "about": "This is not a interview-prep book. It is a book about the moment a customer's script takes nine minutes and nobody knows why. You will count operations instead of guessing, implement the structures Python gives you so you know what they cost, and learn the six algorithms that cover most real work: binary search, merge sort, heap top-k, BFS, Dijkstra and dynamic programming.",
+  "parts": [
+    {
+      "kicker": "Part One",
+      "title": "Cost",
+      "blurb": "Before structures: how to tell whether a program is slow because of the machine or because of the shape of the loop, and how to say so precisely.",
+      "chapters": [
+        {
+          "file": "01-the-cost-of-the-obvious.md",
+          "kicker": "Chapter 1",
+          "toc": "The cost of the obvious"
+        },
+        {
+          "file": "02-counting-operations.md",
+          "kicker": "Chapter 2",
+          "toc": "Counting operations, and saying it in big-O"
+        },
+        {
+          "file": "03-arrays-and-lists.md",
+          "kicker": "Chapter 3",
+          "toc": "Arrays, and the list you already use"
+        },
+        {
+          "file": "04-recursion.md",
+          "kicker": "Chapter 4",
+          "toc": "Recursion, and the cost of a call"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Two",
+      "title": "Structures",
+      "blurb": "The five containers behind almost every fast program: stack, queue, hash table, tree and heap. You build each one once, badly, then meet the one in the standard library.",
+      "chapters": [
+        {
+          "file": "05-stacks-and-queues.md",
+          "kicker": "Chapter 5",
+          "toc": "Stacks, queues and deques"
+        },
+        {
+          "file": "06-linked-lists.md",
+          "kicker": "Chapter 6",
+          "toc": "Linked lists, and why Python rarely wants one"
+        },
+        {
+          "file": "07-hashing.md",
+          "kicker": "Chapter 7",
+          "toc": "Hashing: the dictionary under the dictionary"
+        },
+        {
+          "file": "08-trees.md",
+          "kicker": "Chapter 8",
+          "toc": "Trees, traversals, and the balance problem"
+        },
+        {
+          "file": "09-heaps.md",
+          "kicker": "Chapter 9",
+          "toc": "Heaps and priority queues"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Three",
+      "title": "Order",
+      "blurb": "Sorting and searching properly: the quadratic sorts and when they win, merge sort and Timsort, quicksort's worst case, and binary search's one invariant.",
+      "chapters": [
+        {
+          "file": "10-quadratic-sorts.md",
+          "kicker": "Chapter 10",
+          "toc": "The quadratic sorts"
+        },
+        {
+          "file": "11-merge-sort.md",
+          "kicker": "Chapter 11",
+          "toc": "Divide and conquer: merge sort"
+        },
+        {
+          "file": "12-quicksort.md",
+          "kicker": "Chapter 12",
+          "toc": "Quicksort, pivots, and the worst case"
+        },
+        {
+          "file": "13-binary-search.md",
+          "kicker": "Chapter 13",
+          "toc": "Binary search, and the invariant that makes it work"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Four",
+      "title": "Graphs and hard problems",
+      "blurb": "Anything with connections is a graph: services, routes, dependencies, people. Then two techniques for problems that look exponential and are not.",
+      "chapters": [
+        {
+          "file": "14-graphs.md",
+          "kicker": "Chapter 14",
+          "toc": "Graphs: representation, BFS and DFS"
+        },
+        {
+          "file": "15-dijkstra.md",
+          "kicker": "Chapter 15",
+          "toc": "Shortest paths, and why Dijkstra is greedy but correct"
+        },
+        {
+          "file": "16-dynamic-programming.md",
+          "kicker": "Chapter 16",
+          "toc": "Dynamic programming: memo, table, and edit distance"
+        },
+        {
+          "file": "17-tries.md",
+          "kicker": "Chapter 17",
+          "toc": "Tries and prefix search"
+        },
+        {
+          "file": "18-choosing.md",
+          "kicker": "Chapter 18",
+          "toc": "Choosing: a table and four real tickets"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Five",
+      "title": "The rest of the toolbox",
+      "blurb": "Five chapters that fill the gaps between a working solution and a professional one: why cheap operations are cheap, the structure for connectivity, text at scale, the arithmetic under everything, and how to think when someone is waiting.",
+      "chapters": [
+        {
+          "file": "19-amortised-analysis.md",
+          "kicker": "Chapter 19",
+          "toc": "Amortised analysis: why the worst case is not the cost"
+        },
+        {
+          "file": "20-union-find.md",
+          "kicker": "Chapter 20",
+          "toc": "Union-find: the structure for \"are these connected?\""
+        },
+        {
+          "file": "21-string-algorithms.md",
+          "kicker": "Chapter 21",
+          "toc": "Strings: matching, hashing, and the cost of concatenation"
+        },
+        {
+          "file": "22-bit-manipulation.md",
+          "kicker": "Chapter 22",
+          "toc": "Bits: masks, sets, and the arithmetic under everything"
+        },
+        {
+          "file": "23-problem-solving-under-pressure.md",
+          "kicker": "Chapter 23",
+          "toc": "Problem solving when someone is waiting"
+        }
+      ]
+    }
+  ],
+  "appendix": [
+    {
+      "file": "24-reference.md",
+      "kicker": "Appendix A",
+      "toc": "Reference: costs of Python operations"
+    }
+  ]
+}

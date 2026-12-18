@@ -1,0 +1,31 @@
+{
+  "code": "FDE-240",
+  "kind": "labs",
+  "slug": "labs",
+  "title": "Mathematics II — labs",
+  "short": "Mathematics II — labs",
+  "lede": "Five standard-library modules that make the mathematics executable: probability rules and Bayes, four distributions, interval estimation with a seeded bootstrap, vectors and 2×2 matrices, and least squares by normal equations and gradient descent.",
+  "motif": "L40",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "5 labs · 22 hours of lab time",
+  "weeks": "Weeks 28–42",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Labs",
+  "about": "Lab 1 computes the probability rules and Bayes with every impossible input rejected. Lab 2 implements the binomial, Poisson, and normal distributions and a variance-to-mean check that catches a Poisson model applied to bursty traffic. Lab 3 builds standard errors, z-intervals, Wilson intervals, and a deterministic bootstrap so that no estimate leaves your hands without an interval. Lab 4 does dot products, projections, matrix multiplication, inversion, and 2×2 solving with no NumPy, including the singular cases. Lab 5 fits a line, reports R², solves the normal equations by Gaussian elimination, and reproduces the closed form by gradient descent. 132 hidden tests, all deterministic, all offline.",
+  "parts": [
+    { "kicker": "Before you start", "title": "How this lab manual works",
+      "chapters": [ { "file": "00-how-labs-work.md", "kicker": "Rules and marking", "toc": "How the five labs work" } ] },
+    { "kicker": "Week 28", "title": "Lab 1 — Probability",
+      "chapters": [ { "file": "lab-01-probability/lab.md", "kicker": "Lab 1 · 4 hours", "toc": "Rules, Bayes, counting" } ] },
+    { "kicker": "Week 30", "title": "Lab 2 — Distributions",
+      "chapters": [ { "file": "lab-02-distributions/lab.md", "kicker": "Lab 2 · 4 hours", "toc": "Binomial, Poisson, normal" } ] },
+    { "kicker": "Week 32", "title": "Lab 3 — Estimation",
+      "chapters": [ { "file": "lab-03-estimation/lab.md", "kicker": "Lab 3 · 4 hours", "toc": "Errors, intervals, bootstrap" } ] },
+    { "kicker": "Week 35", "title": "Lab 4 — Linear algebra",
+      "chapters": [ { "file": "lab-04-linear-algebra/lab.md", "kicker": "Lab 4 · 4 hours", "toc": "Vectors and matrices" } ] },
+    { "kicker": "Week 38", "title": "Lab 5 — Regression",
+      "chapters": [ { "file": "lab-05-regression/lab.md", "kicker": "Lab 5 · 6 hours", "toc": "Least squares and descent" } ] }
+  ]
+}

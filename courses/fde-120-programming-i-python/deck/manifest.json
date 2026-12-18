@@ -1,0 +1,15 @@
+{
+  "code": "FDE-120",
+  "kind": "deck",
+  "slug": "deck",
+  "title": "Programming I: Python",
+  "short": "Programming I: Python",
+  "lede": "Twenty slides for nine weeks: names and objects, the mutable-default trap, files and encodings, CSV, JSON, regex, packages and the contract a test makes.",
+  "motif": "20",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "20 slides",
+  "weeks": "Weeks 6–14",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "mark": "FDE · Term 1"
+}

@@ -1,0 +1,27 @@
+{
+  "code": "FDE-215",
+  "kind": "answers",
+  "slug": "answers",
+  "title": "Backend Engineering: FastAPI",
+  "short": "Backend Engineering: FastAPI — model answers",
+  "lede": "Every trace, every error path and every model program, with the marks attached to each part and the common wrong answer that loses them.",
+  "motif": "A15",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · marker's copy",
+  "weeks": "End of week 37",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Answers",
+  "about": "Model answers for all four sections, with per-part mark allocations, the exact status codes and headers each failure must carry, and the corrected version of each diagnosed service. The marking guide separates defects from rewrites: a candidate who fixes C2 without naming the connection leak earns half, and a candidate who returns a traceback loses the leak marks no matter how good the status code is.",
+  "parts": [
+    {
+      "kicker": "Marker's copy",
+      "title": "FDE-215 Model Answers",
+      "chapters": [
+        { "file": "answers.md", "kicker": "Model answers", "toc": "Answers and marks" },
+        { "file": "marking.md", "kicker": "Marking guide", "toc": "Bands and section rules" }
+      ]
+    }
+  ]
+}

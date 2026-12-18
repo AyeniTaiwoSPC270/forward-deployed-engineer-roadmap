@@ -1,0 +1,179 @@
+{
+  "code": "FDE-220",
+  "kind": "book",
+  "slug": "book",
+  "title": "Databases & SQL",
+  "short": "Databases & SQL",
+  "lede": "The relational model as a set of guarantees: keys that cannot lie, queries you can reason about, indexes that earn their keep, transactions that survive a crash, and a schema you can still change in a year.",
+  "motif": "20",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "3 credits · 90 hours · 15 h/week",
+  "weeks": "Weeks 33–38",
+  "term": "Term 2 · Software craft · 26 Apr – 20 Jun 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 2",
+  "about": "Every system a forward-deployed engineer touches ends in a database, and the database is where the client's most expensive mistakes live: a missing constraint that let two invoices share a number, an index that made writes slow and reads no faster, a transaction that lost an update under load, a column that cannot be changed because three services read it. This book teaches SQL as a language with a logical model — clauses evaluate in a fixed order, joins multiply, groups collapse — and then teaches the physical layer: what an index is, why the planner ignores yours, what a transaction actually promises at each isolation level. Practice runs on SQLite, which is in the Python standard library, with notes wherever PostgreSQL differs, because the dialect you ship on is PostgreSQL.",
+  "parts": [
+    {
+      "kicker": "Part One",
+      "title": "The model",
+      "blurb": "Why a table is not a spreadsheet, and what a key is for. Constraints are the cheapest correctness you will ever buy.",
+      "chapters": [
+        {
+          "file": "01-why-a-database.md",
+          "kicker": "Chapter 1",
+          "toc": "A database is not a file"
+        },
+        {
+          "file": "02-tables-and-keys.md",
+          "kicker": "Chapter 2",
+          "toc": "Tables, keys, and constraints"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Two",
+      "title": "The query",
+      "blurb": "SQL reads like English and evaluates like algebra. Learn the logical order once and most query bugs explain themselves.",
+      "chapters": [
+        {
+          "file": "03-select.md",
+          "kicker": "Chapter 3",
+          "toc": "SELECT, and the order it really runs in"
+        },
+        {
+          "file": "04-joins.md",
+          "kicker": "Chapter 4",
+          "toc": "Joins, and what they multiply"
+        },
+        {
+          "file": "05-aggregation.md",
+          "kicker": "Chapter 5",
+          "toc": "Aggregation, grouping, and HAVING"
+        },
+        {
+          "file": "06-subqueries-and-ctes.md",
+          "kicker": "Chapter 6",
+          "toc": "Subqueries, CTEs, and set logic"
+        },
+        {
+          "file": "07-window-functions.md",
+          "kicker": "Chapter 7",
+          "toc": "Window functions"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Three",
+      "title": "The machine",
+      "blurb": "Storage, plans and concurrency. This is where a query that worked on 200 rows takes four seconds on two million.",
+      "chapters": [
+        {
+          "file": "08-indexes.md",
+          "kicker": "Chapter 8",
+          "toc": "Indexes and the query planner"
+        },
+        {
+          "file": "09-transactions.md",
+          "kicker": "Chapter 9",
+          "toc": "Transactions, isolation, and lost updates"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Four",
+      "title": "The system",
+      "blurb": "A schema lives for years and is read by code you have not written yet. Design it, migrate it, and call it from Python without an N+1.",
+      "chapters": [
+        {
+          "file": "10-schema-design.md",
+          "kicker": "Chapter 10",
+          "toc": "Schema design"
+        },
+        {
+          "file": "11-python-and-sql.md",
+          "kicker": "Chapter 11",
+          "toc": "Python and SQL"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Five",
+      "title": "Keeping it alive",
+      "blurb": "Plans, migrations, replicas, scale and the other databases — the part of SQL that is really operations.",
+      "chapters": [
+        {
+          "file": "13-query-plans.md",
+          "kicker": "Chapter 12",
+          "toc": "Reading a query plan"
+        },
+        {
+          "file": "14-normalisation.md",
+          "kicker": "Chapter 13",
+          "toc": "Normal forms, and when to break them"
+        },
+        {
+          "file": "15-migrations.md",
+          "kicker": "Chapter 14",
+          "toc": "Migrations without downtime"
+        },
+        {
+          "file": "16-replication.md",
+          "kicker": "Chapter 15",
+          "toc": "Replicas, lag, and the read that lied"
+        },
+        {
+          "file": "17-scaling.md",
+          "kicker": "Chapter 16",
+          "toc": "When one table gets too big"
+        },
+        {
+          "file": "18-nosql.md",
+          "kicker": "Chapter 17",
+          "toc": "The other databases"
+        },
+        {
+          "file": "19-analytics.md",
+          "kicker": "Chapter 18",
+          "toc": "Tables for questions"
+        },
+        {
+          "file": "20-sql-patterns.md",
+          "kicker": "Chapter 19",
+          "toc": "Patterns you write every week"
+        },
+        {
+          "file": "22-backups.md",
+          "kicker": "Chapter 20",
+          "toc": "Backups, restores, and the day it matters"
+        },
+        {
+          "file": "23-access-control.md",
+          "kicker": "Chapter 21",
+          "toc": "Who can see what"
+        },
+        {
+          "file": "24-time-and-types.md",
+          "kicker": "Chapter 22",
+          "toc": "Types, time, and money"
+        },
+        {
+          "file": "25-search-and-text.md",
+          "kicker": "Chapter 23",
+          "toc": "Search inside the database"
+        },
+        {
+          "file": "26-observability.md",
+          "kicker": "Chapter 24",
+          "toc": "Knowing what the database is doing"
+        },
+        {
+          "file": "27-reference.md",
+          "kicker": "Reference",
+          "toc": "Dialects, EXPLAIN, and the review checklist"
+        }
+      ]
+    }
+  ]
+}

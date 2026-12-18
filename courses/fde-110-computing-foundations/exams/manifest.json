@@ -1,0 +1,30 @@
+{
+  "code": "FDE-110",
+  "kind": "exam",
+  "slug": "exam",
+  "title": "Computing Foundations",
+  "short": "Computing Foundations — examination",
+  "lede": "Two hours, closed book, 100 marks. Hardware, memory, processes, networks, DNS, HTTP, and one full disk at 09:12. 70 marks to pass.",
+  "motif": "E10",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · 2 hours · pass 70",
+  "weeks": "End of week 8",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "This paper is about the machine, not about definitions. Section B asks for arithmetic on a whiteboard; Section C asks you to turn a vague outage into a stage and a command; Section E asks what you would do with two hours before a demo. Sit it under time with no notes, then mark it with the separate answer book.",
+  "parts": [
+    {
+      "kicker": "Paper",
+      "title": "FDE-110 Examination",
+      "chapters": [
+        {
+          "file": "exam-01.md",
+          "kicker": "2 hours · 100 marks",
+          "toc": "Examination paper"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "code": "FDE-405",
+  "kind": "book",
+  "slug": "book",
+  "title": "Containers & CI/CD: the image, the pipeline, the release you can undo",
+  "short": "Containers & CI/CD",
+  "lede": "A container is a process with a lie about its surroundings; a pipeline is a promise about what may be deployed. This volume takes the lie apart, builds an image you can defend in a security review, and then builds the machinery that turns a merge into a verified release and a rollback into a command you have already run.",
+  "motif": "41",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "3 credits · 110 hours · 15 h/week",
+  "weeks": "Weeks 67–72",
+  "term": "Term 4 · Infrastructure",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 4",
+  "about": "Part One, the image: what a container is, images as layered artefacts, the Dockerfile that matters, multi-stage builds and size, and the shutdown nobody tested. Part Two, the runtime: namespaces and cgroups with their real limits, volumes and where state may live, networking from bridge to published port, compose as a handover document, and configuration versus secrets. Part Three, the supply chain: registries, tags and digests, scanning and base-image hygiene, SBOM and provenance, and build speed with caches that survive a fresh runner. Part Four, the pipeline: the four promises, tests that stay fast and trusted, build once and deploy many, rolling, blue-green and canary with numbers, rollback as a drilled operation, and identity in CI without long-lived keys. Part Five, operating it: pipeline metrics and cost, the pipeline as an outage, supply-chain attacks worked end to end, moving a team without a revolt, and reading a stranger's release process in an hour. Part Six, the engagement: the pipeline as a deliverable, release engineering with no budget, and the audit report a client will pay for.",
+  "parts": [
+    { "kicker": "Part One", "title": "The image", "blurb": "From a Dockerfile to a process you can stop politely.", "chapters": [
+      { "file": "01-what-a-container-actually-is.md", "kicker": "Chapter 1", "toc": "What a container actually is" },
+      { "file": "02-images-as-layered-build-artefacts.md", "kicker": "Chapter 2", "toc": "Images as layered build artefacts" },
+      { "file": "03-the-dockerfile.md", "kicker": "Chapter 3", "toc": "The Dockerfile: cache, order, and the instruction that matters" },
+      { "file": "04-multi-stage-and-size.md", "kicker": "Chapter 4", "toc": "Multi-stage builds and images that stay small" },
+      { "file": "05-pid-1-signals-and-shutdown.md", "kicker": "Chapter 5", "toc": "PID 1, signals and the shutdown nobody tested" }
+    ]},
+    { "kicker": "Part Two", "title": "The runtime", "blurb": "Limits, state, networks and the configuration line.", "chapters": [
+      { "file": "06-namespaces-cgroups-and-limits.md", "kicker": "Chapter 6", "toc": "Namespaces, cgroups and what a limit really does" },
+      { "file": "07-volumes-and-state.md", "kicker": "Chapter 7", "toc": "Volumes, bind mounts and where state is allowed to live" },
+      { "file": "08-container-networking.md", "kicker": "Chapter 8", "toc": "Container networking: bridges, ports, names" },
+      { "file": "09-compose-and-multi-service-environments.md", "kicker": "Chapter 9", "toc": "Compose: a multi-service environment you can hand over" },
+      { "file": "10-configuration-and-secrets.md", "kicker": "Chapter 10", "toc": "Configuration and secrets in a container" }
+    ]},
+    { "kicker": "Part Three", "title": "The supply chain", "blurb": "What you ship, who built it, and how fast.", "chapters": [
+      { "file": "11-registries-tags-digests.md", "kicker": "Chapter 11", "toc": "Registries, tags and digests" },
+      { "file": "12-scanning-and-base-image-hygiene.md", "kicker": "Chapter 12", "toc": "Vulnerability scanning and base-image hygiene" },
+      { "file": "13-sbom-provenance-and-signing.md", "kicker": "Chapter 13", "toc": "Bills of materials, provenance and signing" },
+      { "file": "14-build-speed-and-cache.md", "kicker": "Chapter 14", "toc": "Build speed, cache, and the pipeline people use" }
+    ]},
+    { "kicker": "Part Four", "title": "The pipeline", "blurb": "A merge becomes a verified release, or it does not happen.", "chapters": [
+      { "file": "15-the-pipeline-as-a-contract.md", "kicker": "Chapter 15", "toc": "The pipeline as a contract" },
+      { "file": "16-tests-that-stay-fast.md", "kicker": "Chapter 16", "toc": "Tests that stay fast, and stay trusted" },
+      { "file": "17-build-once-deploy-many.md", "kicker": "Chapter 17", "toc": "Build once, deploy many" },
+      { "file": "18-deploy-strategies.md", "kicker": "Chapter 18", "toc": "Deployment strategies with numbers" },
+      { "file": "19-rollback.md", "kicker": "Chapter 19", "toc": "Rollback: the release you can undo" },
+      { "file": "20-identity-in-ci.md", "kicker": "Chapter 20", "toc": "Identity in CI: OIDC and least privilege" }
+    ]},
+    { "kicker": "Part Five", "title": "Operating the pipeline", "blurb": "It is production infrastructure for the team.", "chapters": [
+      { "file": "21-pipeline-observability-and-cost.md", "kicker": "Chapter 21", "toc": "Watching the pipeline: duration, flake, cost" },
+      { "file": "22-when-the-pipeline-is-the-outage.md", "kicker": "Chapter 22", "toc": "When the pipeline is the outage" },
+      { "file": "23-supply-chain-attacks.md", "kicker": "Chapter 23", "toc": "Supply-chain attacks, worked through" },
+      { "file": "24-migrating-a-team.md", "kicker": "Chapter 24", "toc": "Moving a team onto a pipeline without a revolt" },
+      { "file": "25-reading-a-customers-release-process.md", "kicker": "Chapter 25", "toc": "Reading a customer's build and release process" }
+    ]},
+    { "kicker": "Part Six", "title": "The engagement", "blurb": "Handing over something that survives you.", "chapters": [
+      { "file": "26-the-pipeline-as-a-deliverable.md", "kicker": "Chapter 26", "toc": "The pipeline as a deliverable" },
+      { "file": "27-release-engineering-with-no-budget.md", "kicker": "Chapter 27", "toc": "Release engineering with no budget" },
+      { "file": "28-the-audit-report.md", "kicker": "Chapter 28", "toc": "The CI/CD audit and its report" }
+    ]}
+  ]
+}

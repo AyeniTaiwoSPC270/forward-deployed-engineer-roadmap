@@ -1,0 +1,26 @@
+{
+  "code": "FDE-120",
+  "kind": "exam",
+  "slug": "exam",
+  "title": "Programming I: Python",
+  "short": "Programming I: Python — examination",
+  "lede": "Two hours, closed book, 100 marks. Truthiness, mutability, closures, regex, three bugs to repair and one function to write from a contract. 70 marks to pass.",
+  "motif": "E20",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · 2 hours · pass 70",
+  "weeks": "End of week 14",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "The paper tests execution in your head: predict output, find the bug from a green test suite, and write a function that survives blank lines and an empty file. Section C is marked on naming the invariant, not on trying fixes until the assertion passes.",
+  "parts": [
+    {
+      "kicker": "Paper",
+      "title": "FDE-120 Examination",
+      "chapters": [
+        { "file": "exam-01.md", "kicker": "2 hours · 100 marks", "toc": "Examination paper" }
+      ]
+    }
+  ]
+}

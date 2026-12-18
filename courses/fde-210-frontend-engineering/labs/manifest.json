@@ -1,0 +1,27 @@
+{
+  "code": "FDE-210",
+  "kind": "labs",
+  "slug": "labs",
+  "title": "Frontend Engineering: React",
+  "short": "Frontend Engineering — labs",
+  "lede": "Three tools across three weeks: an element renderer that escapes like the server does, a reconciler that decides which state survives, and an effect scheduler that gets cleanup and dependency order exactly right.",
+  "motif": "L10",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "3 labs · 16 hours of lab time",
+  "weeks": "Weeks 28–31",
+  "term": "Term 2 · Software craft",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Labs",
+  "about": "The labs reimplement React's three phases against a JSON model of elements and renders: rendering to escaped HTML with components expanded, reconciling child lists by key and position to decide what is mounted, updated or unmounted, and scheduling effects with dependency comparison, cleanup ordering, StrictMode double invocation and missing-dependency warnings. Tests check exact output and exact exit codes.",
+  "parts": [
+    { "kicker": "Before you start", "title": "How this lab manual works",
+      "chapters": [ { "file": "00-how-labs-work.md", "kicker": "Rules and marking", "toc": "How the three labs work" } ] },
+    { "kicker": "Week 28", "title": "Lab 1 — Render",
+      "chapters": [ { "file": "lab-01-render/lab.md", "kicker": "Lab 1 · 5 hours", "toc": "Render an element tree" } ] },
+    { "kicker": "Week 29", "title": "Lab 2 — Reconcile",
+      "chapters": [ { "file": "lab-02-reconcile/lab.md", "kicker": "Lab 2 · 5 hours", "toc": "Preserve the right state" } ] },
+    { "kicker": "Week 30", "title": "Lab 3 — Effects",
+      "chapters": [ { "file": "lab-03-effects/lab.md", "kicker": "Lab 3 · 6 hours", "toc": "Schedule an effect" } ] }
+  ]
+}

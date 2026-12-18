@@ -1,0 +1,13 @@
+# ring of 3, then a wrap
+put 1
+put 2
+put 3
+dump
+put 4
+put 5
+get
+dump
+put 6
+dump
+size
+cap

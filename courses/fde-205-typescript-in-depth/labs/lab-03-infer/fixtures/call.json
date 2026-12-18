@@ -1,0 +1,17 @@
+{
+  "signature": {
+    "typeParams": [{ "name": "T" }, { "name": "K", "constraint": { "kind": "prim", "name": "string" } }],
+    "params": [
+      { "kind": "array", "elem": { "kind": "param", "name": "T" } },
+      { "kind": "param", "name": "K" }
+    ],
+    "returns": { "kind": "object", "props": {
+      "key": { "type": { "kind": "param", "name": "K" } },
+      "items": { "type": { "kind": "array", "elem": { "kind": "param", "name": "T" } } }
+    } }
+  },
+  "args": [
+    { "kind": "array", "elem": { "kind": "literal", "value": 42 } },
+    { "kind": "literal", "value": "total" }
+  ]
+}

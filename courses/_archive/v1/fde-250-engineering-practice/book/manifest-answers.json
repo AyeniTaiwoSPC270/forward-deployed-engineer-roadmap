@@ -1,0 +1,30 @@
+{
+  "code": "FDE-250",
+  "slug": "answers",
+  "title": "Answer Book",
+  "short": "Answers & marking notes",
+  "lede": "Marking companion to FDE-250 Engineering Practice: Git, Testing, Review. Keep it closed until you have written your answers down.",
+  "motif": "E",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "Companion to FDE-250 · 1.5 (36 hours)",
+  "weeks": "50–52",
+  "term": "25 Oct – 14 Nov 2027",
+  "author": "the programme author",
+  "shelf": "24 books",
+  "mark": "FDE · Answer book",
+  "about": "The marking companion to the FDE-250 course pack: quiz and exam answers with the notes that explain what a half-correct answer is missing.",
+  "parts": [
+    {
+      "kicker": "Marking",
+      "title": "Keys and guides",
+      "blurb": "Mark in a different colour, on the day you submit.",
+      "chapters": [
+        {
+          "file": "../quiz-key.md",
+          "kicker": "FDE-250 · Quiz and exam",
+          "toc": "Answers, with marking notes"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "code": "FDE-225",
+  "kind": "book",
+  "slug": "book",
+  "title": "Testing & Quality Engineering",
+  "short": "Testing & Quality Engineering",
+  "lede": "Tests as evidence: assertions that explain, doubles that do not lie, fixtures that do not drift, and the three numbers — coverage, mutation score, flake rate — that say whether a green build means anything.",
+  "motif": "25",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "3 credits · 90 hours · 15 h/week",
+  "weeks": "Weeks 36–42",
+  "term": "Term 2 · Software craft · 26 Apr – 20 Jun 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 2",
+  "about": "Most test suites are theatre: they pass because they assert nothing, they break for reasons unrelated to the change, and they are trusted exactly as far as they deserve. This book is about the opposite — tests that fail for one reason, with a message that tells you what happened; doubles that make a boundary explicit; fixtures that are deterministic on a machine with no network; and a CI gate that a client can read. It also teaches the uncomfortable parts: why 100% coverage proves very little, what mutation testing measures that coverage cannot, and how to turn an intermittent failure into a reproducible one instead of a retry.",
+  "parts": [
+    {
+      "kicker": "Part One",
+      "title": "What a test is for",
+      "blurb": "Not proof, not ceremony: a claim about behaviour that costs less to run than the bug it prevents.",
+      "chapters": [
+        {
+          "file": "01-what-tests-are-for.md",
+          "kicker": "Chapter 1",
+          "toc": "What a test is for"
+        },
+        {
+          "file": "02-shape-of-a-suite.md",
+          "kicker": "Chapter 2",
+          "toc": "The shape of a suite"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Two",
+      "title": "Writing a test that can fail",
+      "blurb": "Arrange, act, assert — and then the hard parts: a good failure message, an honest double, and a fixture that cannot drift.",
+      "chapters": [
+        {
+          "file": "03-one-reason-to-fail.md",
+          "kicker": "Chapter 3",
+          "toc": "One reason to fail"
+        },
+        {
+          "file": "04-assertions-that-explain.md",
+          "kicker": "Chapter 4",
+          "toc": "Assertions that explain"
+        },
+        {
+          "file": "05-test-doubles.md",
+          "kicker": "Chapter 5",
+          "toc": "Stubs, spies, fakes, and mocks"
+        },
+        {
+          "file": "06-fixtures-and-determinism.md",
+          "kicker": "Chapter 6",
+          "toc": "Fixtures, time, and randomness"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Three",
+      "title": "Judging the suite",
+      "blurb": "Green is not a measurement. These three numbers are, and each one has a way of lying to you.",
+      "chapters": [
+        {
+          "file": "07-coverage.md",
+          "kicker": "Chapter 7",
+          "toc": "Coverage and its lies"
+        },
+        {
+          "file": "08-mutation.md",
+          "kicker": "Chapter 8",
+          "toc": "Mutation testing"
+        },
+        {
+          "file": "09-flakiness.md",
+          "kicker": "Chapter 9",
+          "toc": "Flakiness and the reproducible bug"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Four",
+      "title": "In the pipeline",
+      "blurb": "A red build is a promise. Keep it, or nobody will believe the next one.",
+      "chapters": [
+        {
+          "file": "10-ci-gate.md",
+          "kicker": "Chapter 10",
+          "toc": "The CI gate"
+        },
+        {
+          "file": "11-boundaries.md",
+          "kicker": "Chapter 11",
+          "toc": "Testing across boundaries"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Five",
+      "title": "Testing the rest of the system",
+      "blurb": "Databases, contracts, load, browsers, attackers and code nobody understands — where the tests are harder and the bugs are worse.",
+      "chapters": [
+        {
+          "file": "13-property-based.md",
+          "kicker": "Chapter 12",
+          "toc": "Properties instead of examples"
+        },
+        {
+          "file": "14-contract-testing.md",
+          "kicker": "Chapter 13",
+          "toc": "Contracts between systems"
+        },
+        {
+          "file": "15-database-testing.md",
+          "kicker": "Chapter 14",
+          "toc": "Testing the database, not around it"
+        },
+        {
+          "file": "16-load-testing.md",
+          "kicker": "Chapter 15",
+          "toc": "Load, stress, and the numbers that decide"
+        },
+        {
+          "file": "17-end-to-end.md",
+          "kicker": "Chapter 16",
+          "toc": "End-to-end: few, slow, and worth it"
+        },
+        {
+          "file": "18-security-testing.md",
+          "kicker": "Chapter 17",
+          "toc": "Testing what an attacker will try"
+        },
+        {
+          "file": "19-test-data.md",
+          "kicker": "Chapter 18",
+          "toc": "Test data"
+        },
+        {
+          "file": "20-legacy-code.md",
+          "kicker": "Chapter 19",
+          "toc": "Tests for code you did not write"
+        },
+        {
+          "file": "21-concurrency.md",
+          "kicker": "Chapter 20",
+          "toc": "Testing what happens at the same time"
+        },
+        {
+          "file": "22-test-strategy.md",
+          "kicker": "Chapter 21",
+          "toc": "A strategy, not a pile of tests"
+        },
+        {
+          "file": "23-testing-ai.md",
+          "kicker": "Chapter 22",
+          "toc": "Testing a system that is not deterministic"
+        },
+        {
+          "file": "24-debugging.md",
+          "kicker": "Chapter 23",
+          "toc": "From red test to root cause"
+        },
+        {
+          "file": "25-acceptance.md",
+          "kicker": "Chapter 24",
+          "toc": "From the client's sentence to a test"
+        },
+        {
+          "file": "26-reference.md",
+          "kicker": "Reference",
+          "toc": "Checklists and glossary"
+        }
+      ]
+    }
+  ]
+}

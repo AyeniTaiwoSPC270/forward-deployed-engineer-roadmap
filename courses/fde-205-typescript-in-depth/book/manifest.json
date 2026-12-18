@@ -1,0 +1,157 @@
+{
+  "code": "FDE-205",
+  "kind": "book",
+  "slug": "book",
+  "title": "TypeScript in Depth",
+  "short": "TypeScript in Depth",
+  "lede": "The type system as a specification language: assignability, narrowing, generics, modelling, declaration files, type-level computation and the migration that makes a JavaScript codebase strict without stopping work.",
+  "motif": "05",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "2 credits · 60 hours · 15 h/week",
+  "weeks": "Weeks 24–27",
+  "term": "Term 2 · Software craft · 15 Mar – 11 Apr 2027",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Term 2",
+  "about": "TypeScript is not JavaScript with annotations. It is a checker that proves properties of your program before it runs, and everything useful in it follows from one question: is this value assignable to that type? This book answers that question precisely, then uses it: narrowing, generics and inference, types that make illegal states unrepresentable, the boundary where `unknown` becomes a value you trust, and the slow ratchet that takes a real JavaScript codebase to `strict` without freezing the team. The labs implement the checker's rules in Python so the rules stop being folklore.",
+  "parts": [
+    {
+      "kicker": "Part One",
+      "title": "What the checker proves",
+      "blurb": "Types are erased before your program runs, so their only job is to make the compiler say something true. Start with assignability, the single relation behind every error message.",
+      "chapters": [
+        {
+          "file": "01-why-types.md",
+          "kicker": "Chapter 1",
+          "toc": "Why types, and what they actually check"
+        },
+        {
+          "file": "02-structural-typing.md",
+          "kicker": "Chapter 2",
+          "toc": "Structural typing, and what is assignable"
+        },
+        {
+          "file": "03-narrowing.md",
+          "kicker": "Chapter 3",
+          "toc": "Unions, narrowing, and exhaustive checks"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Two",
+      "title": "Types as design",
+      "blurb": "A type is a claim about what a function accepts and returns. Generics and modelling turn that claim into an interface a team can rely on.",
+      "chapters": [
+        {
+          "file": "04-generics.md",
+          "kicker": "Chapter 4",
+          "toc": "Generics, inference, and constraints"
+        },
+        {
+          "file": "05-modelling.md",
+          "kicker": "Chapter 5",
+          "toc": "Modelling: illegal states and parsed values"
+        },
+        {
+          "file": "06-modules-and-declarations.md",
+          "kicker": "Chapter 6",
+          "toc": "Modules, declaration files, and the edges"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Three",
+      "title": "The whole language",
+      "blurb": "The type level is a small functional language. Learn it well enough to read library types, then learn where to stop.",
+      "chapters": [
+        {
+          "file": "07-type-level.md",
+          "kicker": "Chapter 7",
+          "toc": "Type-level programming, and when to stop"
+        },
+        {
+          "file": "08-classes.md",
+          "kicker": "Chapter 8",
+          "toc": "Classes, interfaces, and the runtime behind them"
+        },
+        {
+          "file": "09-async-and-errors.md",
+          "kicker": "Chapter 9",
+          "toc": "Async, promises, and errors as values"
+        },
+        {
+          "file": "10-testing-types.md",
+          "kicker": "Chapter 10",
+          "toc": "Testing types, and the type-check in CI"
+        }
+      ]
+    },
+    {
+      "kicker": "Part Four",
+      "title": "Shipping it",
+      "blurb": "Most TypeScript work is migration: an existing codebase, a deadline, and a compiler that is right about everything. Plus one tool built end to end.",
+      "chapters": [
+        {
+          "file": "11-migrating.md",
+          "kicker": "Chapter 11",
+          "toc": "Migrating JavaScript to strict TypeScript"
+        },
+        {
+          "file": "12-typed-cli.md",
+          "kicker": "Chapter 12",
+          "toc": "A typed CLI, end to end"
+        }
+      ]
+    },
+    {
+      "title": "Part Five — The type-level language",
+      "chapters": [
+        {
+          "title": "Conditional types: types that choose",
+          "file": "14-conditional-types.md",
+          "summary": "Distributivity, the tuple off-switch, never, infer chains, recursion limits and type tests."
+        },
+        {
+          "title": "Mapped types: transforming shapes",
+          "file": "15-mapped-types.md",
+          "summary": "Modifiers, key remapping with as, homomorphic behaviour, CamelKeys and standard-library definitions."
+        },
+        {
+          "title": "Template literal types",
+          "file": "16-template-literal-types.md",
+          "summary": "Typed routes, intrinsic helpers, string parsing in types, token unions and their limits."
+        },
+        {
+          "title": "infer: extracting what is there",
+          "file": "17-infer.md",
+          "summary": "Parameters, tuples, recursive unwrapping, repeated infer for equality and why never appears."
+        },
+        {
+          "title": "Variance: why this function type does not fit",
+          "file": "18-variance.md",
+          "summary": "Covariant arrays, contravariant parameters, method bivariance and in/out annotations."
+        },
+        {
+          "title": "Overloads, unions, and typing a function",
+          "file": "19-overloads.md",
+          "summary": "When overloads are right, generic constraints, assertion functions and type predicates."
+        },
+        {
+          "title": "as const, satisfies, and the literal",
+          "file": "20-satisfies.md",
+          "summary": "Keeping precision while checking shape, exhaustive maps, replacing enums and casting discipline."
+        },
+        {
+          "title": "Branded types",
+          "file": "21-branded-types.md",
+          "summary": "Wrong IDs as compile errors, validating factories, units, Zod brands and interop costs."
+        },
+        {
+          "file": "22-reference.md",
+          "kicker": "Reference",
+          "toc": "Flags, utility types, and the checklist"
+        }
+      ]
+    }
+  ]
+}

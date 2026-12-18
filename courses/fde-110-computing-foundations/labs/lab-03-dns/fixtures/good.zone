@@ -1,0 +1,9 @@
+$ORIGIN example.com.
+; a small but valid zone
+@        3600 IN SOA   ns1.example.com. admin.example.com.
+@        3600 IN NS    ns1.example.com.
+@        3600 IN A     192.0.2.10
+ns1      300  IN A     192.0.2.53
+www      300  IN CNAME @
+mail     300  IN A     192.0.2.20
+@        300  IN MX    10 mail.example.com.

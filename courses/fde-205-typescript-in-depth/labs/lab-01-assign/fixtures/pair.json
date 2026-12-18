@@ -1,0 +1,32 @@
+{
+  "source": {
+    "kind": "object",
+    "props": {
+      "id": { "type": { "kind": "literal", "value": "o-1042" } },
+      "profile": {
+        "type": {
+          "kind": "object",
+          "props": {
+            "name": { "type": { "kind": "prim", "name": "string" } },
+            "email": { "type": { "kind": "prim", "name": "string" }, "optional": true }
+          }
+        }
+      }
+    }
+  },
+  "target": {
+    "kind": "object",
+    "props": {
+      "id": { "type": { "kind": "prim", "name": "string" } },
+      "profile": {
+        "type": {
+          "kind": "object",
+          "props": {
+            "name": { "type": { "kind": "prim", "name": "string" } },
+            "email": { "type": { "kind": "prim", "name": "string" } }
+          }
+        }
+      }
+    }
+  }
+}

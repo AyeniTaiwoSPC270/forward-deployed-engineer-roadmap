@@ -1,0 +1,54 @@
+{
+  "code": "FDE-350",
+  "slug": "book",
+  "title": "Customer Deployment Lab I",
+  "short": "Customer Deployment Lab I",
+  "lede": "Everything so far has been your code, your repo, your laptop. This is the first course where the constraint is someone else's: a fixed environment, a real dataset you did not design, a deadline you did not set, and a person waiting for…",
+  "motif": "C",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "2 (48 hours)",
+  "weeks": "72–75",
+  "term": "27 Mar – 23 Apr 2028",
+  "author": "the programme author",
+  "shelf": "24 books",
+  "mark": "FDE · 350",
+  "about": "The course pack for FDE-350 Customer Deployment Lab I. It contains the syllabus and its week-by-week plan, every assignment brief with its rubric, and the quiz paper — everything needed to work through the course on paper. Prerequisite: FDE-320.",
+  "parts": [
+    {
+      "kicker": "The course",
+      "title": "Plan of work",
+      "blurb": "Why the course exists, what you will be able to do at the end, the week it happens, and where to watch or read it.",
+      "chapters": [
+        {
+          "file": "00-course.md",
+          "kicker": "FDE-350 · Plan of work",
+          "toc": "Customer Deployment Lab I — the plan of work"
+        }
+      ]
+    },
+    {
+      "kicker": "The work",
+      "title": "Assignment briefs",
+      "blurb": "Every brief, its rubric and its due week. Read the rubric before you start, not after.",
+      "chapters": [
+        {
+          "file": "01-work.md",
+          "kicker": "FDE-350 · Assignments",
+          "toc": "The work — briefs and rubrics"
+        }
+      ]
+    },
+    {
+      "kicker": "The check",
+      "title": "Quiz paper",
+      "blurb": "Closed book, timed. Answers live in the answer book so this volume can be handed to somebody else.",
+      "chapters": [
+        {
+          "file": "02-test.md",
+          "kicker": "FDE-350 · Quiz and exam",
+          "toc": "Test yourself — the paper"
+        }
+      ]
+    }
+  ]
+}

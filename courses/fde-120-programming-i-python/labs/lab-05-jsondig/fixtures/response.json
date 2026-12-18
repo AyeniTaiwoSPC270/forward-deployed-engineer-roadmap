@@ -1,0 +1,24 @@
+{
+  "service": "billing",
+  "version": 3,
+  "regions": [
+    "eu-west-1",
+    "us-east-1"
+  ],
+  "limits": {
+    "rps": 50,
+    "burst": 120,
+    "tiers": {
+      "free": 5,
+      "paid": 50
+    }
+  },
+  "owner": {
+    "name": "Zoë Ångström",
+    "email": "zoe@example.com"
+  },
+  "features": {
+    "refunds": true,
+    "invoices": null
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "code": "FDE-310",
+  "kind": "exam",
+  "slug": "exams",
+  "title": "Accessibility & Performance — examination",
+  "short": "Accessibility & Performance — examination paper",
+  "lede": "Three hours, 100 marks: the four WCAG principles, native semantics, focus, contrast arithmetic, Core Web Vitals, cache headers, five real defects, and a prioritised checkout audit with manual drills and a CI-enforced budget.",
+  "motif": "E10",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · 3 hours · pass 70",
+  "weeks": "Week 50",
+  "term": "Term 3 · Product and delivery",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Examination",
+  "about": "Section A covers POUR, the difference between a div and a button, focus indicators, colour-only signalling, LCP/INP/CLS, and the four cache directives. Section B computes contrast for two greys, finds five semantic defects, calculates p75/p95 LCP by nearest rank, classifies five CDN policies, and rates a page whose three vitals are all amber. Section C diagnoses a pointer-only dropdown, colour-only errors without announcement, a green lab score against a 4.6 s field LCP, a cross-account cache leak, and a lazy hero with no dimensions. Section D is a seven-item prioritised checkout fix plan, a manual verification protocol, and a budget and delivery policy including the trade-off disclosed to the client.",
+  "parts": [
+    { "kicker": "The paper", "title": "FDE-310 Examination",
+      "chapters": [ { "file": "exam-01.md", "kicker": "100 marks · 3 hours", "toc": "Accessibility and Performance" } ] }
+  ]
+}

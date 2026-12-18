@@ -1,0 +1,74 @@
+{
+  "code": "FDE-105",
+  "kind": "labs",
+  "slug": "labs",
+  "title": "Tools of the Trade",
+  "short": "Tools of the Trade — labs",
+  "lede": "Four labs across three weeks: inventory a folder you did not create, clean a customer's CSV, build a history someone can review, and write the backup job that runs at 03:00.",
+  "motif": "L05",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "4 labs · 16 hours of lab time",
+  "weeks": "Weeks 4–6",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Labs",
+  "about": "Each lab is a specification with hidden acceptance tests. You are marked on behaviour first and craft second: a passing suite built from a destructive one-liner loses the professional-detail marks. Read the brief, copy the starter, build, run pytest.",
+  "parts": [
+    {
+      "kicker": "Before you start",
+      "title": "How this lab manual works",
+      "chapters": [
+        {
+          "file": "00-how-labs-work.md",
+          "kicker": "Rules and marking",
+          "toc": "How the four labs work"
+        }
+      ]
+    },
+    {
+      "kicker": "Week 4",
+      "title": "Lab 1 — Audit",
+      "chapters": [
+        {
+          "file": "lab-01-audit/lab.md",
+          "kicker": "Lab 1 · 4 hours",
+          "toc": "Inventory a folder you did not create"
+        }
+      ]
+    },
+    {
+      "kicker": "Week 5",
+      "title": "Lab 2 — Clean",
+      "chapters": [
+        {
+          "file": "lab-02-clean/lab.md",
+          "kicker": "Lab 2 · 4 hours",
+          "toc": "Clean a customer's CSV without losing the evidence"
+        }
+      ]
+    },
+    {
+      "kicker": "Week 6",
+      "title": "Lab 3 — History",
+      "chapters": [
+        {
+          "file": "lab-03-history/lab.md",
+          "kicker": "Lab 3 · 4 hours",
+          "toc": "A history someone can read"
+        }
+      ]
+    },
+    {
+      "kicker": "Week 6",
+      "title": "Lab 4 — Backup",
+      "chapters": [
+        {
+          "file": "lab-04-backup/lab.md",
+          "kicker": "Lab 4 · 4 hours",
+          "toc": "The backup that runs itself"
+        }
+      ]
+    }
+  ]
+}

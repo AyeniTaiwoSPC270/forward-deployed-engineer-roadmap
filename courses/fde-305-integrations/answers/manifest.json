@@ -1,0 +1,23 @@
+{
+  "code": "FDE-305",
+  "kind": "answers",
+  "slug": "answers",
+  "title": "Integrations — answers and marking",
+  "short": "Integrations — answer book",
+  "lede": "Model answers for all four sections — the retry and queue traces, the five diagnoses, and the full warehouse-to-payments contract — plus the marking guide for E05.",
+  "motif": "A05",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "Answers · marking guide · oral defence",
+  "weeks": "Week 49",
+  "term": "Term 3 · Product and delivery",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Answers",
+  "about": "The answer book shows the full-jitter arithmetic (0.5 s to 10 s, cap at attempt 5), the queue trace to a dead letter, the out-of-order event outcome, and the 940 expiry boundary. The diagnoses are written as cause, consequence, fix, with the durable-write boundary and the rotating-refresh-token race explained precisely. Section D contains the complete contract: endpoints and directions, idempotency keys for create/refund/webhook, a timeout and retry table, verification and dedupe rules, failure paths with queues and alerts, and a handover with three drills and an admitted reconciliation gap.",
+  "parts": [
+    { "kicker": "After the paper", "title": "Answer book",
+      "chapters": [ { "file": "answers.md", "kicker": "Model answers", "toc": "Answers to E05" } ] },
+    { "kicker": "For markers", "title": "Marking guide",
+      "chapters": [ { "file": "marking.md", "kicker": "Bands and notes", "toc": "How E05 is marked" } ] }
+  ]
+}

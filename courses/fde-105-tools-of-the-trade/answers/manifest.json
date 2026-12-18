@@ -1,0 +1,35 @@
+{
+  "code": "FDE-105",
+  "kind": "answers",
+  "slug": "answers",
+  "title": "Tools of the Trade",
+  "short": "Tools of the Trade — answers",
+  "lede": "Model answers, partial-credit rules and the bands for the FDE-105 examination. Marker's copy: do not open before sitting the paper.",
+  "motif": "A05",
+  "programme": "Certificate in Forward Deployed Engineering",
+  "credits": "100 marks · marking notes",
+  "weeks": "End of week 6",
+  "term": "Term 1 · Foundations",
+  "author": "the programme author",
+  "shelf": "42 volumes",
+  "mark": "FDE · Answers",
+  "about": "Every question has a model answer, a rule for partial credit, and a note on what the section is really measuring. Where several answers are defensible, the notes say so and give the range.",
+  "parts": [
+    {
+      "kicker": "Marking",
+      "title": "Answer book",
+      "chapters": [
+        {
+          "file": "answers.md",
+          "kicker": "Marker's copy",
+          "toc": "Model answers and marking notes"
+        },
+        {
+          "file": "marking.md",
+          "kicker": "Marker's copy",
+          "toc": "How to mark, and what to do with the score"
+        }
+      ]
+    }
+  ]
+}

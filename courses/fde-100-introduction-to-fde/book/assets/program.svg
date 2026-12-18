@@ -1,0 +1,42 @@
+<svg viewBox="0 0 660 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A Python file becoming a process and producing output">
+  <defs>
+    <marker id="p-arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1c4a37"/>
+    </marker>
+  </defs>
+  <rect width="660" height="260" fill="#fbf8f1"/>
+  <text x="330" y="24" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="9" letter-spacing="2.4" fill="#24614a">FROM A FILE ON DISK TO SOMETHING ON SCREEN</text>
+
+  <rect x="24" y="52" width="150" height="96" rx="3" fill="#ffffff" stroke="#1c4a37" stroke-width="1.2"/>
+  <text x="99" y="72" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="8.5" letter-spacing="1.4" fill="#a8620c">1 · THE FILE</text>
+  <text x="99" y="92" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#10231b">hello.py</text>
+  <text x="99" y="110" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="8.5" fill="#7c776e">text, 2 lines, 41 bytes</text>
+  <text x="99" y="128" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="8.5" fill="#7c776e">it does nothing on its own</text>
+
+  <rect x="196" y="52" width="150" height="96" rx="3" fill="#eff4ef" stroke="#1c4a37" stroke-width="1.2"/>
+  <text x="271" y="72" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="8.5" letter-spacing="1.4" fill="#a8620c">2 · THE INTERPRETER</text>
+  <text x="271" y="92" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#10231b">python hello.py</text>
+  <text x="271" y="110" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="8.5" fill="#7c776e">reads your text, one line</text>
+  <text x="271" y="128" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="8.5" fill="#7c776e">at a time, and does what it says</text>
+
+  <rect x="368" y="52" width="150" height="96" rx="3" fill="#ffffff" stroke="#1c4a37" stroke-width="1.2"/>
+  <text x="443" y="72" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="8.5" letter-spacing="1.4" fill="#a8620c">3 · THE PROCESS</text>
+  <text x="443" y="92" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#10231b">PID 48211</text>
+  <text x="443" y="110" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="8.5" fill="#7c776e">memory, state, open files</text>
+  <text x="443" y="128" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="8.5" fill="#7c776e">dies when it finishes</text>
+
+  <rect x="540" y="52" width="96" height="96" rx="3" fill="#14362a"/>
+  <text x="588" y="72" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="8.5" letter-spacing="1.4" fill="#f0d9a8">4 · OUTPUT</text>
+  <text x="588" y="94" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#fbf8f1">hello, FDE</text>
+  <text x="588" y="114" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="8.5" fill="#c9d8cd">stdout</text>
+  <text x="588" y="130" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="8.5" fill="#c9d8cd">exit code 0</text>
+
+  <path d="M174,100 L192,100" stroke="#1c4a37" stroke-width="1.3" marker-end="url(#p-arw)"/>
+  <path d="M346,100 L364,100" stroke="#1c4a37" stroke-width="1.3" marker-end="url(#p-arw)"/>
+  <path d="M518,100 L536,100" stroke="#1c4a37" stroke-width="1.3" marker-end="url(#p-arw)"/>
+
+  <rect x="24" y="172" width="612" height="62" rx="3" fill="#faeed3" stroke="#c47a14" stroke-width="1"/>
+  <text x="40" y="192" font-family="Segoe UI, sans-serif" font-size="9.5" fill="#5a4217">When something goes wrong, ask which stage failed. A typo is stage 2. A wrong answer is your logic.</text>
+  <text x="40" y="210" font-family="Segoe UI, sans-serif" font-size="9.5" fill="#5a4217">A crash with a traceback is stage 3 — the interpreter reached a line it could not carry out.</text>
+  <text x="40" y="226" font-family="Segoe UI, sans-serif" font-size="9.5" fill="#5a4217">A silent wrong output with no error is the hardest bug there is, and usually a wrong assumption about data.</text>
+</svg>
