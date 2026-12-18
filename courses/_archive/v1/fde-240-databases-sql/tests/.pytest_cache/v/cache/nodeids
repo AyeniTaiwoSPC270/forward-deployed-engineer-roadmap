@@ -1,0 +1,18 @@
+[
+  "test_a2_schema.py::test_foreign_key_on_comments",
+  "test_a2_schema.py::test_integrity_document_exists",
+  "test_a2_schema.py::test_rejects_closed_before_created",
+  "test_a2_schema.py::test_rejects_invalid_status",
+  "test_a2_schema.py::test_rejects_orphaned_foreign_key",
+  "test_a2_schema.py::test_required_tables_exist",
+  "test_a2_schema.py::test_seed_script_exists",
+  "test_a2_schema.py::test_tickets_have_the_expected_columns",
+  "test_p1_query_pack.py::test_data_quality_report_exists",
+  "test_p1_query_pack.py::test_definitions_live_in_views",
+  "test_p1_query_pack.py::test_each_query_has_a_header",
+  "test_p1_query_pack.py::test_every_query_parses",
+  "test_p1_query_pack.py::test_explain_section_exists",
+  "test_p1_query_pack.py::test_no_select_star",
+  "test_p1_query_pack.py::test_queries_are_read_only",
+  "test_p1_query_pack.py::test_ten_query_files"
+]
